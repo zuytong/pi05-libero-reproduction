@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>π0.5：一次预测，逐步执行</title>
+<style>
+:root{color-scheme:light;--ink:#23344b;--blue:#245fb4;--muted:#627186}
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:var(--ink);font:17px/1.7 "Microsoft YaHei","Segoe UI",sans-serif}
+main{max-width:1200px;margin:auto;padding:40px 24px 80px}h1{font-size:36px;line-height:1.3;letter-spacing:-1px;margin:10px 0 18px}h2{font-size:25px;margin:0 0 12px}
+p{margin:10px 0 18px}.eyebrow{color:var(--blue);font-weight:700;font-size:14px;letter-spacing:1px}.intro{max-width:850px;color:var(--muted)}
+.card{background:white;border:1px solid #dfe6ef;border-radius:18px;padding:24px;margin:24px 0;box-shadow:0 4px 18px #22344a04}
+.diagram svg{width:100%;height:auto;display:block}.toolbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:18px 0}
+button,select{font:inherit;border-radius:9px;border:1px solid #cbd6e5;padding:8px 15px;background:white;color:var(--ink)}
+button{cursor:pointer}button.primary{background:var(--blue);color:white;border-color:var(--blue)}button:hover{filter:brightness(.96)}
+button:focus-visible,select:focus-visible{outline:3px solid #88b5f9;outline-offset:3px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.metric{background:#f2f6fc;border-radius:12px;padding:14px}
+.metric b{display:block;font-size:28px;color:var(--blue)}.metric span{font-size:14px;color:var(--muted)}.chunk{display:grid;grid-template-columns:repeat(10,1fr);gap:7px;margin-top:18px}
+.action{border:1px solid #d5deea;border-radius:9px;text-align:center;padding:12px 3px;background:#f2f4f7;color:#8a94a2;font-size:14px}
+.action.selected{background:#fff2dc;color:#905912;border-color:#efc68c}.action.executed{background:#e4f4ed;color:#187459;border-color:#9ac9b6}.legend{font-size:14px;color:var(--muted)}
+.notice{background:#eef5ff;border-left:4px solid #6294dd;padding:13px 16px;border-radius:4px}.history{max-height:250px;overflow:auto;background:#f7f9fc;border:1px solid #e4eaf2;border-radius:10px;padding:12px 18px;white-space:pre-wrap;font-size:14px}
+details{border-top:1px solid #e5eaf1;padding:16px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin-bottom:0}
+a{color:var(--blue)}code{font:14px Consolas,monospace;background:#f0f3f8;padding:2px 4px;border-radius:4px}
+@media(max-width:700px){main{padding:25px 14px}.card{padding:17px}h1{font-size:29px}.metrics{grid-template-columns:repeat(2,1fr)}.chunk{grid-template-columns:repeat(5,1fr)}}
+@media print{body{background:white}main{padding:0}.card{box-shadow:none;break-inside:avoid}.toolbar{display:none}}
+</style>
+<main>
+<div class="eyebrow">PI LEARNING LAB · 第一课</div>
+<h1>模型一次预测十步，机器人究竟执行几步？</h1>
+<p class="intro">先沿着图走一遍，再用下面的按钮手动推进。这里是解释动作队列的概念演示，不运行模型，也不预测真实成功率。</p>
+<section class="card diagram" aria-label="控制闭环">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1050" role="img" aria-label="PI0.5 LIBERO control loop">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12" fill="#516178"/></marker></defs>
+<rect width="1800" height="1050" fill="#fafbfd"/>
+<text x="60" y="82" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#25344a">PI0.5 + LIBERO | One control loop</text>
+<text x="62" y="129" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#25344a">Predict ten actions. Execute the first k. Observe again when the queue is empty.</text>
+<rect x="60" y="170" width="340" height="260" rx="18" fill="#eef5ff" stroke="#2968bd" stroke-width="2"/>
+<text x="80" y="215" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">LIBERO observation</text>
+<text x="80" y="250" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Base camera: 256 x 256 x 3</text>
+<text x="80" y="285" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Wrist camera: 256 x 256 x 3</text>
+<text x="80" y="320" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">EEF / gripper state: 8 numbers</text>
+<text x="80" y="355" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Task: one language instruction</text>
+<rect x="500" y="170" width="380" height="260" rx="18" fill="#eef5ff" stroke="#2968bd" stroke-width="2"/>
+<text x="520" y="215" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Evaluation client</text>
+<text x="520" y="250" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Rotate images 180 degrees</text>
+<text x="520" y="285" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Resize + pad to 224 x 224</text>
+<text x="520" y="320" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Pack images / state / prompt</text>
+<text x="520" y="355" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Request only if deque is empty</text>
+<rect x="1000" y="145" width="730" height="335" rx="18" fill="#edf8f4" stroke="#168268" stroke-width="2"/>
+<text x="1020" y="190" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Model service: Policy.infer</text>
+<text x="1020" y="227" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">LiberoInputs -&gt; normalize -&gt; tokenize / pad</text>
+<text x="1020" y="264" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">JAX batch = 1; split sampling RNG</text>
+<text x="1020" y="301" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">Images + language -&gt; flow sampling -&gt; 10 x 32</text>
+<text x="1020" y="338" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">Unnormalize -&gt; LiberoOutputs -&gt; 10 x 7</text>
+<text x="1020" y="372" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#25344a">State is carried; this config disables both state-token paths.</text>
+<rect x="1050" y="580" width="630" height="220" rx="18" fill="#fff4e4" stroke="#b47113" stroke-width="2"/>
+<text x="1070" y="625" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Action deque: keep first k rows</text>
+<text x="1070" y="663" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#25344a">k = replan_steps: 1 / 5 / 10</text>
+<text x="1070" y="701" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#25344a">Discard the other predicted rows</text>
+<text x="1070" y="739" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#25344a">popleft(): execute one row at a time</text>
+<rect x="500" y="580" width="380" height="220" rx="18" fill="#eef5ff" stroke="#2968bd" stroke-width="2"/>
+<text x="520" y="625" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">env.step: 7 controls</text>
+<text x="520" y="660" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">OSC_POSE + gripper controller</text>
+<text x="520" y="695" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Advance physics; get new image</text>
+<text x="520" y="730" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Nominal simulated control: 20 Hz</text>
+<rect x="60" y="580" width="340" height="220" rx="18" fill="#f5efff" stroke="#7857a4" stroke-width="2"/>
+<text x="80" y="625" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Goal predicates</text>
+<text x="80" y="660" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Read the BDDL task definition</text>
+<text x="80" y="695" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">done = all required goals true</text>
+<text x="80" y="730" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Check after each control action</text>
+<rect x="60" y="870" width="340" height="70" rx="18" fill="#edf8f4" stroke="#168268" stroke-width="2"/>
+<text x="80" y="914" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#25344a">Success: end episode</text>
+<polyline points="400,290 490,290" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="408" y="272" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">observation</text>
+<polyline points="880,290 990,290" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="885" y="272" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">WebSocket</text>
+<polyline points="1365,480 1365,570" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1383" y="532" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">10 x 7 actions</text>
+<polyline points="1050,685 890,685" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="916" y="667" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">one row</text>
+<polyline points="500,685 410,685" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="425" y="665" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">done?</text>
+<polyline points="880,755 945,755 945,505 230,505 230,440" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="525" y="487" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">new observation after every action</text>
+<polyline points="230,800 230,860" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="249" y="834" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">true</text>
+<text x="500" y="889" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#25344a">If not successful: continue until the control-step limit.</text>
+<text x="500" y="931" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">Queue non-empty: use the next saved action; no new model request.</text>
+<text x="60" y="1013" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#25344a">Keep separate: simulated time (20 Hz), saved video (10 FPS), and wall-clock runtime.</text>
+</svg>
+<p class="legend">读图顺序：左上环境观察 → 客户端 → 右上模型服务 → 右下动作队列 → 环境步进 → 检查目标。图中英文符号与你将读到的源码对应。</p>
+<p class="notice">本次接口携带 8 维 state，但固定版本的 <code>pi05_libero</code> 关闭了两条 state-token 路径。不要仅根据字段存在，就判断模型一定使用了这项信息。</p>
+</section>
+<section class="card">
+<h2>你来推进 20 个控制步</h2>
+<p>选择 <code>replan_steps</code>，每点一次“执行一步”，从队列取一个动作。队列为空时，才根据最新观察请求下一块十步预测。</p>
+<div class="toolbar">
+<label for="replan">每次执行</label>
+<select id="replan"><option value="1">1 步</option><option value="5" selected>5 步</option><option value="10">10 步</option></select>
+<button id="advance" class="primary">执行一步</button>
+<button id="twenty">一次演示 20 步</button>
+<button id="reset">重置</button>
+</div>
+<div class="metrics" aria-live="polite">
+<div class="metric"><b id="stepCount">0</b><span>已执行控制步</span></div>
+<div class="metric"><b id="requestCount">0</b><span>模型请求次数</span></div>
+<div class="metric"><b id="queueCount">0</b><span>队列剩余动作</span></div>
+<div class="metric"><b id="observedAt">—</b><span>模型最近观察的步号</span></div>
+</div>
+<div id="chunk" class="chunk" aria-label="十步预测"></div>
+<p class="legend">绿色：已执行　浅橙：留在队列　灰色：本次丢弃 / 尚未请求。A1…A10 是顺序标签，不是实际动作数值。</p>
+<p id="status" class="notice" aria-live="polite"></p>
+<div id="history" class="history" aria-label="执行记录"></div>
+</section>
+<section class="card">
+<h2>理解之后，回答三个问题</h2>
+<details><summary>为什么每步都有新图像，模型却不是每步都重算？</summary><p>环境每步返回观察，但评测的 <code>if not action_plan</code> 只在队列为空时调用 <code>client.infer</code>。队列里的动作仍按上次观察生成。</p></details>
+<details><summary>状态八维、动作七维，是否说明少了一维？</summary><p>没有。状态编码是位置 3、姿态 3、两指位置 2；控制命令是末端增量 6、夹爪 1。观测与控制的角色不同。</p></details>
+<details><summary>执行十步请求更少，为什么不一定成功率更高？</summary><p>请求少可以减少等待，但连续执行期间模型无法根据新图像修正计划。接触、抓取、物体滑动时，较早重规划可能有帮助；频繁重规划也可能改变动作连续性和随机采样序列。需要实际比较。</p></details>
+<p>接着读 <a href="01_Code_Explained.html">评测与模型服务代码逐句说明</a>，再看 <a href="02_Failure_Analysis_Reading.html">失败分析</a>。</p>
+</section>
+</main>
+<script>
+function createState(k) {
+  return {k:k, steps:0, requests:0, remaining:0, observed:null, used:0, entries:[]};
+}
+function advanceState(state) {
+  if (state.remaining === 0) {
+    state.observed = state.steps;
+    state.requests += 1;
+    state.remaining = state.k;
+    state.used = 0;
+    state.entries.push('观察 O' + state.steps + ' → 请求 #' + state.requests + ' → 保留前 ' + state.k + ' 行');
+  }
+  state.remaining -= 1;
+  state.used += 1;
+  state.steps += 1;
+  state.entries.push('执行 A' + state.used + ' → 环境推进至第 ' + state.steps + ' 步，队列还剩 ' + state.remaining + ' 行');
+  return state;
+}
+let state = createState(5);
+function render() {
+  document.getElementById('stepCount').textContent = state.steps;
+  document.getElementById('requestCount').textContent = state.requests;
+  document.getElementById('queueCount').textContent = state.remaining;
+  document.getElementById('observedAt').textContent = state.observed === null ? '—' : 'O' + state.observed;
+  const chunk = document.getElementById('chunk');
+  chunk.replaceChildren();
+  for (let index=1; index<=10; index+=1) {
+    const cell = document.createElement('div');
+    cell.className = 'action';
+    if (state.requests > 0 && index <= state.k) cell.classList.add(index <= state.used ? 'executed' : 'selected');
+    cell.textContent = 'A' + index;
+    chunk.appendChild(cell);
+  }
+  document.getElementById('status').textContent = state.requests === 0
+    ? '当前队列为空。下一步会先根据 O0 请求模型，再执行第一行动作。'
+    : state.remaining === 0
+      ? '队列已空。下一步将根据最新 O' + state.steps + ' 重新请求模型。'
+      : '环境已到 O' + state.steps + '，模型仍在执行根据 O' + state.observed + ' 生成的计划。';
+  const history = document.getElementById('history');
+  history.textContent = state.entries.slice(-36).join('\n');
+  history.scrollTop = history.scrollHeight;
+}
+function resetState() {
+  state = createState(Number(document.getElementById('replan').value));
+  render();
+}
+document.getElementById('advance').addEventListener('click', function(){advanceState(state); render();});
+document.getElementById('twenty').addEventListener('click', function(){resetState(); for(let i=0;i<20;i+=1)advanceState(state); render();});
+document.getElementById('reset').addEventListener('click', resetState);
+document.getElementById('replan').addEventListener('change', resetState);
+render();
+</script>
+</html>

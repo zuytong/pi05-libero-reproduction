@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "verified_sha256_files": 179,
+  "episodes": 150,
+  "videos": 150,
+  "initial_state_pairs": 50,
+  "conditions": [
+    1,
+    5,
+    10
+  ],
+  "checked": [
+    "packaged snapshot SHA-256",
+    "source hashes unchanged",
+    "episode/log/video outcomes",
+    "video frame count and FPS",
+    "step/request counts",
+    "executed action prefixes",
+    "goal predicate outcomes",
+    "paired initial state hashes and definitions"
+  ]
+}

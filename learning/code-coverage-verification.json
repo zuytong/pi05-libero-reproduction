@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "files": [
+    {
+      "file": "examples/libero/main_recorded.py",
+      "sha256": "d05d6294db09daf78c2aa3a8fcf3f01ba91ba75bb4eafe87577ab8dd58c46dab",
+      "executable_leaf_statements": 97,
+      "covered": 97
+    },
+    {
+      "file": "src/openpi/policies/libero_policy.py",
+      "sha256": "d8679d99facc3fef48da07406081b20709ed872fcefdf7de67ede99422d623fa",
+      "executable_leaf_statements": 18,
+      "covered": 18
+    },
+    {
+      "file": "src/openpi/policies/policy.py",
+      "sha256": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+      "executable_leaf_statements": 62,
+      "covered": 62
+    }
+  ],
+  "missing": [],
+  "scope": "Presence of executable leaf statements; prose correctness reviewed separately."
+}

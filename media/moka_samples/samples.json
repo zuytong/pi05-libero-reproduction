@@ -1,0 +1,38 @@
+[
+  {
+    "name": "task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+    "remote_path": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 0
+  },
+  {
+    "name": "task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+    "remote_path": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 2
+  },
+  {
+    "name": "task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+    "remote_path": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 4
+  },
+  {
+    "name": "task08_trial006_put_both_moka_pots_on_the_stove_failure.mp4",
+    "remote_path": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027/videos/task08_trial006_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 6
+  },
+  {
+    "name": "task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+    "remote_path": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027/videos/task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+    "outcome": "success",
+    "trial_id": 1
+  },
+  {
+    "name": "task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+    "remote_path": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+    "outcome": "success",
+    "trial_id": 3
+  }
+]

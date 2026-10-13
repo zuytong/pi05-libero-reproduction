@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "browser": "Chrome headless",
+  "twenty_step_cases": [
+    {
+      "k": 1,
+      "steps": 20,
+      "requests": 20,
+      "remaining": 0,
+      "selected": 0,
+      "executed": 1
+    },
+    {
+      "k": 5,
+      "steps": 20,
+      "requests": 4,
+      "remaining": 0,
+      "selected": 0,
+      "executed": 5
+    },
+    {
+      "k": 10,
+      "steps": 20,
+      "requests": 2,
+      "remaining": 0,
+      "selected": 0,
+      "executed": 10
+    }
+  ],
+  "single_step_case": {
+    "steps": "1",
+    "remaining": "4",
+    "observation": "O0"
+  },
+  "gallery_videos": [
+    {
+      "trial": 0,
+      "duration": 52,
+      "width": 224,
+      "height": 224
+    },
+    {
+      "trial": 2,
+      "duration": 52,
+      "width": 224,
+      "height": 224
+    },
+    {
+      "trial": 4,
+      "duration": 52,
+      "width": 224,
+      "height": 224
+    },
+    {
+      "trial": 6,
+      "duration": 52,
+      "width": 224,
+      "height": 224
+    },
+    {
+      "trial": 1,
+      "duration": 41.1,
+      "width": 224,
+      "height": 224
+    },
+    {
+      "trial": 3,
+      "duration": 48.9,
+      "width": 224,
+      "height": 224
+    }
+  ]
+}

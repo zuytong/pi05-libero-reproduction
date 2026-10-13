@@ -1,0 +1,11 @@
+﻿task,successes,episodes,success_rate
+pick up the black bowl between the plate and the ramekin and place it on the plate,50,50,1.0
+pick up the black bowl next to the ramekin and place it on the plate,50,50,1.0
+pick up the black bowl from table center and place it on the plate,50,50,1.0
+pick up the black bowl on the cookie box and place it on the plate,50,50,1.0
+pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate,49,50,0.98
+pick up the black bowl on the ramekin and place it on the plate,50,50,1.0
+pick up the black bowl next to the cookie box and place it on the plate,50,50,1.0
+pick up the black bowl on the stove and place it on the plate,50,50,1.0
+pick up the black bowl next to the plate and place it on the plate,49,50,0.98
+pick up the black bowl on the wooden cabinet and place it on the plate,49,50,0.98

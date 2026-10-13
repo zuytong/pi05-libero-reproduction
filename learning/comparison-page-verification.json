@@ -1,0 +1,246 @@
+{
+  "status": "passed",
+  "browser": "Chrome headless",
+  "metrics": [
+    [
+      "1",
+      "86.0%",
+      "0 / 5",
+      "15,644",
+      "15,644",
+      "38.38",
+      "22.06",
+      "86.9"
+    ],
+    [
+      "5",
+      "90.0%",
+      "1 / 5",
+      "2,810",
+      "13,942",
+      "13.78",
+      "19.74",
+      "86.6"
+    ],
+    [
+      "10",
+      "96.0%",
+      "4 / 5",
+      "1,344",
+      "13,196",
+      "9.30",
+      "19.04",
+      "86.7"
+    ]
+  ],
+  "videos": [
+    {
+      "trial": 0,
+      "k": 1,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=1 · 失败"
+    },
+    {
+      "trial": 0,
+      "k": 5,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=5 · 失败"
+    },
+    {
+      "trial": 0,
+      "k": 10,
+      "duration": 39.2,
+      "width": 224,
+      "height": 224,
+      "title": "k=10 · 成功"
+    },
+    {
+      "trial": 1,
+      "k": 1,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=1 · 失败"
+    },
+    {
+      "trial": 1,
+      "k": 5,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=5 · 失败"
+    },
+    {
+      "trial": 1,
+      "k": 10,
+      "duration": 42.5,
+      "width": 224,
+      "height": 224,
+      "title": "k=10 · 成功"
+    },
+    {
+      "trial": 2,
+      "k": 1,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=1 · 失败"
+    },
+    {
+      "trial": 2,
+      "k": 5,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=5 · 失败"
+    },
+    {
+      "trial": 2,
+      "k": 10,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=10 · 失败"
+    },
+    {
+      "trial": 3,
+      "k": 1,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=1 · 失败"
+    },
+    {
+      "trial": 3,
+      "k": 5,
+      "duration": 39.1,
+      "width": 224,
+      "height": 224,
+      "title": "k=5 · 成功"
+    },
+    {
+      "trial": 3,
+      "k": 10,
+      "duration": 41.7,
+      "width": 224,
+      "height": 224,
+      "title": "k=10 · 成功"
+    },
+    {
+      "trial": 4,
+      "k": 1,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=1 · 失败"
+    },
+    {
+      "trial": 4,
+      "k": 5,
+      "duration": 52,
+      "width": 224,
+      "height": 224,
+      "title": "k=5 · 失败"
+    },
+    {
+      "trial": 4,
+      "k": 10,
+      "duration": 41.7,
+      "width": 224,
+      "height": 224,
+      "title": "k=10 · 成功"
+    }
+  ],
+  "paired_goal_examples": [
+    {
+      "step": 200,
+      "values": [
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "step": 400,
+      "values": [
+        [
+          false,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ]
+      ]
+    },
+    {
+      "step": 520,
+      "values": [
+        [
+          true,
+          false,
+          true
+        ],
+        [
+          false,
+          true,
+          true
+        ],
+        [
+          true,
+          true,
+          true
+        ]
+      ]
+    }
+  ],
+  "reading_pages": [
+    {
+      "name": "01_Code_Explained.html",
+      "title": "第一课：画出闭环，逐句理解评测代码",
+      "tables": 5,
+      "codeBlocks": 22,
+      "horizontalOverflow": false,
+      "images": []
+    },
+    {
+      "name": "02_Failure_Analysis_Reading.html",
+      "title": "第二课：从失败录像提出可以验证的问题",
+      "tables": 2,
+      "codeBlocks": 1,
+      "horizontalOverflow": false,
+      "images": []
+    },
+    {
+      "name": "03_Comparison_Report_Reading.html",
+      "title": "第三课：重规划长度 1 / 5 / 10 的实际对比",
+      "tables": 7,
+      "codeBlocks": 3,
+      "horizontalOverflow": false,
+      "images": []
+    }
+  ]
+}

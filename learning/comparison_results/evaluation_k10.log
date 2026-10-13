@@ -1,0 +1,472 @@
+[robosuite WARNING] No private macro file found! (macros.py:53)
+[robosuite WARNING] It is recommended to use a private macro file (macros.py:54)
+[robosuite WARNING] To setup, run: python /data/pi_libero/libero-venv/lib/python3.8/site-packages/robosuite/scripts/setup_macros.py (macros.py:55)
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+INFO:root:Task suite: libero_10
+INFO:root:Waiting for server at ws://127.0.0.1:8001...
+  0%|          | 0/10 [00:00<?, ?it/s][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+/data/pi_libero/libero-venv/lib/python3.8/site-packages/numba/np/arraymath.py:3845: DeprecationWarning: `np.MachAr` is deprecated (NumPy 1.22).
+  @overload(np.MachAr)
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put both the alphabet soup and the tomato sauce in the basket
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 1
+INFO:root:# successes: 1 (100.0%)
+
+ 20%|██        | 1/5 [00:31<02:04, 31.24s/it][AINFO:root:
+Task: put both the alphabet soup and the tomato sauce in the basket
+{"event": "episode", "replan_steps": 10, "completed": 1, "successes": 1, "task_id": 0, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 2
+INFO:root:# successes: 2 (100.0%)
+
+ 40%|████      | 2/5 [00:43<01:00, 20.12s/it][AINFO:root:
+Task: put both the alphabet soup and the tomato sauce in the basket
+{"event": "episode", "replan_steps": 10, "completed": 2, "successes": 2, "task_id": 0, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 3
+INFO:root:# successes: 3 (100.0%)
+
+ 60%|██████    | 3/5 [00:55<00:32, 16.34s/it][AINFO:root:
+Task: put both the alphabet soup and the tomato sauce in the basket
+{"event": "episode", "replan_steps": 10, "completed": 3, "successes": 3, "task_id": 0, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 4
+INFO:root:# successes: 4 (100.0%)
+
+ 80%|████████  | 4/5 [01:06<00:14, 14.39s/it][AINFO:root:
+Task: put both the alphabet soup and the tomato sauce in the basket
+{"event": "episode", "replan_steps": 10, "completed": 4, "successes": 4, "task_id": 0, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 5
+INFO:root:# successes: 5 (100.0%)
+
+100%|██████████| 5/5 [01:19<00:00, 13.60s/it][A100%|██████████| 5/5 [01:19<00:00, 15.80s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+{"event": "episode", "replan_steps": 10, "completed": 5, "successes": 5, "task_id": 0, "trial_id": 4}
+ 10%|█         | 1/10 [01:21<12:11, 81.28s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put both the cream cheese box and the butter in the basket
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 6
+INFO:root:# successes: 6 (100.0%)
+
+ 20%|██        | 1/5 [00:10<00:42, 10.71s/it][AINFO:root:
+Task: put both the cream cheese box and the butter in the basket
+{"event": "episode", "replan_steps": 10, "completed": 6, "successes": 6, "task_id": 1, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 7
+INFO:root:# successes: 7 (100.0%)
+
+ 40%|████      | 2/5 [00:21<00:33, 11.02s/it][AINFO:root:
+Task: put both the cream cheese box and the butter in the basket
+{"event": "episode", "replan_steps": 10, "completed": 7, "successes": 7, "task_id": 1, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 8
+INFO:root:# successes: 8 (100.0%)
+
+ 60%|██████    | 3/5 [00:32<00:21, 10.84s/it][AINFO:root:
+Task: put both the cream cheese box and the butter in the basket
+{"event": "episode", "replan_steps": 10, "completed": 8, "successes": 8, "task_id": 1, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 9
+INFO:root:# successes: 9 (100.0%)
+
+ 80%|████████  | 4/5 [00:45<00:11, 11.47s/it][AINFO:root:
+Task: put both the cream cheese box and the butter in the basket
+{"event": "episode", "replan_steps": 10, "completed": 9, "successes": 9, "task_id": 1, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 10
+INFO:root:# successes: 10 (100.0%)
+
+100%|██████████| 5/5 [00:56<00:00, 11.33s/it][A100%|██████████| 5/5 [00:56<00:00, 11.22s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+{"event": "episode", "replan_steps": 10, "completed": 10, "successes": 10, "task_id": 1, "trial_id": 4}
+ 20%|██        | 2/10 [02:18<08:57, 67.13s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: turn on the stove and put the moka pot on it
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 11
+INFO:root:# successes: 11 (100.0%)
+
+ 20%|██        | 1/5 [00:09<00:36,  9.04s/it][AINFO:root:
+Task: turn on the stove and put the moka pot on it
+{"event": "episode", "replan_steps": 10, "completed": 11, "successes": 11, "task_id": 2, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 12
+INFO:root:# successes: 12 (100.0%)
+
+ 40%|████      | 2/5 [00:21<00:33, 11.19s/it][AINFO:root:
+Task: turn on the stove and put the moka pot on it
+{"event": "episode", "replan_steps": 10, "completed": 12, "successes": 12, "task_id": 2, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 13
+INFO:root:# successes: 13 (100.0%)
+
+ 60%|██████    | 3/5 [00:31<00:20, 10.41s/it][AINFO:root:
+Task: turn on the stove and put the moka pot on it
+{"event": "episode", "replan_steps": 10, "completed": 13, "successes": 13, "task_id": 2, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 14
+INFO:root:# successes: 14 (100.0%)
+
+ 80%|████████  | 4/5 [00:41<00:10, 10.35s/it][AINFO:root:
+Task: turn on the stove and put the moka pot on it
+{"event": "episode", "replan_steps": 10, "completed": 14, "successes": 14, "task_id": 2, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 15
+INFO:root:# successes: 15 (100.0%)
+
+100%|██████████| 5/5 [00:50<00:00,  9.99s/it][A100%|██████████| 5/5 [00:50<00:00, 10.17s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+{"event": "episode", "replan_steps": 10, "completed": 15, "successes": 15, "task_id": 2, "trial_id": 4}
+ 30%|███       | 3/10 [03:10<07:00, 60.07s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 16
+INFO:root:# successes: 16 (100.0%)
+
+ 20%|██        | 1/5 [00:09<00:39,  9.86s/it][AINFO:root:
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+{"event": "episode", "replan_steps": 10, "completed": 16, "successes": 16, "task_id": 3, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 17
+INFO:root:# successes: 17 (100.0%)
+
+ 40%|████      | 2/5 [00:19<00:28,  9.61s/it][AINFO:root:
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+{"event": "episode", "replan_steps": 10, "completed": 17, "successes": 17, "task_id": 3, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 18
+INFO:root:# successes: 18 (100.0%)
+
+ 60%|██████    | 3/5 [00:30<00:20, 10.49s/it][AINFO:root:
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+{"event": "episode", "replan_steps": 10, "completed": 18, "successes": 18, "task_id": 3, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 19
+INFO:root:# successes: 19 (100.0%)
+
+ 80%|████████  | 4/5 [00:41<00:10, 10.47s/it][AINFO:root:
+Task: put the black bowl in the bottom drawer of the cabinet and close it
+{"event": "episode", "replan_steps": 10, "completed": 19, "successes": 19, "task_id": 3, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 20
+INFO:root:# successes: 20 (100.0%)
+
+100%|██████████| 5/5 [00:50<00:00, 10.09s/it][A100%|██████████| 5/5 [00:50<00:00, 10.14s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 1.0
+{"event": "episode", "replan_steps": 10, "completed": 20, "successes": 20, "task_id": 3, "trial_id": 4}
+ 40%|████      | 4/10 [04:02<05:41, 56.90s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 21
+INFO:root:# successes: 21 (100.0%)
+
+ 20%|██        | 1/5 [00:10<00:43, 10.97s/it][AINFO:root:
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+{"event": "episode", "replan_steps": 10, "completed": 21, "successes": 21, "task_id": 4, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 22
+INFO:root:# successes: 22 (100.0%)
+
+ 40%|████      | 2/5 [00:21<00:31, 10.49s/it][AINFO:root:
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+{"event": "episode", "replan_steps": 10, "completed": 22, "successes": 22, "task_id": 4, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 23
+INFO:root:# successes: 23 (100.0%)
+
+ 60%|██████    | 3/5 [00:31<00:20, 10.23s/it][AINFO:root:
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+{"event": "episode", "replan_steps": 10, "completed": 23, "successes": 23, "task_id": 4, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 24
+INFO:root:# successes: 24 (100.0%)
+
+ 80%|████████  | 4/5 [00:41<00:10, 10.21s/it][AINFO:root:
+Task: put the white mug on the left plate and put the yellow and white mug on the right plate
+{"event": "episode", "replan_steps": 10, "completed": 24, "successes": 24, "task_id": 4, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: False
+INFO:root:# episodes completed so far: 25
+INFO:root:# successes: 24 (96.0%)
+
+100%|██████████| 5/5 [01:02<00:00, 14.17s/it][A100%|██████████| 5/5 [01:02<00:00, 12.48s/it]
+INFO:root:Current task success rate: 0.8
+INFO:root:Current total success rate: 0.96
+{"event": "episode", "replan_steps": 10, "completed": 25, "successes": 24, "task_id": 4, "trial_id": 4}
+ 50%|█████     | 5/10 [05:07<04:58, 59.77s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: pick up the book and place it in the back compartment of the caddy
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 26
+INFO:root:# successes: 25 (96.2%)
+
+ 20%|██        | 1/5 [00:06<00:26,  6.64s/it][AINFO:root:
+Task: pick up the book and place it in the back compartment of the caddy
+{"event": "episode", "replan_steps": 10, "completed": 26, "successes": 25, "task_id": 5, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 27
+INFO:root:# successes: 26 (96.3%)
+
+ 40%|████      | 2/5 [00:13<00:19,  6.61s/it][AINFO:root:
+Task: pick up the book and place it in the back compartment of the caddy
+{"event": "episode", "replan_steps": 10, "completed": 27, "successes": 26, "task_id": 5, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 28
+INFO:root:# successes: 27 (96.4%)
+
+ 60%|██████    | 3/5 [00:20<00:14,  7.12s/it][AINFO:root:
+Task: pick up the book and place it in the back compartment of the caddy
+{"event": "episode", "replan_steps": 10, "completed": 28, "successes": 27, "task_id": 5, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 29
+INFO:root:# successes: 28 (96.6%)
+
+ 80%|████████  | 4/5 [00:26<00:06,  6.33s/it][AINFO:root:
+Task: pick up the book and place it in the back compartment of the caddy
+{"event": "episode", "replan_steps": 10, "completed": 29, "successes": 28, "task_id": 5, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 30
+INFO:root:# successes: 29 (96.7%)
+
+100%|██████████| 5/5 [00:32<00:00,  6.51s/it][A100%|██████████| 5/5 [00:32<00:00,  6.58s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.9666666666666667
+{"event": "episode", "replan_steps": 10, "completed": 30, "successes": 29, "task_id": 5, "trial_id": 4}
+ 60%|██████    | 6/10 [05:41<03:24, 51.07s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 31
+INFO:root:# successes: 30 (96.8%)
+
+ 20%|██        | 1/5 [00:08<00:35,  8.94s/it][AINFO:root:
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+{"event": "episode", "replan_steps": 10, "completed": 31, "successes": 30, "task_id": 6, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 32
+INFO:root:# successes: 31 (96.9%)
+
+ 40%|████      | 2/5 [00:18<00:27,  9.09s/it][AINFO:root:
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+{"event": "episode", "replan_steps": 10, "completed": 32, "successes": 31, "task_id": 6, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 33
+INFO:root:# successes: 32 (97.0%)
+
+ 60%|██████    | 3/5 [00:27<00:18,  9.28s/it][AINFO:root:
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+{"event": "episode", "replan_steps": 10, "completed": 33, "successes": 32, "task_id": 6, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 34
+INFO:root:# successes: 33 (97.1%)
+
+ 80%|████████  | 4/5 [00:36<00:09,  9.11s/it][AINFO:root:
+Task: put the white mug on the plate and put the chocolate pudding to the right of the plate
+{"event": "episode", "replan_steps": 10, "completed": 34, "successes": 33, "task_id": 6, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 35
+INFO:root:# successes: 34 (97.1%)
+
+100%|██████████| 5/5 [00:45<00:00,  9.24s/it][A100%|██████████| 5/5 [00:45<00:00,  9.19s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.9714285714285714
+{"event": "episode", "replan_steps": 10, "completed": 35, "successes": 34, "task_id": 6, "trial_id": 4}
+ 70%|███████   | 7/10 [06:28<02:29, 49.74s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 36
+INFO:root:# successes: 35 (97.2%)
+
+ 20%|██        | 1/5 [00:09<00:38,  9.65s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+{"event": "episode", "replan_steps": 10, "completed": 36, "successes": 35, "task_id": 7, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 37
+INFO:root:# successes: 36 (97.3%)
+
+ 40%|████      | 2/5 [00:20<00:30, 10.11s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+{"event": "episode", "replan_steps": 10, "completed": 37, "successes": 36, "task_id": 7, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 38
+INFO:root:# successes: 37 (97.4%)
+
+ 60%|██████    | 3/5 [00:30<00:20, 10.14s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+{"event": "episode", "replan_steps": 10, "completed": 38, "successes": 37, "task_id": 7, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 39
+INFO:root:# successes: 38 (97.4%)
+
+ 80%|████████  | 4/5 [00:41<00:10, 10.55s/it][AINFO:root:
+Task: put both the alphabet soup and the cream cheese box in the basket
+{"event": "episode", "replan_steps": 10, "completed": 39, "successes": 38, "task_id": 7, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 40
+INFO:root:# successes: 39 (97.5%)
+
+100%|██████████| 5/5 [00:48<00:00,  9.35s/it][A100%|██████████| 5/5 [00:48<00:00,  9.73s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.975
+{"event": "episode", "replan_steps": 10, "completed": 40, "successes": 39, "task_id": 7, "trial_id": 4}
+ 80%|████████  | 8/10 [07:17<01:39, 49.72s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put both moka pots on the stove
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 41
+INFO:root:# successes: 40 (97.6%)
+
+ 20%|██        | 1/5 [00:09<00:39,  9.90s/it][AINFO:root:
+Task: put both moka pots on the stove
+{"event": "episode", "replan_steps": 10, "completed": 41, "successes": 40, "task_id": 8, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 42
+INFO:root:# successes: 41 (97.6%)
+
+ 40%|████      | 2/5 [00:20<00:31, 10.36s/it][AINFO:root:
+Task: put both moka pots on the stove
+{"event": "episode", "replan_steps": 10, "completed": 42, "successes": 41, "task_id": 8, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: False
+INFO:root:# episodes completed so far: 43
+INFO:root:# successes: 41 (95.3%)
+
+ 60%|██████    | 3/5 [00:33<00:23, 11.52s/it][AINFO:root:
+Task: put both moka pots on the stove
+{"event": "episode", "replan_steps": 10, "completed": 43, "successes": 41, "task_id": 8, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 44
+INFO:root:# successes: 42 (95.5%)
+
+ 80%|████████  | 4/5 [00:49<00:13, 13.24s/it][AINFO:root:
+Task: put both moka pots on the stove
+{"event": "episode", "replan_steps": 10, "completed": 44, "successes": 42, "task_id": 8, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 45
+INFO:root:# successes: 43 (95.6%)
+
+100%|██████████| 5/5 [01:05<00:00, 14.24s/it][A100%|██████████| 5/5 [01:05<00:00, 13.08s/it]
+INFO:root:Current task success rate: 0.8
+INFO:root:Current total success rate: 0.9555555555555556
+{"event": "episode", "replan_steps": 10, "completed": 45, "successes": 43, "task_id": 8, "trial_id": 4}
+ 90%|█████████ | 9/10 [08:24<00:54, 54.84s/it][Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+[Warning]: datasets path /data/pi_libero/openpi/third_party/libero/libero/datasets does not exist!
+
+  0%|          | 0/5 [00:00<?, ?it/s][AINFO:root:
+Task: put the yellow and white mug in the microwave and close it
+INFO:root:Starting episode 1...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 46
+INFO:root:# successes: 44 (95.7%)
+
+ 20%|██        | 1/5 [00:09<00:39,  9.96s/it][AINFO:root:
+Task: put the yellow and white mug in the microwave and close it
+{"event": "episode", "replan_steps": 10, "completed": 46, "successes": 44, "task_id": 9, "trial_id": 0}
+INFO:root:Starting episode 2...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 47
+INFO:root:# successes: 45 (95.7%)
+
+ 40%|████      | 2/5 [00:21<00:32, 10.93s/it][AINFO:root:
+Task: put the yellow and white mug in the microwave and close it
+{"event": "episode", "replan_steps": 10, "completed": 47, "successes": 45, "task_id": 9, "trial_id": 1}
+INFO:root:Starting episode 3...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 48
+INFO:root:# successes: 46 (95.8%)
+
+ 60%|██████    | 3/5 [00:32<00:21, 10.93s/it][AINFO:root:
+Task: put the yellow and white mug in the microwave and close it
+{"event": "episode", "replan_steps": 10, "completed": 48, "successes": 46, "task_id": 9, "trial_id": 2}
+INFO:root:Starting episode 4...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 49
+INFO:root:# successes: 47 (95.9%)
+
+ 80%|████████  | 4/5 [00:42<00:10, 10.60s/it][AINFO:root:
+Task: put the yellow and white mug in the microwave and close it
+{"event": "episode", "replan_steps": 10, "completed": 49, "successes": 47, "task_id": 9, "trial_id": 3}
+INFO:root:Starting episode 5...
+INFO:root:Success: True
+INFO:root:# episodes completed so far: 50
+INFO:root:# successes: 48 (96.0%)
+
+100%|██████████| 5/5 [00:51<00:00,  9.94s/it][A100%|██████████| 5/5 [00:51<00:00, 10.28s/it]
+INFO:root:Current task success rate: 1.0
+INFO:root:Current total success rate: 0.96
+{"event": "episode", "replan_steps": 10, "completed": 50, "successes": 48, "task_id": 9, "trial_id": 4}
+100%|██████████| 10/10 [09:16<00:00, 54.06s/it]100%|██████████| 10/10 [09:16<00:00, 55.64s/it]
+INFO:root:Total success rate: 0.96
+INFO:root:Total episodes: 50
+INFO:root:Evaluation elapsed seconds: 556.359

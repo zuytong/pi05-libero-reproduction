@@ -1,0 +1,11 @@
+﻿task,successes,episodes,success_rate
+pick up the alphabet soup and place it in the basket,46,50,0.92
+pick up the cream cheese and place it in the basket,50,50,1.0
+pick up the salad dressing and place it in the basket,49,50,0.98
+pick up the bbq sauce and place it in the basket,47,50,0.94
+pick up the ketchup and place it in the basket,49,50,0.98
+pick up the tomato sauce and place it in the basket,50,50,1.0
+pick up the butter and place it in the basket,50,50,1.0
+pick up the milk and place it in the basket,50,50,1.0
+pick up the chocolate pudding and place it in the basket,50,50,1.0
+pick up the orange juice and place it in the basket,50,50,1.0

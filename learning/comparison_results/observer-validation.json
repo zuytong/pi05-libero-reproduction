@@ -1,0 +1,8 @@
+{
+  "sim_state_unchanged": true,
+  "stove_visual_properties_unchanged": true,
+  "success_signal_consistent": true,
+  "checked_steps": 15,
+  "task_id": 8,
+  "initial_state_sha256": "5f8788a5f8e2860cd939185e4729a0e036a2fe62a4abac25ca755bfd3e7c1dd5"
+}

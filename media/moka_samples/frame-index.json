@@ -1,0 +1,74 @@
+[
+  {
+    "name": "task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 0,
+    "frame_indexes": [
+      0,
+      130,
+      260,
+      389,
+      519
+    ]
+  },
+  {
+    "name": "task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 2,
+    "frame_indexes": [
+      0,
+      130,
+      260,
+      389,
+      519
+    ]
+  },
+  {
+    "name": "task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 4,
+    "frame_indexes": [
+      0,
+      130,
+      260,
+      389,
+      519
+    ]
+  },
+  {
+    "name": "task08_trial006_put_both_moka_pots_on_the_stove_failure.mp4",
+    "outcome": "failure",
+    "trial_id": 6,
+    "frame_indexes": [
+      0,
+      130,
+      260,
+      389,
+      519
+    ]
+  },
+  {
+    "name": "task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+    "outcome": "success",
+    "trial_id": 1,
+    "frame_indexes": [
+      0,
+      102,
+      205,
+      308,
+      410
+    ]
+  },
+  {
+    "name": "task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+    "outcome": "success",
+    "trial_id": 3,
+    "frame_indexes": [
+      0,
+      122,
+      244,
+      366,
+      488
+    ]
+  }
+]

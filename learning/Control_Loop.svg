@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1050" role="img" aria-label="PI0.5 LIBERO control loop">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12" fill="#516178"/></marker></defs>
+<rect width="1800" height="1050" fill="#fafbfd"/>
+<text x="60" y="82" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#25344a">PI0.5 + LIBERO | One control loop</text>
+<text x="62" y="129" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#25344a">Predict ten actions. Execute the first k. Observe again when the queue is empty.</text>
+<rect x="60" y="170" width="340" height="260" rx="18" fill="#eef5ff" stroke="#2968bd" stroke-width="2"/>
+<text x="80" y="215" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">LIBERO observation</text>
+<text x="80" y="250" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Base camera: 256 x 256 x 3</text>
+<text x="80" y="285" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Wrist camera: 256 x 256 x 3</text>
+<text x="80" y="320" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">EEF / gripper state: 8 numbers</text>
+<text x="80" y="355" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Task: one language instruction</text>
+<rect x="500" y="170" width="380" height="260" rx="18" fill="#eef5ff" stroke="#2968bd" stroke-width="2"/>
+<text x="520" y="215" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Evaluation client</text>
+<text x="520" y="250" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Rotate images 180 degrees</text>
+<text x="520" y="285" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Resize + pad to 224 x 224</text>
+<text x="520" y="320" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Pack images / state / prompt</text>
+<text x="520" y="355" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Request only if deque is empty</text>
+<rect x="1000" y="145" width="730" height="335" rx="18" fill="#edf8f4" stroke="#168268" stroke-width="2"/>
+<text x="1020" y="190" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Model service: Policy.infer</text>
+<text x="1020" y="227" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">LiberoInputs -&gt; normalize -&gt; tokenize / pad</text>
+<text x="1020" y="264" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">JAX batch = 1; split sampling RNG</text>
+<text x="1020" y="301" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">Images + language -&gt; flow sampling -&gt; 10 x 32</text>
+<text x="1020" y="338" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">Unnormalize -&gt; LiberoOutputs -&gt; 10 x 7</text>
+<text x="1020" y="372" font-family="Arial,sans-serif" font-size="18" font-weight="400" fill="#25344a">State is carried; this config disables both state-token paths.</text>
+<rect x="1050" y="580" width="630" height="220" rx="18" fill="#fff4e4" stroke="#b47113" stroke-width="2"/>
+<text x="1070" y="625" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Action deque: keep first k rows</text>
+<text x="1070" y="663" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#25344a">k = replan_steps: 1 / 5 / 10</text>
+<text x="1070" y="701" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#25344a">Discard the other predicted rows</text>
+<text x="1070" y="739" font-family="Arial,sans-serif" font-size="22" font-weight="400" fill="#25344a">popleft(): execute one row at a time</text>
+<rect x="500" y="580" width="380" height="220" rx="18" fill="#eef5ff" stroke="#2968bd" stroke-width="2"/>
+<text x="520" y="625" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">env.step: 7 controls</text>
+<text x="520" y="660" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">OSC_POSE + gripper controller</text>
+<text x="520" y="695" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Advance physics; get new image</text>
+<text x="520" y="730" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Nominal simulated control: 20 Hz</text>
+<rect x="60" y="580" width="340" height="220" rx="18" fill="#f5efff" stroke="#7857a4" stroke-width="2"/>
+<text x="80" y="625" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#25344a">Goal predicates</text>
+<text x="80" y="660" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Read the BDDL task definition</text>
+<text x="80" y="695" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">done = all required goals true</text>
+<text x="80" y="730" font-family="Arial,sans-serif" font-size="19" font-weight="400" fill="#25344a">Check after each control action</text>
+<rect x="60" y="870" width="340" height="70" rx="18" fill="#edf8f4" stroke="#168268" stroke-width="2"/>
+<text x="80" y="914" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#25344a">Success: end episode</text>
+<polyline points="400,290 490,290" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="408" y="272" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">observation</text>
+<polyline points="880,290 990,290" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="885" y="272" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">WebSocket</text>
+<polyline points="1365,480 1365,570" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="1383" y="532" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">10 x 7 actions</text>
+<polyline points="1050,685 890,685" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="916" y="667" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">one row</text>
+<polyline points="500,685 410,685" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="425" y="665" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">done?</text>
+<polyline points="880,755 945,755 945,505 230,505 230,440" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="525" y="487" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">new observation after every action</text>
+<polyline points="230,800 230,860" fill="none" stroke="#516178" stroke-width="3" marker-end="url(#arrow)"/>
+<text x="249" y="834" font-family="Arial,sans-serif" font-size="17" font-weight="400" fill="#25344a">true</text>
+<text x="500" y="889" font-family="Arial,sans-serif" font-size="24" font-weight="400" fill="#25344a">If not successful: continue until the control-step limit.</text>
+<text x="500" y="931" font-family="Arial,sans-serif" font-size="21" font-weight="400" fill="#25344a">Queue non-empty: use the next saved action; no new model request.</text>
+<text x="60" y="1013" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#25344a">Keep separate: simulated time (20 Hz), saved video (10 FPS), and wall-clock runtime.</text>
+</svg>

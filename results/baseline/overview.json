@@ -1,0 +1,30 @@
+[
+  {
+    "suite": "libero_spatial",
+    "episodes": 500,
+    "successes": 497,
+    "success_rate": 0.994,
+    "elapsed_seconds": 4313.429
+  },
+  {
+    "suite": "libero_object",
+    "episodes": 500,
+    "successes": 491,
+    "success_rate": 0.982,
+    "elapsed_seconds": 4704.704
+  },
+  {
+    "suite": "libero_goal",
+    "episodes": 500,
+    "successes": 487,
+    "success_rate": 0.974,
+    "elapsed_seconds": 4066.121
+  },
+  {
+    "suite": "libero_10",
+    "episodes": 500,
+    "successes": 469,
+    "success_rate": 0.938,
+    "elapsed_seconds": 8180.42
+  }
+]

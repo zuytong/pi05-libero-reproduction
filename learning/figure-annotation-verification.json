@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "source": "PI_Learning_Lab\\comparison_results\\figures\\moka_goal_timelines.svg",
+  "terminal_markers": 45,
+  "episodes": 15,
+  "data": "Final goal values from verified episode records"
+}

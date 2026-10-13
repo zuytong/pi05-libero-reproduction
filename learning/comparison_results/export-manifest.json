@@ -1,0 +1,1272 @@
+{
+  "root": "/data/pi_libero/learning/replan_compare_20261012_214127",
+  "files": [
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/evaluation_k1.log",
+      "relative": "evaluation_k1.log",
+      "size": 24213,
+      "sha256": "60ed73c2d01d858aa84042ffcf68db6205bca31ee46617200a4788500d4d7317",
+      "mtime_ns": 1791814853312458209
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/evaluation_k10.log",
+      "relative": "evaluation_k10.log",
+      "size": 24255,
+      "sha256": "56e28348bc97b256c2415dbf10603c8b8a81739b66f783098c58849b325bab45",
+      "mtime_ns": 1791816266521290227
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/evaluation_k5.log",
+      "relative": "evaluation_k5.log",
+      "size": 24207,
+      "sha256": "34ff5bf2b004f91d4f858ca9cb4a879c68adcbc10d932672d0a8146c28a7e04c",
+      "mtime_ns": 1791815694432735870
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/comparison_overview.png",
+      "relative": "figures/comparison_overview.png",
+      "size": 91945,
+      "sha256": "6191e69418fb8edef47d32e52745663b628c03ebd1fa7e2b9802fc341dc22be1",
+      "mtime_ns": 1791816475167376637
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/comparison_overview.svg",
+      "relative": "figures/comparison_overview.svg",
+      "size": 53640,
+      "sha256": "f0ad12fd7680735374555b767717082e01e0d3ab1e858a285a4d226da9f9b604",
+      "mtime_ns": 1791816475255375868
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/moka_goal_timelines.png",
+      "relative": "figures/moka_goal_timelines.png",
+      "size": 116896,
+      "sha256": "41678b861b14dec718276c1d244f4fb881a09d074a8af7f397496358d6d12b77",
+      "mtime_ns": 1791816476571364379
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/moka_goal_timelines.svg",
+      "relative": "figures/moka_goal_timelines.svg",
+      "size": 132555,
+      "sha256": "00dde95282229ffb2fec23f2048c4cafc22f13f3f9c6f1afc56f07638961774b",
+      "mtime_ns": 1791816476871361761
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/task_successes.png",
+      "relative": "figures/task_successes.png",
+      "size": 73600,
+      "sha256": "7a33326188f9836168f92585292e2580d38b334fd6e444a0eb09561d0f5b8ab5",
+      "mtime_ns": 1791816475747371572
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/task_successes.svg",
+      "relative": "figures/task_successes.svg",
+      "size": 48578,
+      "sha256": "5d032c0de34928acdd31040a8c5af132d5cdd6af53d5733066e2a4c9053e0618",
+      "mtime_ns": 1791816475839370769
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/wall_time_breakdown.png",
+      "relative": "figures/wall_time_breakdown.png",
+      "size": 59886,
+      "sha256": "d21ffa71ca35f2251ba6d6b289a5c031ec3da3cbd2c30b4dc6d9f252427bc750",
+      "mtime_ns": 1791816475583373004
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/figures/wall_time_breakdown.svg",
+      "relative": "figures/wall_time_breakdown.svg",
+      "size": 37540,
+      "sha256": "7bb2f41413751302fc674a9b15e8aa6fd1f5314c9b76ab11d1edfb343d1ae1a4",
+      "mtime_ns": 1791816475615372725
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/instrument_eval.py",
+      "relative": "instrument_eval.py",
+      "size": 11380,
+      "sha256": "3dd5f10dd03afb396d8f672e4a42265054b2d37bda2f0ec6172c98c42b6d38b5",
+      "mtime_ns": 1791812487940885912
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/episodes.jsonl",
+      "relative": "k1/episodes.jsonl",
+      "size": 34629,
+      "sha256": "a1fde461782bfba2dc23f9561c2499aa7304aa1682678d9b7f839e72392d3eb3",
+      "mtime_ns": 1791814853192458480
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/requests.jsonl",
+      "relative": "k1/requests.jsonl",
+      "size": 10065161,
+      "sha256": "acf2ae314286250569b7c71d4e0e79f315bfdcc7a3d39b7a251867fe8f24a88a",
+      "mtime_ns": 1791814852532459967
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/steps.jsonl",
+      "relative": "k1/steps.jsonl",
+      "size": 10787764,
+      "sha256": "d7a7dce707c1a2c5af73c8b2c14d871e21278e6fab3bfc76e830495ac09c1b4e",
+      "mtime_ns": 1791814852576459867
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k1/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 159214,
+      "sha256": "43680ad357306f485231057ee5ed33f01c6f57f1577e5c7f2a8b5806198c6bf0",
+      "mtime_ns": 1791812637196897033
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k1/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 130485,
+      "sha256": "8c668a46ebf168e38e963843c62b30c7c2116a4f230666cef9b1b3da057d96c3",
+      "mtime_ns": 1791812684544829722
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure.mp4",
+      "relative": "k1/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure.mp4",
+      "size": 204174,
+      "sha256": "610bbbc9889dc0a0b7eb0db068c619075e2b8ba5d5a422e9fd7d8586137c2357",
+      "mtime_ns": 1791812769076639058
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k1/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 112750,
+      "sha256": "bffcc485f4b0c86800bedf488df74c5b2ee6940d1b5639d79fbea5cd489d18af",
+      "mtime_ns": 1791812810088517466
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k1/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 137681,
+      "sha256": "5dee37e67da2594a874fe2cecf35eb9fe2de10b9f3e1078d3d5e31b627d68472",
+      "mtime_ns": 1791812861580340848
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k1/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 130671,
+      "sha256": "d82f565dbb71f9b6a68edfac41122d2cd88ec4ba41989cfe49096c1f8ee2ad29",
+      "mtime_ns": 1791812900944189320
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k1/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 145530,
+      "sha256": "7e328c31ed4e6bca76540ad3f052ff36b2af28e3a50cbaacd054d4c635a0e03a",
+      "mtime_ns": 1791812942040017120
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k1/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 145839,
+      "sha256": "f03f03b6ca0cad10f65d757d1522b25999a010c0de9d9db34d4dbafbfc554d24",
+      "mtime_ns": 1791812970843888489
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k1/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 157563,
+      "sha256": "a591f6c92c5ed6688d93b29214a9ad78aa7b71ab623f29c9a18db366e0720af3",
+      "mtime_ns": 1791813002087742033
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k1/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 162052,
+      "sha256": "6cf9fc001d74721807b7a0fee89216848c75ab9aa05ca3ada46aa7f0ddc7e053",
+      "mtime_ns": 1791813049635506259
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k1/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 121588,
+      "sha256": "cec854bbd9ac0c37f52dec2791dc383c64f7793c02fbc5fecb6a1e912ed55c53",
+      "mtime_ns": 1791813085879316840
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k1/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 145077,
+      "sha256": "2c22ac482c47992728764ae532e42aa5fca778172a9de2e86b6a4733e8a5af96",
+      "mtime_ns": 1791813122811115842
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k1/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 131338,
+      "sha256": "46497be380b4f13f229a9141f194b6931db4a16bd1870b52de079dfdcbb5ed28",
+      "mtime_ns": 1791813149138967950
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k1/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 119741,
+      "sha256": "7ba87ccc6f9fcf95a95472ec61e295fedb5259af61727f59c8b472e57d43f0fe",
+      "mtime_ns": 1791813175298817418
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k1/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 134515,
+      "sha256": "d50c5d8c232e9d4e0040ddd7ba206e985c300b7858b0db6763afdb87d760293f",
+      "mtime_ns": 1791813211346604464
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k1/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 151606,
+      "sha256": "1122e1518082876373b83733877317122f324b813b982dee69164c3a57bd8f9f",
+      "mtime_ns": 1791813255854333289
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k1/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 114510,
+      "sha256": "28f6da566cb9f1f511f8f683d2aaf8f01ed1c0b6ec17e1afd27899db820802c3",
+      "mtime_ns": 1791813288538128772
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k1/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 144211,
+      "sha256": "2959523f345149abaac0814abf4850e8b6630d99643940992dce862e6edabf27",
+      "mtime_ns": 1791813328941870109
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k1/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 125696,
+      "sha256": "a5e24eeee0592cb54164e66646c146c0d14c9334d81512135a7e9ce5e51f0e6c",
+      "mtime_ns": 1791813363373644925
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k1/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 141067,
+      "sha256": "6484ad3a89c48388c643733f0033020fd577bd49bdcae5c34580ae1e7191b25b",
+      "mtime_ns": 1791813400829395356
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k1/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 101658,
+      "sha256": "bb188720aa78d5d50f9f5a0e4d83708005e92f089d1014d0ddce70790a2bda03",
+      "mtime_ns": 1791813440973122911
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k1/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 95699,
+      "sha256": "511b090d9e1cfcea0bf01a2eaf3b3de906c159bc9be97d589dc29c7174b6c0a7",
+      "mtime_ns": 1791813474148894149
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k1/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 93488,
+      "sha256": "39309b3ffbd08785bc12774efc6f48f575b143c6c4c9a069f52dedf5e16352f6",
+      "mtime_ns": 1791813506968664852
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k1/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 100054,
+      "sha256": "d6d7d9582269f7c966fee249fbdbde394c073a7863e2259578496616c971e60b",
+      "mtime_ns": 1791813542964410160
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k1/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 112507,
+      "sha256": "52db4033f99e12cde77185aa6e5bb2caf96cd0794e5956f0d9fcd86197671477",
+      "mtime_ns": 1791813583432120099
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k1/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 66846,
+      "sha256": "986a606d1b979f771ee202236489692dd603494708dc5e4635d6b9adda2610c5",
+      "mtime_ns": 1791813609151933829
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k1/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 76739,
+      "sha256": "6cf4e8addd009e0af0b635240ef967242a492405843ca39e9d71ac6bdba733ab",
+      "mtime_ns": 1791813636123736982
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k1/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 99477,
+      "sha256": "8b1387e2412018d96c32a706d9d44732457ed5bf7f539473ebe5047301a4ad6f",
+      "mtime_ns": 1791813689019346754
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k1/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 61691,
+      "sha256": "d4a7b4a218e8874802b992d274140691af5f5616ee9549128dc4285106434bac",
+      "mtime_ns": 1791813712567171370
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "relative": "k1/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "size": 154261,
+      "sha256": "8b076a04c07fb035155f0c0615a8935b7aa52f2d258d64f644ca61a5b660de90",
+      "mtime_ns": 1791813785826619769
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k1/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 110714,
+      "sha256": "3364b190266c6e4c46f288ff8b2f621dc341a52d74f12a95f4fb21f12ccb7fec",
+      "mtime_ns": 1791813820830353290
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k1/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 120527,
+      "sha256": "ca1f1eabec4597b8adba4417dce10c4d361e5981818aae3065d4c408f18e77de",
+      "mtime_ns": 1791813854946091911
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k1/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 118237,
+      "sha256": "56d4fd03ee4d3c9d9a965861f300e64204afd10bc003aebe1cce5778871ddbce",
+      "mtime_ns": 1791813886861846011
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k1/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 200551,
+      "sha256": "2023ef3c5db39395a1347fe40db105fc870cda599f42ff19b503b9ccc55a8d7c",
+      "mtime_ns": 1791813954185323257
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k1/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 112609,
+      "sha256": "e28e4eb47fdfca646193856ecbacef89f7074880498d733c6e0c194ed3a89d15",
+      "mtime_ns": 1791813985249080374
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k1/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 190183,
+      "sha256": "d5fe38fa1e88c25bf8f6b696265f9e8bfbc5bc50d258cc7799c61f03d502e9dd",
+      "mtime_ns": 1791814061472480322
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k1/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 134181,
+      "sha256": "76573f2605495da620a3922fbf7fe5fdaedad33095d290fe1edeeccd4067a08f",
+      "mtime_ns": 1791814103996143294
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k1/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 140859,
+      "sha256": "e8d4df60193be7d48aed962154027eacdf337e6587a40c123b3378f8ff1808ff",
+      "mtime_ns": 1791814151047768687
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k1/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 135657,
+      "sha256": "438d7a671e0eeb7d1730a6e9ee66936e96cb61815e3c3f7eaca4a3f9eb0499cd",
+      "mtime_ns": 1791814199603380400
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k1/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 155959,
+      "sha256": "5f11085e7b94e15e0c33a71b3246a70679b06913aedd0e9b99408e5282399677",
+      "mtime_ns": 1791814254991518792
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k1/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 205502,
+      "sha256": "2e21c6331e4e326a2aade7f4732a267250cb409f185cf979099efe5596aae952",
+      "mtime_ns": 1791814330331988761
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task08_trial001_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k1/videos/task08_trial001_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 253566,
+      "sha256": "053f6c275431b6870b67f2d58caba0140e43de323faed53a6200da2ba1f63195",
+      "mtime_ns": 1791814404452322602
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k1/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 210820,
+      "sha256": "e60b67b1fa9390ec3d2eb97d5f757d0321774b4e0826827c7ebfc31789241a95",
+      "mtime_ns": 1791814480664551138
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task08_trial003_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k1/videos/task08_trial003_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 249159,
+      "sha256": "89c338e67ea2fd9fc502c53059260f28a7beaf4b48f0bfeb7924d8884a34fc54",
+      "mtime_ns": 1791814554468676646
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k1/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 261666,
+      "sha256": "cc3105f7fff69af82f9dc8560f54b0fb8beb28cb0ccd806c46b08dbfe35ee24e",
+      "mtime_ns": 1791814623000720015
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k1/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 132404,
+      "sha256": "1114ef01743a621611735ad9feaf95745a42527e8c19b4737517d29af39bda18",
+      "mtime_ns": 1791814662500716583
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k1/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 147673,
+      "sha256": "35094175591c5778c0990bf026209447090998cbc691585bdb528d2461ec22f6",
+      "mtime_ns": 1791814703944692725
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k1/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 172302,
+      "sha256": "44be56baac03405df152ed37f8584824b5fd3fef6e137a61e04e8de46875a0a5",
+      "mtime_ns": 1791814761256628478
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k1/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 143293,
+      "sha256": "7dac080de2d9fd402d7187a0c9cd3c3b114ac2984b63ea1f57e1da617764f068",
+      "mtime_ns": 1791814802676561455
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k1/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k1/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 177978,
+      "sha256": "05560783556fbc45374a3564a867ddc411927d6d4e161b6b6bf720dd2c09e113",
+      "mtime_ns": 1791814853180458507
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/episodes.jsonl",
+      "relative": "k10/episodes.jsonl",
+      "size": 34581,
+      "sha256": "24d6a6383b6d08623095a979884457aa33f893a275e44433cf46ed64989f28d0",
+      "mtime_ns": 1791816266369291697
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/requests.jsonl",
+      "relative": "k10/requests.jsonl",
+      "size": 2722824,
+      "sha256": "5571db50228b937b77911bf70db91222328077be95626e5f48c9a8df50728f60",
+      "mtime_ns": 1791816265757296844
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/steps.jsonl",
+      "relative": "k10/steps.jsonl",
+      "size": 9178013,
+      "sha256": "4c34558ff3f36ae1a03d86bee1f882b4b30e79c718e7c476d76a1d40d0a1a65d",
+      "mtime_ns": 1791816265813296486
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k10/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 122617,
+      "sha256": "69c25115cb1a2daa65e10542c7fbbc51bf620676e1d3bae360b48f58f219d8d2",
+      "mtime_ns": 1791815743544454427
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k10/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 122938,
+      "sha256": "7ec479ca5125661b26b7590413fb2a9d47ff419086f763e4be6baaa6ae1e94d6",
+      "mtime_ns": 1791815755880383167
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k10/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 119563,
+      "sha256": "ee5b9ba18a651d97475d21a90f4c63fbe7132a16d4c9657cd009c3cd9b7000c3",
+      "mtime_ns": 1791815767716314593
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k10/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 108787,
+      "sha256": "1b3601a19552ebede2fff3dcbd1978dd40ca86e4817a3f6af17be637d7572608",
+      "mtime_ns": 1791815779112248381
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k10/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 122468,
+      "sha256": "b13b1a8fee776f2bb05bc26f16adf8921d0a3b686bf26b78dcbdfa73b55bdcbe",
+      "mtime_ns": 1791815791316177281
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k10/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 133982,
+      "sha256": "d2bea62a6ede23e5446ddfdc2db4f3ccbd76d11082a7be571f60a28d2305f9c7",
+      "mtime_ns": 1791815803148108159
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k10/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 133168,
+      "sha256": "738d9307c34691ffef3ffaaa38304168443daa2ec81ea0545500e476c53f89e8",
+      "mtime_ns": 1791815814392042301
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k10/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 127718,
+      "sha256": "b9cfdfedb9e17d857d094988f92787bc7b52c3e5ebf68a8b5a7dd67da359b5f0",
+      "mtime_ns": 1791815825023979882
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k10/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 169721,
+      "sha256": "79fb37c21e4a139aafdfd27708b118ebf69108348446e3564eea225de4b663cc",
+      "mtime_ns": 1791815837451906739
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k10/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 135596,
+      "sha256": "f7038d486d5b5a654521394214dd75fff1d67c5f9f5539b7072f5aebe0ddb7a2",
+      "mtime_ns": 1791815848535841348
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k10/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 115895,
+      "sha256": "894b424974c08540b4d8ce4084db75a1d37ead4af73fcdd98dba5da1f76b6fc2",
+      "mtime_ns": 1791815858415782937
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k10/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 168947,
+      "sha256": "061fb0b8d75f244b59ab3698c7c7926f863eb23f330d9a4d7f345dc73b28f248",
+      "mtime_ns": 1791815871119707664
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k10/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 113280,
+      "sha256": "326bc6e9aa46294e996040f4f956c3c1a864eb0857f194801f9671be16d867b9",
+      "mtime_ns": 1791815880587651445
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k10/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 133195,
+      "sha256": "789f94a767b9ef4ea1de1282fe40400aee59cd2a09da43f74a9a907aca4c4096",
+      "mtime_ns": 1791815890855590361
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k10/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 116966,
+      "sha256": "b5f323c839c44afedab81aaa90da516d964031824bb304178ee5a8353777ad41",
+      "mtime_ns": 1791815900211534603
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k10/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 123069,
+      "sha256": "acf0a8ac8b3a37f9283975c22508ef294effb76dde2d58006bac43fdc745d373",
+      "mtime_ns": 1791815911439467565
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k10/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 111448,
+      "sha256": "5b26075ad1b01749a086bc9f282c5745ff02f80246c12038edbf653e1e61f4cb",
+      "mtime_ns": 1791815920887411050
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k10/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 147812,
+      "sha256": "ce9da5e0d3eb5ac6099b1d5b3a742dcf1bc0d3fa16dfd14bf1deddcec0278eb8",
+      "mtime_ns": 1791815932415341970
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k10/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 139889,
+      "sha256": "853f901251df149dd922d19fcf675fffc14c9eb583d27a556c9f678f57c16281",
+      "mtime_ns": 1791815942843279366
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k10/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 118844,
+      "sha256": "763b27c53f91abe36d11d648469ae17945ab0f4a4d64396fee25aeea8cbdd18a",
+      "mtime_ns": 1791815952267222696
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k10/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 102681,
+      "sha256": "cb0fb7f8e897aca4f15e706fa526bb07516b1af5fb2eeaba1482c8a96db060e8",
+      "mtime_ns": 1791815965643142115
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k10/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 100157,
+      "sha256": "19a8b1c4784d061b2d2639061e0a3d6162e99f30a460259158edb7cbb96700af",
+      "mtime_ns": 1791815975803080795
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k10/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 100416,
+      "sha256": "f64648e8bbe4af91a120860bc773c563431861fa3d1c23b8158b0a0c65b06f87",
+      "mtime_ns": 1791815985715020879
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k10/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 97952,
+      "sha256": "99862451cf575f1795b7007e31165a4a1794a05c4f301e7d9728712197bbea97",
+      "mtime_ns": 1791815995902959203
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_failure.mp4",
+      "relative": "k10/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_failure.mp4",
+      "size": 141610,
+      "sha256": "8d29325baccf480a163e3d51211791328d23dd705465032cebb770cb355d5f64",
+      "mtime_ns": 1791816017094830615
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k10/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 64060,
+      "sha256": "62335aabc5ef41a0b81658d98d7ca7ec91a877f6ccf65965cddfaa4023872e03",
+      "mtime_ns": 1791816025014782459
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k10/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 68030,
+      "sha256": "1da8b07aadadb4007d9714810334180ca0677825ba8b4e36cb4415e30b9b0623",
+      "mtime_ns": 1791816031598742385
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k10/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 71927,
+      "sha256": "5d8b4e172d1925edf82a8184650a0e5e7e624aeaa19d7a566093be63ababf744",
+      "mtime_ns": 1791816039330695280
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k10/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 67324,
+      "sha256": "e181254e8b402ed2b03cf7e45cfce600dc3425c1b35c8c1ef73e22182e76d30c",
+      "mtime_ns": 1791816044462663986
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k10/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 64527,
+      "sha256": "16559ba7aa6d1a5f46108be26091decb1ef1aee4731aeba9e2c4cdd6b3872d69",
+      "mtime_ns": 1791816051270622439
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k10/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 111687,
+      "sha256": "0d3e4eb14f27be7fb86d622dbb5e1ded9ca20b7327dbd1ac5b2b796a67ac0db2",
+      "mtime_ns": 1791816061286561248
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k10/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 111507,
+      "sha256": "3d21221f62a8b5686baecd34f68c0f1afeb534c1f25bb8690260a87df3869035",
+      "mtime_ns": 1791816070474505046
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k10/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 124300,
+      "sha256": "4d9b6e6e11bf3014173cae821321c6d5ae6547824ad71ec2b010460f28d4460d",
+      "mtime_ns": 1791816079994446746
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k10/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 104443,
+      "sha256": "d808b34f552ebcef1611401fea31e62fed6c8e7b32a73551595b2b080c99b6c0",
+      "mtime_ns": 1791816088838392523
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k10/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 110470,
+      "sha256": "1b8e59e27bfac45d522996b1509f2480154a72063bf598be4e2e71c5ef48ea2f",
+      "mtime_ns": 1791816098294334483
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k10/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 102853,
+      "sha256": "c0000945d377186ee5d48791105ba149dd0217f9fc5e0186f0d998039fd89672",
+      "mtime_ns": 1791816108958268952
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k10/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 117757,
+      "sha256": "0f3bfdc6451cee6e3ef57d19351ad52fe645b6e25df2978854a0387f524a2211",
+      "mtime_ns": 1791816119394204742
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k10/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 118840,
+      "sha256": "1f7121fae0b473bcb7cdffc67249a02fec4be38a61e7c88bd5fcaed01e009f67",
+      "mtime_ns": 1791816129574142035
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k10/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 123198,
+      "sha256": "04de11d7074102d7856a2f42c4b6e99ef76db4ffb83c2dc34b105ccc96dad9f2",
+      "mtime_ns": 1791816140734073209
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k10/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 128108,
+      "sha256": "4ee952c5a8302a8acb6efd58a0f1bbcc6e3c344f81e715697b0757003efede31",
+      "mtime_ns": 1791816147974028514
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task08_trial000_put_both_moka_pots_on_the_stove_success.mp4",
+      "relative": "k10/videos/task08_trial000_put_both_moka_pots_on_the_stove_success.mp4",
+      "size": 185527,
+      "sha256": "b076cb73f8dad787416f0d2a6646e819ff3cf85877bcd5d709e156dac8ac66fb",
+      "mtime_ns": 1791816158613962766
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+      "relative": "k10/videos/task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+      "size": 196880,
+      "sha256": "121e703d12d08515839ebe527c8a0ae28c33081ce77848a0513b819a69e727fc",
+      "mtime_ns": 1791816169301896650
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k10/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 195881,
+      "sha256": "d922c208a537458f50025c074aab936b5e1d03fd3f86e5d1c82df788f39c8364",
+      "mtime_ns": 1791816182201816750
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "relative": "k10/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "size": 190566,
+      "sha256": "37bcc2d6b0a0254658be87515e85d07f2cf633d02bbb9a4e00bac4e35dc817d4",
+      "mtime_ns": 1791816198077718278
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task08_trial004_put_both_moka_pots_on_the_stove_success.mp4",
+      "relative": "k10/videos/task08_trial004_put_both_moka_pots_on_the_stove_success.mp4",
+      "size": 194778,
+      "sha256": "ae5c93a044275e95acde137dcd6444eee6b4ce7144dd1118b0357ccd11d70434",
+      "mtime_ns": 1791816214101618736
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k10/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 121670,
+      "sha256": "787b9c430c3617e5b08780086537726e0326b2498702979fc5fa3616f9d03a4b",
+      "mtime_ns": 1791816224937551336
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k10/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 152332,
+      "sha256": "46cd03221e8d507152332f0d1a3c2e626410fbccd4e98c8bd7c264ca46636dac",
+      "mtime_ns": 1791816236549479034
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k10/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 120331,
+      "sha256": "e2820f40ef937af528118fbd7460ceafac9adf781955f48861df08bbd88d636e",
+      "mtime_ns": 1791816247485410872
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k10/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 131653,
+      "sha256": "f8478db957c57e09809136f931fb0444d22647fcaaf9fc993ff858fa89a2450a",
+      "mtime_ns": 1791816257569347964
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k10/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k10/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 135049,
+      "sha256": "f9e240864db5993b5b862a25a7e22b800418d1b341a33dbf384942ba002ffda5",
+      "mtime_ns": 1791816266357291813
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/episodes.jsonl",
+      "relative": "k5/episodes.jsonl",
+      "size": 34556,
+      "sha256": "6e5033ef0a64589c7e86b817d4bb6d3f61098f949c998a590e849688919e9d68",
+      "mtime_ns": 1791815694308736576
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/requests.jsonl",
+      "relative": "k5/requests.jsonl",
+      "size": 3534377,
+      "sha256": "34e5e9ea95d13b6dd12f0e4676238c3101d96537b37efc6d8bc865c7af7edf87",
+      "mtime_ns": 1791815693720739923
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/steps.jsonl",
+      "relative": "k5/steps.jsonl",
+      "size": 9721133,
+      "sha256": "72ca12adfb327026bdd5e83b7dd9584c690e452b6f3c7669a97c8c4e9e30d023",
+      "mtime_ns": 1791815693804739445
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k5/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 120791,
+      "sha256": "77c6f881f78322632da0621981cab75fc93ca97782b0b38b8384c49bf0001fa6",
+      "mtime_ns": 1791814904048333338
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k5/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 122065,
+      "sha256": "22f581a4d0ae96cfa8b183601647970ffe3283962a87c7e872477caafb776523",
+      "mtime_ns": 1791814915628302044
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k5/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 106554,
+      "sha256": "9d19ce43c33ea599f4303ed51a556f8c5223095ea77cef6df593564fbaa5f7ec",
+      "mtime_ns": 1791814928800265251
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k5/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 123327,
+      "sha256": "86d43fe07b1e902b3f8af6d5a360956145298bd96042b22e02b4f43de19ffa5d",
+      "mtime_ns": 1791814945872215713
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "relative": "k5/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "size": 134639,
+      "sha256": "a9b5961354aae9096c0c1f82c46d56daf4f653940e220a5ef46f6c8b9e607f76",
+      "mtime_ns": 1791814966752152379
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k5/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 141747,
+      "sha256": "5e3db37f3c82bcaee6766c82113af656c6a8a26e8d6ba86a9e9614249c492a82",
+      "mtime_ns": 1791814983452099627
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k5/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 151129,
+      "sha256": "cb3bc9f53d167f609a3be7d24d336688789045470ae16f60bbfa52f4764017fa",
+      "mtime_ns": 1791814998076051953
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k5/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 177036,
+      "sha256": "1a5912ad66b78d9f35518af13dd0a0df8aeda7f3eac05e5b517a4db20eb738b0",
+      "mtime_ns": 1791815013124001494
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k5/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 156820,
+      "sha256": "76625358cbf6972244c92ef0ff386a4e60bae4bb24838a7560d5bc096d50f523",
+      "mtime_ns": 1791815030163942692
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "relative": "k5/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "size": 143636,
+      "sha256": "9c54066f1f5d71dcbaadb7596b46024de5a61171af4b13a5eda4773b4c04ab62",
+      "mtime_ns": 1791815047199882196
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k5/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 114765,
+      "sha256": "29f13f855b2b54c443a480260faef18739c5f694bc01eceda97f8698db239359",
+      "mtime_ns": 1791815061087831653
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k5/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 145113,
+      "sha256": "9571b93e3afbf63e693b2302983c046308b4e8a1e14ceb440fa43e86c3edbc43",
+      "mtime_ns": 1791815077471770652
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k5/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 126571,
+      "sha256": "91fb2780d7c5a3d72fb75fc3ce9e7bb8a8473be9df5f317bfc456729b7a7d372",
+      "mtime_ns": 1791815092247714404
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k5/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 130980,
+      "sha256": "e3f373d3168896782a77227e77a3ac66e56e041ec81fd482655c5f6e1fd132d6",
+      "mtime_ns": 1791815106495659083
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "relative": "k5/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "size": 118450,
+      "sha256": "568550277659532bc351ef1857b88419b0def12baf4828872da614121482fb41",
+      "mtime_ns": 1791815119223608792
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k5/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 112735,
+      "sha256": "3258dd32a9e47a66a4ddea70003f28806b669a76c79b35da5c35897d3d28fe5f",
+      "mtime_ns": 1791815132815554202
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k5/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 118455,
+      "sha256": "982e0d706bd8a245a5bc91242a56e8c9ab3ef69248aeedea36d99b4f453f7f90",
+      "mtime_ns": 1791815145871500926
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k5/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 138956,
+      "sha256": "e5022e0a64c90d4be89f7cf10b233c3c23276a70949cd738530462ac72baee22",
+      "mtime_ns": 1791815160627439750
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k5/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 129058,
+      "sha256": "49ae5eb638b4583621a28246b0d9af50bfb48e8bc2392f69bc9c9ebff34bed3e",
+      "mtime_ns": 1791815174683380551
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "relative": "k5/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "size": 123642,
+      "sha256": "e37f2034b4ce9a4ce5f10583c4c473adb45092e0b540308e1d7846ea00b031ed",
+      "mtime_ns": 1791815187891324124
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k5/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 96958,
+      "sha256": "b7262f23e7a3f1439f436501422ef0b0417ef1ced1e46dfb181e3021f4dccf87",
+      "mtime_ns": 1791815204611251614
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k5/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 99001,
+      "sha256": "5ffec3491dd0954bf99d084d0cab477f16fb56f885e65c0d4021e94257ea7a26",
+      "mtime_ns": 1791815218743189412
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k5/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 100909,
+      "sha256": "7dda6c345c1ee7cbe9317e4cf308f90bfcf86d336ab16cf3b54c1ef4434a80f6",
+      "mtime_ns": 1791815232651127401
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k5/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 96504,
+      "sha256": "4438aad6ca094f56e1848f6a1dc14ca6a1a7e20c9b46f49b96e254e11260aa3f",
+      "mtime_ns": 1791815246567064587
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "relative": "k5/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "size": 100377,
+      "sha256": "df14c5cd47055aecd6be04b8499ec57c38b1cb112b35dad334c6c0a2e30969d4",
+      "mtime_ns": 1791815261538996174
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k5/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 66323,
+      "sha256": "714cdaa333df20484b83a974bf8d4f5c1d272a1bd26eae6cda49755d4346ab90",
+      "mtime_ns": 1791815269414959846
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "relative": "k5/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "size": 147071,
+      "sha256": "13167a3ab1dcacfa546d9e87324f0b1938f3033dc180cfe86879d965bebafcd2",
+      "mtime_ns": 1791815297046830606
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k5/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 66660,
+      "sha256": "4c4bb1419f947ae529eb977b34e1ba8cb240bd3f6d07e43edc9c1ee1ed020aa5",
+      "mtime_ns": 1791815306502785757
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k5/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 64955,
+      "sha256": "faf830ab33113c6d8abdf2686ba634e55111298340b0284abed76eae98c4019d",
+      "mtime_ns": 1791815316526737880
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "relative": "k5/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "size": 69364,
+      "sha256": "83f20f878ec221b8bbf3a561c78b700e517b76de36d4056cd8b6bbc518e3a15a",
+      "mtime_ns": 1791815326462690089
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k5/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 105657,
+      "sha256": "51a719b0d0a20cd01607f8aa6755e54189efce1ca7e31818470d85f328a08c6b",
+      "mtime_ns": 1791815339838625240
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k5/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 149171,
+      "sha256": "cd0fa6b38861b9b1caaf3b0ec8ee62ecea1eb5398f6856e1b7bd3343ccb41a80",
+      "mtime_ns": 1791815358146535547
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k5/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 145146,
+      "sha256": "6fcf5f665451b723d804f13d9a2a6e402f11d03cd589ddd1e5211c945410c2f5",
+      "mtime_ns": 1791815373390460074
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k5/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 117664,
+      "sha256": "7f99070f94aeebb4280f5def47397e8b1dec84e2e58affafed6c002001b1c0c3",
+      "mtime_ns": 1791815387394390119
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "relative": "k5/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "size": 124687,
+      "sha256": "fff68cbf86b3e7ef1065dc0d2af84f8153d83fbb348fdc1bb219653f8e92161c",
+      "mtime_ns": 1791815402154315771
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k5/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 107476,
+      "sha256": "1614284036f5493fd4138a55957a892101d6b7ca107718698c1a01b19a911390",
+      "mtime_ns": 1791815416854241106
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k5/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 128495,
+      "sha256": "e00d70b8a80af56fae8927322cd09c982fbb7adfe22df5617c1579c4e9625d32",
+      "mtime_ns": 1791815432322161893
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k5/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 118926,
+      "sha256": "8006fec583dde076c250292d2184e9dff8ae8a5d1f39a881e0606fa8e4c8d97a",
+      "mtime_ns": 1791815446762087366
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k5/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 123623,
+      "sha256": "ccf4aab22d89fa938707f870bcf0bee004a8694b04bd32b4c6e0770c3077fd57",
+      "mtime_ns": 1791815462542005303
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "relative": "k5/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "size": 149276,
+      "sha256": "bcc6a696772de56eda001a43b05afdc9cb86ba6773af474b12a9ede570e5036a",
+      "mtime_ns": 1791815481977903362
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k5/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 218418,
+      "sha256": "53a6eeae309f7ed3e5a0e6a71b9742b2a062076bbf8beaad8770886676267534",
+      "mtime_ns": 1791815512433741788
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task08_trial001_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k5/videos/task08_trial001_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 203062,
+      "sha256": "fb1a04e867c8c2f857b971fef18b7d6bb507682b970977c933f3ea4b273fbaae",
+      "mtime_ns": 1791815542325581126
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k5/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 217195,
+      "sha256": "0c9eac1b0cef6d8dee43e543545d7a08a7b8c8819ff702bd984d9c3b05ee8c2f",
+      "mtime_ns": 1791815571193424141
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "relative": "k5/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "size": 182637,
+      "sha256": "f6a04521c81e07395c36f1e30092ee81c8b9c35006a162129448c94d493ed33c",
+      "mtime_ns": 1791815592689306127
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "relative": "k5/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "size": 254743,
+      "sha256": "f12131a1320b9a2204f7252a3fa02eca9eeec7c22afe59e2681aff64222110e7",
+      "mtime_ns": 1791815620525151965
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k5/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 123435,
+      "sha256": "6ab08ee624b26e1bbdf4feaa44a0d4ccd6d34c7ebdf4f1b77e5bcd103fa9be7a",
+      "mtime_ns": 1791815635293069589
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k5/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 121958,
+      "sha256": "d7c4afc2f7adf5583a08b4259f5516b387018b405a558e6f182a75ae7e3f2125",
+      "mtime_ns": 1791815648584995109
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k5/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 124570,
+      "sha256": "a574e5f5a174f8b2df8bbaa29e52d2baa111bfa49b66dec413212bc6b6e2bee7",
+      "mtime_ns": 1791815662892914590
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k5/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 153264,
+      "sha256": "666c522778a96bd93a1c96668d6b4efd4163fb45e470c6e3a628609cc070461d",
+      "mtime_ns": 1791815680400815583
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/k5/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "relative": "k5/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "size": 126907,
+      "sha256": "08379d87e24527a1f34a2339c95eef13265ca7c0aff7621c0fc93a3499cf299e",
+      "mtime_ns": 1791815694288736690
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/observer-validation.json",
+      "relative": "observer-validation.json",
+      "size": 248,
+      "sha256": "0d051e66e85129f31431b3983b2a1b53531feb89ed792899c465f296b3ed960e",
+      "mtime_ns": 1791812502984904307
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/plot_comparison.py",
+      "relative": "plot_comparison.py",
+      "size": 6547,
+      "sha256": "fd2405a6bdaeb7d8c54003c5755e414318412e31b2f9bf627a30e864f329e68a",
+      "mtime_ns": 1791816472055403830
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/progress.json",
+      "relative": "progress.json",
+      "size": 2055,
+      "sha256": "5c57ea017289e5552ce1613ddddefb5f9e8897facbd6e9922a9a9a5b0ab33a54",
+      "mtime_ns": 1791816267497280789
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/run_comparison.py",
+      "relative": "run_comparison.py",
+      "size": 6519,
+      "sha256": "9010789a99ef324e717a3a0e333001ee1128e57cb2d58e87e585c5f0a9159e4f",
+      "mtime_ns": 1791812487940885912
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/server_k1.log",
+      "relative": "server_k1.log",
+      "size": 2099,
+      "sha256": "420a152d8d1daa5ab331b4bad9d6b7cf340873d32271668e10ed66cb236de4d0",
+      "mtime_ns": 1791814853684457369,
+      "original_sha256": "6fbe1094da65ec72041a536dd41cb06b49e02e1ec13580c7b46de84d25c6692d",
+      "transformation": "host identity line omitted"
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/server_k10.log",
+      "relative": "server_k10.log",
+      "size": 2099,
+      "sha256": "e6486eeefc99d927aecaa0f09d1cafdbc15214ab4e614bcac022218ebf3b3c41",
+      "mtime_ns": 1791816267025285352,
+      "original_sha256": "355f7ca6f6a503e60700b035973f53089234c5421b8b84faee23ec77a2a00d0b",
+      "transformation": "host identity line omitted"
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/server_k5.log",
+      "relative": "server_k5.log",
+      "size": 2099,
+      "sha256": "4377cd297c59c2d2dc92953cb3e7a72a41d38f0f8978a0f56b8c5a24c87ca2b1",
+      "mtime_ns": 1791815694784733866,
+      "original_sha256": "b0acfbcd7534b7e1def66eb3dfd890e871daec4ddc1418e887b036340d1852f7",
+      "transformation": "host identity line omitted"
+    },
+    {
+      "source": "/data/pi_libero/learning/replan_compare_20261012_214127/video-verification.json",
+      "relative": "video-verification.json",
+      "size": 29726,
+      "sha256": "8886b544916af97023e99e4bdbe6668fc5e0eb8c09c19d3d86fed776a24db86e",
+      "mtime_ns": 1791816492855222733
+    }
+  ],
+  "repository_copy": {
+    "redacted_files": [
+      "server_k1.log",
+      "server_k10.log",
+      "server_k5.log"
+    ],
+    "unmodified_local_archive_preserved": true
+  }
+}

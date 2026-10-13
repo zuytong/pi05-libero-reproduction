@@ -1,0 +1,59 @@
+{
+  "status": "complete",
+  "started_utc": "2026-10-12T13:41:28.206252+00:00",
+  "output": "/data/pi_libero/learning/replan_compare_20261012_214127",
+  "port": 8001,
+  "trials_per_task": 5,
+  "seed": 7,
+  "conditions": [
+    1,
+    5,
+    10
+  ],
+  "source_hashes_before": {
+    "examples/libero/main_recorded.py": "d05d6294db09daf78c2aa3a8fcf3f01ba91ba75bb4eafe87577ab8dd58c46dab",
+    "src/openpi/policies/policy.py": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+    "src/openpi/policies/libero_policy.py": "d8679d99facc3fef48da07406081b20709ed872fcefdf7de67ede99422d623fa",
+    "src/openpi/training/config.py": "c34231f888dba5dc981d808765b3d98775ab845b04313bf53fcecd567c520b0d"
+  },
+  "runs": [
+    {
+      "replan_steps": 1,
+      "status": "complete",
+      "owned_server_pid": 15421,
+      "model_load_seconds": 46.03643270599969,
+      "evaluation_seconds": 2303.0637370880004,
+      "exit_code": 0,
+      "episodes": 50,
+      "successes": 43
+    },
+    {
+      "replan_steps": 5,
+      "status": "complete",
+      "owned_server_pid": 23480,
+      "model_load_seconds": 14.011096195999926,
+      "evaluation_seconds": 826.61640463,
+      "exit_code": 0,
+      "episodes": 50,
+      "successes": 45
+    },
+    {
+      "replan_steps": 10,
+      "status": "complete",
+      "owned_server_pid": 27945,
+      "model_load_seconds": 14.010728482999184,
+      "evaluation_seconds": 557.7629489789997,
+      "exit_code": 0,
+      "episodes": 50,
+      "successes": 48
+    }
+  ],
+  "source_hashes_after": {
+    "examples/libero/main_recorded.py": "d05d6294db09daf78c2aa3a8fcf3f01ba91ba75bb4eafe87577ab8dd58c46dab",
+    "src/openpi/policies/policy.py": "a2ac5236e23b11d0f5a840d4a8fef148d89dba921d5452ec5dfcd5a6ffa46f20",
+    "src/openpi/policies/libero_policy.py": "d8679d99facc3fef48da07406081b20709ed872fcefdf7de67ede99422d623fa",
+    "src/openpi/training/config.py": "c34231f888dba5dc981d808765b3d98775ab845b04313bf53fcecd567c520b0d"
+  },
+  "total_seconds": 3762.9189901709997,
+  "finished_utc": "2026-10-12T14:44:27.501528+00:00"
+}

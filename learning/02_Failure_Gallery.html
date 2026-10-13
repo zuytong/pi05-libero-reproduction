@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>双摩卡壶：观察与假设</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7fa;color:#25344a;font:17px/1.75 "Microsoft YaHei","Segoe UI",sans-serif}
+main{max-width:1160px;margin:auto;padding:40px 22px 70px}h1{font-size:34px;line-height:1.4}h2{font-size:24px;margin-top:0}
+.intro{color:#647288;max-width:930px}.card{border:1px solid #dce4ef;border-radius:17px;padding:25px;background:white;margin:23px 0}
+.toolbar{display:flex;gap:12px;align-items:center;flex-wrap:wrap}select,button{font:inherit;border:1px solid #c9d5e4;border-radius:8px;padding:7px 13px;background:white;color:#294363}button{cursor:pointer}
+.viewer{display:grid;grid-template-columns:350px 1fr;gap:28px;margin-top:20px}video{width:100%;background:#182232;border-radius:10px}
+.tag{background:#eef4fc;padding:5px 10px;border-radius:6px;color:#295d9d}.note{padding:12px 15px;background:#f4f7fb;border-left:3px solid #6287b6;margin:12px 0}
+.notice{color:#735a18;background:#fff6e3;border-radius:9px;padding:15px}img{width:100%;height:auto;border:1px solid #dce4ef;border-radius:8px}
+a{color:#2860ad}small{color:#65758b}label{color:#4d6079}.time{font-variant-numeric:tabular-nums;font-size:14px;color:#596c83;margin:8px 0}
+details{margin-top:20px}summary{cursor:pointer;font-weight:600}.goals{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.goal{background:#eff5ff;padding:14px;border-radius:9px}
+@media(max-width:760px){main{padding:22px 14px}.viewer{grid-template-columns:1fr}video{max-width:400px}.goals{grid-template-columns:1fr}h1{font-size:28px}}
+</style>
+<main>
+<small>PI LEARNING LAB · 第二课</small>
+<h1>先说你看到了什么，再说你认为为什么</h1>
+<p class="intro">这些是原 500 回合实验的六个案例，按编号选择，含四段失败和两段成功。它们帮助提出问题，不用于估计总体失败比例。</p>
+<section class="card">
+<h2>任务的三个条件必须同时成立</h2>
+<div class="goals"><div class="goal">壶 1：满足灶台区域的 On</div><div class="goal">壶 2：满足灶台区域的 On</div><div class="goal">炉子：保持开启</div></div>
+<p>On 既看目标区域几何关系，也看接触。“两个壶都在灶台附近”不能替代程序判定。初始炉子已开启。哪个先搬，与对象编号 1/2 是两件事。</p>
+</section>
+<section class="card">
+<div class="toolbar"><label for="trial">选择案例</label><select id="trial"><option value="0">000 · 失败：后续抓取停滞</option><option value="2">002 · 失败：末段翻倒</option><option value="4">004 · 失败：终局需要真值记录</option><option value="6">006 · 失败：第二次搬运较晚</option><option value="1">001 · 成功对照</option><option value="3">003 · 成功对照</option></select><span id="outcome" class="tag"></span></div>
+<div class="viewer"><div><video id="video" controls preload="metadata" aria-label="原始实验录像"></video><div id="time" class="time"></div><div id="bookmarks" class="toolbar"></div></div>
+<div><h2 id="title"></h2><div class="note"><b>观察事实</b><div id="observed"></div></div><div class="note"><b>候选解释</b><div id="hypothesis"></div></div><div class="note"><b>需要验证</b><div id="verify"></div></div></div></div>
+<p class="notice">图像在动作执行前保存；末帧可能比真正终局少一步。视频为 10 FPS，仿真控制为 20 Hz；播放器中的秒数不是服务器实际耗时。旧录像没有逐步保存目标真值，因此这里的解释保持为假设。</p>
+<details><summary>展开每秒抽帧图</summary><p><small>同一段录像每十帧抽一帧，并包含末帧。用于定位可疑时段，再返回视频连续看过程。</small></p><a id="sheetLink"><img id="sheet" alt="按时间排列的每秒视频画面"></a></details>
+</section>
+<section class="card">
+<h2>轮到你写两句话</h2>
+<p>从一个失败案例开始，按“在第几秒看到哪个物体怎样变化”写一句观察；再按“我怀疑什么，需要哪条数据才能验证”写一句假设。</p>
+<p>特别注意：夹爪还接触壶体，不自动等于失败。成功条件没有另加“必须松夹”规则。旧回合 004/006 也不能仅凭末帧认定评测有错误。</p>
+<p>完整分析见 <a href="02_Failure_Analysis_Reading.html">第二课说明</a>；已完成的 <a href="03_Comparison.html">新对比</a> 提供 On1 / On2 / 炉子三个条件的时间曲线。</p>
+</section>
+</main>
+<script>
+const cases={
+  0:{outcome:'failure',title:'搬完一个壶后，另一个没有继续推进',times:[14,25,29,50],
+     observed:'约 14–25 秒可见一个壶搬到灶台；29–51.9 秒夹爪在另一个壶旁反复调整，抽帧未见其被搬离桌面。',
+     hypothesis:'后续抓取阶段可能停滞。画面尚不能区分抓取几何、控制命令或观察误差。',
+     verify:'壶高度、夹爪控制与握持接触；哪个壶的 On 一直为假。'},
+  2:{outcome:'failure',title:'搬运之后，在放置附近失稳',times:[24,27,41,43],
+     observed:'约 24–27 秒开始搬运，在灶台附近调整较久；42–44 秒该壶翻倒到灶台右后方。',
+     hypothesis:'放置过程发生失稳；释放、碰撞和落点误差都还只是候选解释。',
+     verify:'翻倒前后动作、接触和姿态变化；不能只凭末帧确定根因。'},
+  4:{outcome:'failure',title:'外观接近完成，精确条件仍未确认',times:[19,36,43,51],
+     observed:'两次搬运都可见，第二个壶约 36–43 秒来到灶台，末段仍在调整。',
+     hypothesis:'区域 / 接触或条件同时成立的问题值得检查；不能直接归因未松夹。',
+     verify:'两个 On 的逐步真值、是否成立后又丢失、终局状态。旧回合没有这些记录。'},
+  6:{outcome:'failure',title:'第二次搬运发生得很晚',times:[28,32,49,51],
+     observed:'首个明显搬运约 30 秒后才开始；第二个壶约 50–51.9 秒才到灶台。',
+     hypothesis:'剩余控制步数可能不足，但延长预算是否能改善需要单独测试。',
+     verify:'首次完成各子目标的步数；延长步数上限的独立干预，不与重规划参数混改。'},
+  1:{outcome:'success',title:'较早完成两次搬运的对照',times:[14,22,37,40],
+     observed:'约 14 秒开始第一壶搬运，约 37–41 秒搬第二壶；原日志成功，录像 411 帧。',
+     hypothesis:'这是一个成功轨迹，不证明某个可见姿态是成功的唯一必要条件。',
+     verify:'用它对照失败阶段；精确接触状态以环境记录为准。'},
+  3:{outcome:'success',title:'较晚完成仍能成功的对照',times:[14,23,42,48],
+     observed:'第一壶约 14 秒开始搬运；第二壶约 42–48 秒搬运；日志成功，录像 489 帧。',
+     hypothesis:'接近预算末段仍可成功；它与 006 的初始状态和轨迹不同，不能直接证明多几步就能救回 006。',
+     verify:'同初始状态的受控比较，以及两个条件同时成立的确切时刻。'}
+};
+const video=document.getElementById('video');
+function refreshTime(){
+  const frame=Math.floor(video.currentTime*10);
+  document.getElementById('time').textContent='播放 '+video.currentTime.toFixed(1)+' 秒 · 约第 '+frame+' 帧 · 约 '+(frame/20).toFixed(2)+' 秒模拟控制时间（不含开头等待）';
+}
+function choose(){
+  const trial=Number(document.getElementById('trial').value);
+  const item=cases[trial];
+  const stem='task08_trial'+String(trial).padStart(3,'0')+'_put_both_moka_pots_on_the_stove_'+item.outcome;
+  video.src='../media/moka_samples/'+stem+'.mp4';
+  document.getElementById('outcome').textContent=item.outcome==='success'?'日志：成功':'日志：失败';
+  for(const key of ['title','observed','hypothesis','verify'])document.getElementById(key).textContent=item[key];
+  const sheet='failure_evidence/'+stem+'_1s.png';
+  document.getElementById('sheet').src=sheet;
+  document.getElementById('sheetLink').href=sheet;
+  const bookmarks=document.getElementById('bookmarks');
+  bookmarks.replaceChildren();
+  for(const seconds of item.times){
+    const button=document.createElement('button');
+    button.textContent=seconds+' 秒';
+    button.addEventListener('click',function(){video.currentTime=seconds;refreshTime();});
+    bookmarks.appendChild(button);
+  }
+  refreshTime();
+}
+video.addEventListener('timeupdate',refreshTime);
+video.addEventListener('loadedmetadata',refreshTime);
+document.getElementById('trial').addEventListener('change',choose);
+choose();
+</script>
+</html>

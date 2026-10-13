@@ -1,0 +1,906 @@
+{
+  "checked": 150,
+  "all_video_lengths_and_fps_match": true,
+  "videos": [
+    {
+      "video": "k1/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 406,
+      "fps": 10,
+      "control_steps": 406
+    },
+    {
+      "video": "k1/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 298,
+      "fps": 10,
+      "control_steps": 298
+    },
+    {
+      "video": "k1/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 260,
+      "fps": 10,
+      "control_steps": 260
+    },
+    {
+      "video": "k1/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 332,
+      "fps": 10,
+      "control_steps": 332
+    },
+    {
+      "video": "k1/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 246,
+      "fps": 10,
+      "control_steps": 246
+    },
+    {
+      "video": "k1/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 265,
+      "fps": 10,
+      "control_steps": 265
+    },
+    {
+      "video": "k1/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 254,
+      "fps": 10,
+      "control_steps": 254
+    },
+    {
+      "video": "k1/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 286,
+      "fps": 10,
+      "control_steps": 286
+    },
+    {
+      "video": "k1/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 307,
+      "fps": 10,
+      "control_steps": 307
+    },
+    {
+      "video": "k1/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 248,
+      "fps": 10,
+      "control_steps": 248
+    },
+    {
+      "video": "k1/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 304,
+      "fps": 10,
+      "control_steps": 304
+    },
+    {
+      "video": "k1/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 252,
+      "fps": 10,
+      "control_steps": 252
+    },
+    {
+      "video": "k1/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 247,
+      "fps": 10,
+      "control_steps": 247
+    },
+    {
+      "video": "k1/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 260,
+      "fps": 10,
+      "control_steps": 260
+    },
+    {
+      "video": "k1/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 292,
+      "fps": 10,
+      "control_steps": 292
+    },
+    {
+      "video": "k1/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 217,
+      "fps": 10,
+      "control_steps": 217
+    },
+    {
+      "video": "k1/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 272,
+      "fps": 10,
+      "control_steps": 272
+    },
+    {
+      "video": "k1/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 236,
+      "fps": 10,
+      "control_steps": 236
+    },
+    {
+      "video": "k1/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 254,
+      "fps": 10,
+      "control_steps": 254
+    },
+    {
+      "video": "k1/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 244,
+      "fps": 10,
+      "control_steps": 244
+    },
+    {
+      "video": "k1/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 214,
+      "fps": 10,
+      "control_steps": 214
+    },
+    {
+      "video": "k1/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 211,
+      "fps": 10,
+      "control_steps": 211
+    },
+    {
+      "video": "k1/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 231,
+      "fps": 10,
+      "control_steps": 231
+    },
+    {
+      "video": "k1/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 260,
+      "fps": 10,
+      "control_steps": 260
+    },
+    {
+      "video": "k1/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 170,
+      "fps": 10,
+      "control_steps": 170
+    },
+    {
+      "video": "k1/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 188,
+      "fps": 10,
+      "control_steps": 188
+    },
+    {
+      "video": "k1/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 367,
+      "fps": 10,
+      "control_steps": 367
+    },
+    {
+      "video": "k1/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 163,
+      "fps": 10,
+      "control_steps": 163
+    },
+    {
+      "video": "k1/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 230,
+      "fps": 10,
+      "control_steps": 230
+    },
+    {
+      "video": "k1/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 230,
+      "fps": 10,
+      "control_steps": 230
+    },
+    {
+      "video": "k1/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 215,
+      "fps": 10,
+      "control_steps": 215
+    },
+    {
+      "video": "k1/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 446,
+      "fps": 10,
+      "control_steps": 446
+    },
+    {
+      "video": "k1/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 238,
+      "fps": 10,
+      "control_steps": 238
+    },
+    {
+      "video": "k1/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 511,
+      "fps": 10,
+      "control_steps": 511
+    },
+    {
+      "video": "k1/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 289,
+      "fps": 10,
+      "control_steps": 289
+    },
+    {
+      "video": "k1/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 316,
+      "fps": 10,
+      "control_steps": 316
+    },
+    {
+      "video": "k1/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 316,
+      "fps": 10,
+      "control_steps": 316
+    },
+    {
+      "video": "k1/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 373,
+      "fps": 10,
+      "control_steps": 373
+    },
+    {
+      "video": "k1/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task08_trial001_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task08_trial003_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k1/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 265,
+      "fps": 10,
+      "control_steps": 265
+    },
+    {
+      "video": "k1/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 283,
+      "fps": 10,
+      "control_steps": 283
+    },
+    {
+      "video": "k1/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 388,
+      "fps": 10,
+      "control_steps": 388
+    },
+    {
+      "video": "k1/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 282,
+      "fps": 10,
+      "control_steps": 282
+    },
+    {
+      "video": "k1/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 338,
+      "fps": 10,
+      "control_steps": 338
+    },
+    {
+      "video": "k5/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 267,
+      "fps": 10,
+      "control_steps": 267
+    },
+    {
+      "video": "k5/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 287,
+      "fps": 10,
+      "control_steps": 287
+    },
+    {
+      "video": "k5/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 245,
+      "fps": 10,
+      "control_steps": 245
+    },
+    {
+      "video": "k5/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 271,
+      "fps": 10,
+      "control_steps": 271
+    },
+    {
+      "video": "k5/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 341,
+      "fps": 10,
+      "control_steps": 341
+    },
+    {
+      "video": "k5/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 252,
+      "fps": 10,
+      "control_steps": 252
+    },
+    {
+      "video": "k5/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 283,
+      "fps": 10,
+      "control_steps": 283
+    },
+    {
+      "video": "k5/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 308,
+      "fps": 10,
+      "control_steps": 308
+    },
+    {
+      "video": "k5/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 279,
+      "fps": 10,
+      "control_steps": 279
+    },
+    {
+      "video": "k5/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 262,
+      "fps": 10,
+      "control_steps": 262
+    },
+    {
+      "video": "k5/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 227,
+      "fps": 10,
+      "control_steps": 227
+    },
+    {
+      "video": "k5/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 287,
+      "fps": 10,
+      "control_steps": 287
+    },
+    {
+      "video": "k5/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 262,
+      "fps": 10,
+      "control_steps": 262
+    },
+    {
+      "video": "k5/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 260,
+      "fps": 10,
+      "control_steps": 260
+    },
+    {
+      "video": "k5/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 227,
+      "fps": 10,
+      "control_steps": 227
+    },
+    {
+      "video": "k5/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 218,
+      "fps": 10,
+      "control_steps": 218
+    },
+    {
+      "video": "k5/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 226,
+      "fps": 10,
+      "control_steps": 226
+    },
+    {
+      "video": "k5/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 252,
+      "fps": 10,
+      "control_steps": 252
+    },
+    {
+      "video": "k5/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 244,
+      "fps": 10,
+      "control_steps": 244
+    },
+    {
+      "video": "k5/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 231,
+      "fps": 10,
+      "control_steps": 231
+    },
+    {
+      "video": "k5/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 227,
+      "fps": 10,
+      "control_steps": 227
+    },
+    {
+      "video": "k5/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 225,
+      "fps": 10,
+      "control_steps": 225
+    },
+    {
+      "video": "k5/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 222,
+      "fps": 10,
+      "control_steps": 222
+    },
+    {
+      "video": "k5/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 223,
+      "fps": 10,
+      "control_steps": 223
+    },
+    {
+      "video": "k5/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 237,
+      "fps": 10,
+      "control_steps": 237
+    },
+    {
+      "video": "k5/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 169,
+      "fps": 10,
+      "control_steps": 169
+    },
+    {
+      "video": "k5/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k5/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 161,
+      "fps": 10,
+      "control_steps": 161
+    },
+    {
+      "video": "k5/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 171,
+      "fps": 10,
+      "control_steps": 171
+    },
+    {
+      "video": "k5/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 172,
+      "fps": 10,
+      "control_steps": 172
+    },
+    {
+      "video": "k5/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 207,
+      "fps": 10,
+      "control_steps": 207
+    },
+    {
+      "video": "k5/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 311,
+      "fps": 10,
+      "control_steps": 311
+    },
+    {
+      "video": "k5/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 256,
+      "fps": 10,
+      "control_steps": 256
+    },
+    {
+      "video": "k5/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 238,
+      "fps": 10,
+      "control_steps": 238
+    },
+    {
+      "video": "k5/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 255,
+      "fps": 10,
+      "control_steps": 255
+    },
+    {
+      "video": "k5/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 239,
+      "fps": 10,
+      "control_steps": 239
+    },
+    {
+      "video": "k5/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 269,
+      "fps": 10,
+      "control_steps": 269
+    },
+    {
+      "video": "k5/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 246,
+      "fps": 10,
+      "control_steps": 246
+    },
+    {
+      "video": "k5/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 270,
+      "fps": 10,
+      "control_steps": 270
+    },
+    {
+      "video": "k5/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 343,
+      "fps": 10,
+      "control_steps": 343
+    },
+    {
+      "video": "k5/videos/task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k5/videos/task08_trial001_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k5/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k5/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 391,
+      "fps": 10,
+      "control_steps": 391
+    },
+    {
+      "video": "k5/videos/task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k5/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 244,
+      "fps": 10,
+      "control_steps": 244
+    },
+    {
+      "video": "k5/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 234,
+      "fps": 10,
+      "control_steps": 234
+    },
+    {
+      "video": "k5/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 247,
+      "fps": 10,
+      "control_steps": 247
+    },
+    {
+      "video": "k5/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 314,
+      "fps": 10,
+      "control_steps": 314
+    },
+    {
+      "video": "k5/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 242,
+      "fps": 10,
+      "control_steps": 242
+    },
+    {
+      "video": "k10/videos/task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 276,
+      "fps": 10,
+      "control_steps": 276
+    },
+    {
+      "video": "k10/videos/task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 278,
+      "fps": 10,
+      "control_steps": 278
+    },
+    {
+      "video": "k10/videos/task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 259,
+      "fps": 10,
+      "control_steps": 259
+    },
+    {
+      "video": "k10/videos/task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 257,
+      "fps": 10,
+      "control_steps": 257
+    },
+    {
+      "video": "k10/videos/task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 277,
+      "fps": 10,
+      "control_steps": 277
+    },
+    {
+      "video": "k10/videos/task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 241,
+      "fps": 10,
+      "control_steps": 241
+    },
+    {
+      "video": "k10/videos/task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 251,
+      "fps": 10,
+      "control_steps": 251
+    },
+    {
+      "video": "k10/videos/task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 240,
+      "fps": 10,
+      "control_steps": 240
+    },
+    {
+      "video": "k10/videos/task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 289,
+      "fps": 10,
+      "control_steps": 289
+    },
+    {
+      "video": "k10/videos/task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 246,
+      "fps": 10,
+      "control_steps": 246
+    },
+    {
+      "video": "k10/videos/task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 238,
+      "fps": 10,
+      "control_steps": 238
+    },
+    {
+      "video": "k10/videos/task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 332,
+      "fps": 10,
+      "control_steps": 332
+    },
+    {
+      "video": "k10/videos/task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 242,
+      "fps": 10,
+      "control_steps": 242
+    },
+    {
+      "video": "k10/videos/task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 265,
+      "fps": 10,
+      "control_steps": 265
+    },
+    {
+      "video": "k10/videos/task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 235,
+      "fps": 10,
+      "control_steps": 235
+    },
+    {
+      "video": "k10/videos/task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 225,
+      "fps": 10,
+      "control_steps": 225
+    },
+    {
+      "video": "k10/videos/task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 213,
+      "fps": 10,
+      "control_steps": 213
+    },
+    {
+      "video": "k10/videos/task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 276,
+      "fps": 10,
+      "control_steps": 276
+    },
+    {
+      "video": "k10/videos/task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 259,
+      "fps": 10,
+      "control_steps": 259
+    },
+    {
+      "video": "k10/videos/task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 229,
+      "fps": 10,
+      "control_steps": 229
+    },
+    {
+      "video": "k10/videos/task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 244,
+      "fps": 10,
+      "control_steps": 244
+    },
+    {
+      "video": "k10/videos/task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 224,
+      "fps": 10,
+      "control_steps": 224
+    },
+    {
+      "video": "k10/videos/task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 220,
+      "fps": 10,
+      "control_steps": 220
+    },
+    {
+      "video": "k10/videos/task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 226,
+      "fps": 10,
+      "control_steps": 226
+    },
+    {
+      "video": "k10/videos/task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k10/videos/task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 160,
+      "fps": 10,
+      "control_steps": 160
+    },
+    {
+      "video": "k10/videos/task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 155,
+      "fps": 10,
+      "control_steps": 155
+    },
+    {
+      "video": "k10/videos/task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 191,
+      "fps": 10,
+      "control_steps": 191
+    },
+    {
+      "video": "k10/videos/task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 181,
+      "fps": 10,
+      "control_steps": 181
+    },
+    {
+      "video": "k10/videos/task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 164,
+      "fps": 10,
+      "control_steps": 164
+    },
+    {
+      "video": "k10/videos/task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 213,
+      "fps": 10,
+      "control_steps": 213
+    },
+    {
+      "video": "k10/videos/task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 212,
+      "fps": 10,
+      "control_steps": 212
+    },
+    {
+      "video": "k10/videos/task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 222,
+      "fps": 10,
+      "control_steps": 222
+    },
+    {
+      "video": "k10/videos/task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 205,
+      "fps": 10,
+      "control_steps": 205
+    },
+    {
+      "video": "k10/videos/task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 222,
+      "fps": 10,
+      "control_steps": 222
+    },
+    {
+      "video": "k10/videos/task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 233,
+      "fps": 10,
+      "control_steps": 233
+    },
+    {
+      "video": "k10/videos/task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 252,
+      "fps": 10,
+      "control_steps": 252
+    },
+    {
+      "video": "k10/videos/task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 243,
+      "fps": 10,
+      "control_steps": 243
+    },
+    {
+      "video": "k10/videos/task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 271,
+      "fps": 10,
+      "control_steps": 271
+    },
+    {
+      "video": "k10/videos/task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 258,
+      "fps": 10,
+      "control_steps": 258
+    },
+    {
+      "video": "k10/videos/task08_trial000_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 392,
+      "fps": 10,
+      "control_steps": 392
+    },
+    {
+      "video": "k10/videos/task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 425,
+      "fps": 10,
+      "control_steps": 425
+    },
+    {
+      "video": "k10/videos/task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "fps": 10,
+      "control_steps": 520
+    },
+    {
+      "video": "k10/videos/task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 417,
+      "fps": 10,
+      "control_steps": 417
+    },
+    {
+      "video": "k10/videos/task08_trial004_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 417,
+      "fps": 10,
+      "control_steps": 417
+    },
+    {
+      "video": "k10/videos/task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 241,
+      "fps": 10,
+      "control_steps": 241
+    },
+    {
+      "video": "k10/videos/task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 288,
+      "fps": 10,
+      "control_steps": 288
+    },
+    {
+      "video": "k10/videos/task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 245,
+      "fps": 10,
+      "control_steps": 245
+    },
+    {
+      "video": "k10/videos/task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 254,
+      "fps": 10,
+      "control_steps": 254
+    },
+    {
+      "video": "k10/videos/task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 253,
+      "fps": 10,
+      "control_steps": 253
+    }
+  ]
+}
