@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "archive": "pi05-libero-repeats-20261014.tar.gz",
+  "verified_members": 4077,
+  "videos": 4000,
+  "sha256": "6ea6ef88c5e4f3c74087b97e67b27f7523183b5c3615403532bdf6feb283a2d1",
+  "scope": "Every archive member matched the packaged export manifest; no extraction or fresh video decoding"
+}
