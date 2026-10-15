@@ -138,6 +138,36 @@ cd "$PI_WORK/openpi"
 
 仓库附带的 `analyze_study.py` 验证带导出清单的历史快照。新运行先保留原始目录；它不会自动下载结果或生成导出清单，不要直接覆盖仓库的已验证快照。若只看新成功数，先检查 `progress.json` 是否 `complete`、三组是否各五十回合且退出为零，再用日志汇总工具逐组重算。
 
+## 三组模型采样重复：6000 回合方案
+
+本项目现已完成三组：模拟 seed 固定 7，模型采样 seed=0/1/2，四套件各十任务、每任务五十回合，k=5。seed 0 是历史基线；新增两组共四千回合。实际新增主流程约 13.03 小时，具体记录见 [三组分析](repeated-baseline-results.md)。
+
+客户端 `--args.seed` 不改变服务端 JAX key；`serve_seeded.py` 在模型首次 infer 前设置 key，保存证明，并限制服务监听本机。它依赖固定版本的内部字段，升级源码需先重新审查。
+
+在已经准备好环境和检查点的服务器上，可以使用本仓库的历史首组作为对照，重新运行 seed 1 / 2：
+
+```bash
+source "$HOME/pi_libero_env.sh"
+PI_REPRO="$HOME/pi05-libero-reproduction"
+PI_REPEAT="$PI_WORK/results/baseline_repeats_$(date +%Y%m%d_%H%M%S)"
+cd "$PI_WORK/openpi"
+.venv/bin/python "$PI_REPRO/scripts/run_repeated_baselines.py" \
+  --work "$PI_WORK" --output "$PI_REPEAT" --port 8002 \
+  --baseline-root "$PI_REPRO/results/baseline"
+```
+
+这会明确复用发布的历史 seed 0，不是在新机器上重新评测 seed 0。若要使用自己的首组，`--baseline-root` 应指向含四个 suite 子目录、相同格式日志 / 配置 / 汇总的目录，并记录条件变化。原实验服务器也可省略该参数，使用脚本中保留的历史目录名。
+
+编排器会先检查权重和完整初始状态目录，再逐 suite 新建服务；每套结束后核对 500 回合并完整解码录像，异常时停止本批次。结果目录必须是 `$PI_WORK/results` 下的新目录，使用 tmux 后可在 SSH 断线时继续。
+
+现有每任务只有五十个默认初始状态，直接将 TRIALS 改为 100 会越界。重复同一列表不增加独立场景。本轮的统计单位是模型采样种子重复。
+
+绘图请使用独立分析环境，推理环境继续保留固定依赖。本次图表使用 Python 3.14、Matplotlib 3.11.2、NumPy 2.5.4；离线数据验证只需要 Python 3.11+ 标准库。
+
+```bash
+python scripts/plot_repeats.py --analysis results/repeated-baseline-analysis.json --output docs/figures
+```
+
 ## 常见排查
 
 | 现象 | 先检查 |

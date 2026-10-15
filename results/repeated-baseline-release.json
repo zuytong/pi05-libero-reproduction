@@ -1,0 +1,9 @@
+{
+  "archive": "pi05-libero-repeats-20261014.tar.gz",
+  "sha256": "6ea6ef88c5e4f3c74087b97e67b27f7523183b5c3615403532bdf6feb283a2d1",
+  "size": 289493874,
+  "manifest_files": 4076,
+  "videos": 4000,
+  "release": "https://github.com/zuytong/pi05-libero-reproduction/releases/tag/v0.2.0",
+  "download": "https://github.com/zuytong/pi05-libero-reproduction/releases/download/v0.2.0/pi05-libero-repeats-20261014.tar.gz"
+}

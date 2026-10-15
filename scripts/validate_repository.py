@@ -70,6 +70,16 @@ def main():
     comparison = json.loads((ROOT / "learning/comparison-verification.json").read_text(encoding="utf-8"))
     assert comparison["status"] == "passed"
 
+    from analyze_repeats import analyze
+    repeated = analyze(ROOT / "results/repeated_baselines")
+    repeated_report = json.loads((ROOT / "results/repeated-baseline-analysis.json").read_text(encoding="utf-8"))
+    assert repeated["overall"] == repeated_report["overall"]
+    assert repeated["suites"] == repeated_report["suites"]
+    assert repeated["tasks"] == repeated_report["tasks"]
+    for suite in repeated["suites"]:
+        directory = ROOT / "results/repeated_baselines/reused_seed_0" / suite["suite"]
+        assert (directory / "eval.log").read_bytes() == (ROOT / "results/baseline" / suite["suite"] / "eval.log").read_bytes()
+
     references = 0
     pages = 0
     for page in ROOT.rglob("*.html"):
@@ -112,6 +122,9 @@ def main():
 
     result = {"status": "passed", "baseline_episodes": 2000, "baseline": baseline,
               "comparison_episodes": comparison["episodes"], "paired_initial_states": 50,
+              "repeated_baseline_episodes": repeated["overall"]["episodes"],
+              "repeated_baseline_successes": repeated["overall"]["successes"],
+              "repeated_baseline_metadata_files": repeated["verification"]["packaged_files_hashed"],
               "packaged_sha256_files": comparison["verified_sha256_files"],
               "html_pages": pages, "local_references": references,
               "python_sources_parsed": source_files, "privacy_findings": findings,

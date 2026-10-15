@@ -1,0 +1,70 @@
+{
+  "suite": "libero_goal",
+  "episodes": 500,
+  "successes": 483,
+  "success_rate": 0.966,
+  "elapsed_seconds": 4439.618,
+  "seconds_per_episode": 8.879236,
+  "tasks": [
+    {
+      "task": "open the middle drawer of the cabinet",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "put the bowl on the stove",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    },
+    {
+      "task": "put the wine bottle on top of the cabinet",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    },
+    {
+      "task": "open the top drawer and put the bowl inside",
+      "successes": 47,
+      "episodes": 50,
+      "success_rate": 0.94
+    },
+    {
+      "task": "put the bowl on top of the cabinet",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "push the plate to the front of the stove",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "put the cream cheese in the bowl",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "turn on the stove",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "put the bowl on the plate",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "put the wine bottle on the rack",
+      "successes": 46,
+      "episodes": 50,
+      "success_rate": 0.92
+    }
+  ]
+}

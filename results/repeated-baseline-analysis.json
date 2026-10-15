@@ -1,0 +1,697 @@
+{
+  "policy_seeds": [
+    0,
+    1,
+    2
+  ],
+  "client_seed": 7,
+  "historical_seed_0_reused": true,
+  "suites": [
+    {
+      "suite": "libero_spatial",
+      "successes_by_seed": [
+        497,
+        493,
+        491
+      ],
+      "rates_percent": [
+        99.4,
+        98.6,
+        98.2
+      ],
+      "pooled_successes": 1481,
+      "episodes": 1500,
+      "mean_percent": 98.73333333333333,
+      "sample_std_pp": 0.6110100926607811,
+      "official_percent": 98.8,
+      "difference_pp": -0.06666666666666288
+    },
+    {
+      "suite": "libero_object",
+      "successes_by_seed": [
+        491,
+        490,
+        492
+      ],
+      "rates_percent": [
+        98.2,
+        98.0,
+        98.4
+      ],
+      "pooled_successes": 1473,
+      "episodes": 1500,
+      "mean_percent": 98.2,
+      "sample_std_pp": 0.20000000000000284,
+      "official_percent": 98.2,
+      "difference_pp": 0.0
+    },
+    {
+      "suite": "libero_goal",
+      "successes_by_seed": [
+        487,
+        482,
+        483
+      ],
+      "rates_percent": [
+        97.39999999999999,
+        96.39999999999999,
+        96.6
+      ],
+      "pooled_successes": 1452,
+      "episodes": 1500,
+      "mean_percent": 96.8,
+      "sample_std_pp": 0.5291502622129176,
+      "official_percent": 98.0,
+      "difference_pp": -1.2000000000000028
+    },
+    {
+      "suite": "libero_10",
+      "successes_by_seed": [
+        469,
+        460,
+        456
+      ],
+      "rates_percent": [
+        93.8,
+        92.0,
+        91.2
+      ],
+      "pooled_successes": 1385,
+      "episodes": 1500,
+      "mean_percent": 92.33333333333333,
+      "sample_std_pp": 1.3316656236958757,
+      "official_percent": 92.4,
+      "difference_pp": -0.06666666666667709
+    }
+  ],
+  "tasks": [
+    {
+      "suite": "libero_spatial",
+      "task_id": 0,
+      "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "successes_by_seed": [
+        50,
+        50,
+        50
+      ],
+      "pooled_percent": 100.0,
+      "failures": 0,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 1,
+      "task": "pick up the black bowl next to the ramekin and place it on the plate",
+      "successes_by_seed": [
+        50,
+        50,
+        50
+      ],
+      "pooled_percent": 100.0,
+      "failures": 0,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 2,
+      "task": "pick up the black bowl from table center and place it on the plate",
+      "successes_by_seed": [
+        50,
+        50,
+        50
+      ],
+      "pooled_percent": 100.0,
+      "failures": 0,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 0
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 3,
+      "task": "pick up the black bowl on the cookie box and place it on the plate",
+      "successes_by_seed": [
+        50,
+        49,
+        50
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 4,
+      "task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "successes_by_seed": [
+        49,
+        48,
+        44
+      ],
+      "pooled_percent": 94.0,
+      "failures": 9,
+      "initial_states_failed_all_seeds": [
+        25
+      ],
+      "initial_states_with_variable_outcome": 5
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 5,
+      "task": "pick up the black bowl on the ramekin and place it on the plate",
+      "successes_by_seed": [
+        50,
+        49,
+        50
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 6,
+      "task": "pick up the black bowl next to the cookie box and place it on the plate",
+      "successes_by_seed": [
+        50,
+        50,
+        49
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 7,
+      "task": "pick up the black bowl on the stove and place it on the plate",
+      "successes_by_seed": [
+        50,
+        49,
+        50
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 8,
+      "task": "pick up the black bowl next to the plate and place it on the plate",
+      "successes_by_seed": [
+        49,
+        49,
+        49
+      ],
+      "pooled_percent": 98.0,
+      "failures": 3,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_spatial",
+      "task_id": 9,
+      "task": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "successes_by_seed": [
+        49,
+        49,
+        49
+      ],
+      "pooled_percent": 98.0,
+      "failures": 3,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 0,
+      "task": "pick up the alphabet soup and place it in the basket",
+      "successes_by_seed": [
+        46,
+        50,
+        47
+      ],
+      "pooled_percent": 95.33333333333334,
+      "failures": 7,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 7
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 1,
+      "task": "pick up the cream cheese and place it in the basket",
+      "successes_by_seed": [
+        50,
+        49,
+        50
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 2,
+      "task": "pick up the salad dressing and place it in the basket",
+      "successes_by_seed": [
+        49,
+        50,
+        49
+      ],
+      "pooled_percent": 98.66666666666667,
+      "failures": 2,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 3,
+      "task": "pick up the bbq sauce and place it in the basket",
+      "successes_by_seed": [
+        47,
+        48,
+        49
+      ],
+      "pooled_percent": 96.0,
+      "failures": 6,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 6
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 4,
+      "task": "pick up the ketchup and place it in the basket",
+      "successes_by_seed": [
+        49,
+        48,
+        49
+      ],
+      "pooled_percent": 97.33333333333334,
+      "failures": 4,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 4
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 5,
+      "task": "pick up the tomato sauce and place it in the basket",
+      "successes_by_seed": [
+        50,
+        49,
+        49
+      ],
+      "pooled_percent": 98.66666666666667,
+      "failures": 2,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 6,
+      "task": "pick up the butter and place it in the basket",
+      "successes_by_seed": [
+        50,
+        48,
+        50
+      ],
+      "pooled_percent": 98.66666666666667,
+      "failures": 2,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 2
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 7,
+      "task": "pick up the milk and place it in the basket",
+      "successes_by_seed": [
+        50,
+        50,
+        50
+      ],
+      "pooled_percent": 100.0,
+      "failures": 0,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 0
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 8,
+      "task": "pick up the chocolate pudding and place it in the basket",
+      "successes_by_seed": [
+        50,
+        50,
+        49
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_object",
+      "task_id": 9,
+      "task": "pick up the orange juice and place it in the basket",
+      "successes_by_seed": [
+        50,
+        48,
+        50
+      ],
+      "pooled_percent": 98.66666666666667,
+      "failures": 2,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 2
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 0,
+      "task": "open the middle drawer of the cabinet",
+      "successes_by_seed": [
+        47,
+        49,
+        48
+      ],
+      "pooled_percent": 96.0,
+      "failures": 6,
+      "initial_states_failed_all_seeds": [
+        1
+      ],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 1,
+      "task": "put the bowl on the stove",
+      "successes_by_seed": [
+        50,
+        48,
+        49
+      ],
+      "pooled_percent": 98.0,
+      "failures": 3,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 2,
+      "task": "put the wine bottle on top of the cabinet",
+      "successes_by_seed": [
+        50,
+        49,
+        49
+      ],
+      "pooled_percent": 98.66666666666667,
+      "failures": 2,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 3,
+      "task": "open the top drawer and put the bowl inside",
+      "successes_by_seed": [
+        47,
+        46,
+        47
+      ],
+      "pooled_percent": 93.33333333333333,
+      "failures": 10,
+      "initial_states_failed_all_seeds": [
+        20
+      ],
+      "initial_states_with_variable_outcome": 6
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 4,
+      "task": "put the bowl on top of the cabinet",
+      "successes_by_seed": [
+        49,
+        48,
+        50
+      ],
+      "pooled_percent": 98.0,
+      "failures": 3,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 5,
+      "task": "push the plate to the front of the stove",
+      "successes_by_seed": [
+        49,
+        50,
+        48
+      ],
+      "pooled_percent": 98.0,
+      "failures": 3,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 6,
+      "task": "put the cream cheese in the bowl",
+      "successes_by_seed": [
+        49,
+        49,
+        48
+      ],
+      "pooled_percent": 97.33333333333334,
+      "failures": 4,
+      "initial_states_failed_all_seeds": [
+        17
+      ],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 7,
+      "task": "turn on the stove",
+      "successes_by_seed": [
+        50,
+        50,
+        50
+      ],
+      "pooled_percent": 100.0,
+      "failures": 0,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 0
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 8,
+      "task": "put the bowl on the plate",
+      "successes_by_seed": [
+        49,
+        50,
+        48
+      ],
+      "pooled_percent": 98.0,
+      "failures": 3,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_goal",
+      "task_id": 9,
+      "task": "put the wine bottle on the rack",
+      "successes_by_seed": [
+        47,
+        43,
+        46
+      ],
+      "pooled_percent": 90.66666666666666,
+      "failures": 14,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 14
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 0,
+      "task": "put both the alphabet soup and the tomato sauce in the basket",
+      "successes_by_seed": [
+        46,
+        47,
+        46
+      ],
+      "pooled_percent": 92.66666666666666,
+      "failures": 11,
+      "initial_states_failed_all_seeds": [
+        18,
+        49
+      ],
+      "initial_states_with_variable_outcome": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 1,
+      "task": "put both the cream cheese box and the butter in the basket",
+      "successes_by_seed": [
+        49,
+        50,
+        50
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 2,
+      "task": "turn on the stove and put the moka pot on it",
+      "successes_by_seed": [
+        49,
+        48,
+        48
+      ],
+      "pooled_percent": 96.66666666666667,
+      "failures": 5,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 5
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 3,
+      "task": "put the black bowl in the bottom drawer of the cabinet and close it",
+      "successes_by_seed": [
+        50,
+        48,
+        47
+      ],
+      "pooled_percent": 96.66666666666667,
+      "failures": 5,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 4,
+      "task": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+      "successes_by_seed": [
+        50,
+        49,
+        47
+      ],
+      "pooled_percent": 97.33333333333334,
+      "failures": 4,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 3
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 5,
+      "task": "pick up the book and place it in the back compartment of the caddy",
+      "successes_by_seed": [
+        49,
+        48,
+        49
+      ],
+      "pooled_percent": 97.33333333333334,
+      "failures": 4,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 4
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 6,
+      "task": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+      "successes_by_seed": [
+        49,
+        44,
+        46
+      ],
+      "pooled_percent": 92.66666666666666,
+      "failures": 11,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 8
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 7,
+      "task": "put both the alphabet soup and the cream cheese box in the basket",
+      "successes_by_seed": [
+        50,
+        50,
+        49
+      ],
+      "pooled_percent": 99.33333333333333,
+      "failures": 1,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 1
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 8,
+      "task": "put both moka pots on the stove",
+      "successes_by_seed": [
+        30,
+        29,
+        25
+      ],
+      "pooled_percent": 56.00000000000001,
+      "failures": 66,
+      "initial_states_failed_all_seeds": [
+        2,
+        4,
+        9,
+        13,
+        21,
+        23,
+        26,
+        30,
+        41
+      ],
+      "initial_states_with_variable_outcome": 28
+    },
+    {
+      "suite": "libero_10",
+      "task_id": 9,
+      "task": "put the yellow and white mug in the microwave and close it",
+      "successes_by_seed": [
+        47,
+        47,
+        49
+      ],
+      "pooled_percent": 95.33333333333334,
+      "failures": 7,
+      "initial_states_failed_all_seeds": [],
+      "initial_states_with_variable_outcome": 7
+    }
+  ],
+  "overall": {
+    "successes_by_seed": [
+      1944,
+      1925,
+      1922
+    ],
+    "rates_percent": [
+      97.2,
+      96.25,
+      96.1
+    ],
+    "successes": 5791,
+    "episodes": 6000,
+    "mean_percent": 96.51666666666667,
+    "sample_std_pp": 0.5965176722724463,
+    "official_percent": 96.85,
+    "difference_pp": -0.3333333333333286
+  },
+  "verification": {
+    "status": "passed",
+    "log_episodes_recomputed": 6000,
+    "packaged_files_hashed": 76,
+    "video_hashes_verified": 4000,
+    "historical_video_decode_records": 4000,
+    "fresh_video_decode_performed": false
+  },
+  "statistical_unit": "Three policy-seed repetitions using the same 50 initial states per task"
+}

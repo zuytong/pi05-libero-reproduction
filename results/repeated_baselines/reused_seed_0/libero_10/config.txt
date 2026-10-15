@@ -1,0 +1,9 @@
+model=pi05_libero
+suite=libero_10
+seed=7
+trials_per_task=50
+replan_steps=5
+render_backend=egl
+server_history=fresh_server_without_probe
+exit_status=0
+log_exit_status=0

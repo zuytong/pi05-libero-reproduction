@@ -1,0 +1,4006 @@
+{
+  "status": "passed",
+  "full_decode": true,
+  "videos": [
+    {
+      "task_id": 0,
+      "trial_id": 0,
+      "success": true,
+      "video": "task00_trial000_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "f4e67a8cd17145ea97aac5c921676ec1ac0151e23a4a1638dd5fd3f28564b15e"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 1,
+      "success": true,
+      "video": "task00_trial001_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 189,
+      "sha256": "ac10ddbf79d5ccd408f946e25963b4af72f201e6893f10738829261ae5312e84"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 2,
+      "success": true,
+      "video": "task00_trial002_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "3bdcd8e75fb4178a4e60a380489b6dd318d8f1a052e79b32042f144b34b9b575"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 3,
+      "success": true,
+      "video": "task00_trial003_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "aa7f0d8f9921c7a9fddd597c569a9dba50e221d2fe8bdf8bb01a9194e4bb8b58"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 4,
+      "success": true,
+      "video": "task00_trial004_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "9b5c2e3c0873ddf01ec813ef5f2562eb17fdfa1b173334d16ece955e5f83599b"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 5,
+      "success": true,
+      "video": "task00_trial005_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 79,
+      "sha256": "f261db321752cbc7f05d871d090b320eb7b847cbf85edfff77db8642d281cd46"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 6,
+      "success": true,
+      "video": "task00_trial006_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "5c929ed1d620abfe8d9e1d7b082e044d68b005fa7586ae723ff34d7d5cb983ae"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 7,
+      "success": true,
+      "video": "task00_trial007_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "55592062b7dd59b843e7772c4b705bdb9098db9e3771f27cd6e7de0880a8f186"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 8,
+      "success": true,
+      "video": "task00_trial008_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "03f600a5ca7056acc60848cc35ac9b990dbb4f90ce672b054a58d25a9580e720"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 9,
+      "success": true,
+      "video": "task00_trial009_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "dd6413ab7de9ea4f726e1e566785d41bf7d8d43ad655e9462e8b05fa9228ada5"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 10,
+      "success": true,
+      "video": "task00_trial010_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "52e05f54c4d681ba2b2f022b933154793b5dbdeb6c36707b1fd4a86017c9408d"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 11,
+      "success": true,
+      "video": "task00_trial011_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "8ee8c1cc5f240e5db1f2057d031f7fd985da5556074655b70bf218ca636f966a"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 12,
+      "success": true,
+      "video": "task00_trial012_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "255e6a9030495bbb01484edc3bbcbf79d813b2f620bd80e0f7f5a520c56d04d6"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 13,
+      "success": true,
+      "video": "task00_trial013_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "8252db70917e2cc0ce3af7b30df4d81f85f871333a1bd2cb490bd47e1d3d6073"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 14,
+      "success": true,
+      "video": "task00_trial014_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "498a0ea29eb762f372371ec233dfd068de96f170edb9cda9e278bec98f5bc944"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 15,
+      "success": true,
+      "video": "task00_trial015_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "e5de78814a2bfe3925110bcfc08ac545af3bbf40ffaf6a3ff6c5edb570d82b18"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 16,
+      "success": true,
+      "video": "task00_trial016_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "ce397edf6e7e1e014bb2cccb0ecf1e409dcd23531106717fd8814d6a2a6b3cbb"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 17,
+      "success": true,
+      "video": "task00_trial017_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "89047d20c68bc2d1e94cf702ddb4e8940537b8d76168bfed74587e137cb127fe"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 18,
+      "success": true,
+      "video": "task00_trial018_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "3a7b846db21764d59dd82cbc72fd306787eaf2e6fe53a65dfa40d1955778467f"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 19,
+      "success": true,
+      "video": "task00_trial019_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 82,
+      "sha256": "fdcdc86464387bfa3048e56cce4851fa96c3412b5e5bfefc2a732471c6772409"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 20,
+      "success": true,
+      "video": "task00_trial020_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "164785c3c10966b6f8572ce5fec2c589e9c6fd8ca1ca8b98f3ac06b90482c9a2"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 21,
+      "success": true,
+      "video": "task00_trial021_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "26625bb052b6fcb55f6ed1766a09f3e7c09f97e3c1cc79ec8881c685896d4238"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 22,
+      "success": true,
+      "video": "task00_trial022_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "d7c533177f071548d0b5f66ac15881f271805d3be6f4791e676763ddf751d378"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 23,
+      "success": true,
+      "video": "task00_trial023_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 71,
+      "sha256": "da4a7182b9824ed25b3f07bdaddcb6f365abed07f34398a2528b7ab816f5c5d4"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 24,
+      "success": true,
+      "video": "task00_trial024_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 71,
+      "sha256": "468fac226281687c3373ec7734d3c578d408b0722b032eba379727b4b5d5f4ca"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 25,
+      "success": true,
+      "video": "task00_trial025_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "c8d2b2eb2451075d48d9d137def64481a9e3618272e3522121e3da66ebcdeca9"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 26,
+      "success": true,
+      "video": "task00_trial026_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 108,
+      "sha256": "ecc44fa07186e4bcebc58b98fc836000d56ea8227d475b046493fc77ba2cd569"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 27,
+      "success": true,
+      "video": "task00_trial027_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 79,
+      "sha256": "4e6294907e196acd9be61151555af40d0d5202ab7f56c433b9b217e41b8e1452"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 28,
+      "success": true,
+      "video": "task00_trial028_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 69,
+      "sha256": "3125429813a203bf058006a637db33c3d561f25db2a1fff99952be6e6f642534"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 29,
+      "success": true,
+      "video": "task00_trial029_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "99efe61086be4c7eeb5a75c42bd9d6d907e262291c656b8cca78919078a83d8b"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 30,
+      "success": true,
+      "video": "task00_trial030_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "47a7f20f7b58151c77a0d79348ad79ce78b1d03d00e5c96c3a8f37e1e8fa50a3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 31,
+      "success": true,
+      "video": "task00_trial031_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "7b2e5971540a2c1a9a3641cc264422a58aa8a96ccc2090227cfb431a679bfe3f"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 32,
+      "success": true,
+      "video": "task00_trial032_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "5030a097c84d69b62210ba82718fce905b1e7921afd61f6dd578fb481c5daee8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 33,
+      "success": true,
+      "video": "task00_trial033_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "5f280be163ed0d9791c158ca5729e7a5ec1f677970d44da09d91c92a4c8f1604"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 34,
+      "success": true,
+      "video": "task00_trial034_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 66,
+      "sha256": "53fa9c3d8969c1f67302f8e783f66af3bef64b1cb503561c3ccc7683d00125af"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 35,
+      "success": true,
+      "video": "task00_trial035_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "bbb9f5423b1a2f1eb9d88ab14f0298f5d0659308afc35edf1f2505a3648d8bf7"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 36,
+      "success": true,
+      "video": "task00_trial036_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "a4250fd215b18bd2a261533061c72658487f574820476b853739b2640677b087"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 37,
+      "success": true,
+      "video": "task00_trial037_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 78,
+      "sha256": "16ed09fd2c195d7d333c46baf93d249ec3830a40323d5b830a1a627526dab106"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 38,
+      "success": true,
+      "video": "task00_trial038_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "1b15621574c1b627ffc907633719f3485a2052edf6210afec367c839c1e42463"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 39,
+      "success": true,
+      "video": "task00_trial039_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "ab99148a1bec0b5b2a57e4a126d49c5e4c0392160be5246d0eaaab1d66d80e2a"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 40,
+      "success": true,
+      "video": "task00_trial040_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "2ba2f29ff286ee84bc76e694ea3ce8abcd14d77240555451bdadcd1e558006b3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 41,
+      "success": true,
+      "video": "task00_trial041_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "c4012fd08fb311253536b863190028af63f0d3dd7e8f72782d32fac1cd3b2505"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 42,
+      "success": true,
+      "video": "task00_trial042_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 87,
+      "sha256": "8b8472056e7b6273fbb87de1db5ea11af46bcd8ca494391ddff3ff88777cc9e9"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 43,
+      "success": true,
+      "video": "task00_trial043_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 69,
+      "sha256": "539bb1c234b0545706e24f43e92c0fd100a44d77c2e90a67821e742873e14f9b"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 44,
+      "success": true,
+      "video": "task00_trial044_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "ad87d507c25b808c948e4ba5a36a58ac666fa157b4cd8e1ca0be1d12acb2022c"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 45,
+      "success": true,
+      "video": "task00_trial045_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "341cb7937c1f852a751edc762d2ba4419e7e037e33b4c9bcd0f9fedd5b14cd59"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 46,
+      "success": true,
+      "video": "task00_trial046_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "a3ab2a6e2722703dcdfd77148a065042a115c88d26da8ae7d7fd2c4a68db636a"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 47,
+      "success": true,
+      "video": "task00_trial047_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "fba5293c97fc47bce37334496da6d11b932a818e81deee852b9e57d756f2eeb1"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 48,
+      "success": true,
+      "video": "task00_trial048_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "301f166213ba86da80d5dae09ab0b100792ad51970d9844f177408cc14257ad4"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 49,
+      "success": true,
+      "video": "task00_trial049_pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 69,
+      "sha256": "245aca2c68ffacd82bb273a5ef7a4c594f2946f7985def194c4a632ec975bbfd"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 0,
+      "success": true,
+      "video": "task01_trial000_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 111,
+      "sha256": "077475263a63c70b25e3ffb78ff201ff26cb5de0cece65455c8e841b7dfd6e44"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 1,
+      "success": true,
+      "video": "task01_trial001_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "28608725de7331402bd12a37a39afefc07933cfb7d60192dd42f171338bce383"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 2,
+      "success": true,
+      "video": "task01_trial002_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 115,
+      "sha256": "d841a6a6e37bfcdba0d8cb1a31a48ee032af4ca35b6669eb6aa864a62742a9ee"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 3,
+      "success": true,
+      "video": "task01_trial003_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "6b2234d1fc69059ea997e05875a4d07b901ee2de67ce91651620d8a811ad7e58"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 4,
+      "success": true,
+      "video": "task01_trial004_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 108,
+      "sha256": "3914d76891b9ece0ec3821ecdc5d66bc7cacc9e11218b9518a7c95f758653f7b"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 5,
+      "success": true,
+      "video": "task01_trial005_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "f36a2942b3d58072883483fa674966d6a512eb6c67feab3edb2629b3fb9f6692"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 6,
+      "success": true,
+      "video": "task01_trial006_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "e378df39992be19b513c1e1b62c7f8ab18dfd5a37f0c5d31976a8ee4ab147a39"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 7,
+      "success": true,
+      "video": "task01_trial007_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "b728d9164e4d76bf64388447a5b8396134b717f66be43bfc942a39a37ab861d0"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 8,
+      "success": true,
+      "video": "task01_trial008_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "981334f5d19f5e858742539dbc1cd3c29fdbb71cb0cced42caa92a574a7de25c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 9,
+      "success": true,
+      "video": "task01_trial009_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "949959c4fbcd8694b042a4172c57475a76e5eda25484aaac790d2a53ca586018"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 10,
+      "success": true,
+      "video": "task01_trial010_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "116ecae89af17ef94e0a4f34e19a9fe00506b21c219877de73fcb029210aae9e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 11,
+      "success": true,
+      "video": "task01_trial011_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "207be57f1dc569cdd417f432b4c8224c3c7661ce61baeb65dfb5327b6771dfba"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 12,
+      "success": true,
+      "video": "task01_trial012_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "18093de6b55b3d8f7d6de7b39c0c317be739b503da557155c83d4dd34c86ddf4"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 13,
+      "success": true,
+      "video": "task01_trial013_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "b8a4fcde15e2f4d581ecd5806f18bb5702f2a840bf3a95ef457c12513f808056"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 14,
+      "success": true,
+      "video": "task01_trial014_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "7371403035937cf0f9802c1c4954e63a72c6af52626f783738b6ad00ad804238"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 15,
+      "success": true,
+      "video": "task01_trial015_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "e1e30dc548018a3ecb812cd3c768c0b5beda46f307acd9e2930614e4bc6782d9"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 16,
+      "success": true,
+      "video": "task01_trial016_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "77c295d2c15d048853658c2636073c0571a809ba7eb8b8f2c2316a890c4283e1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 17,
+      "success": true,
+      "video": "task01_trial017_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "d4d08e6a8ba133d6fb222dd9f1bc36069ef3b1b4a9475b3dd451967bf7488309"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 18,
+      "success": true,
+      "video": "task01_trial018_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "9611642c6512d93adcd8155f6755f7d779ba91833b20a6a551971570debd13f6"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 19,
+      "success": true,
+      "video": "task01_trial019_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "ef763e8b2b48f933e63eca4b76bdad518f779c4f710f9b9c686de6559d2be157"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 20,
+      "success": true,
+      "video": "task01_trial020_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "568f4fdbf8042d70a3d1163bdcead78ee3c0bec176e3819a946bf910191dba6f"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 21,
+      "success": true,
+      "video": "task01_trial021_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "222759f431274f18d7929b54c82d41cfaca0c1341927cfd0a976bd6498524fb4"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 22,
+      "success": true,
+      "video": "task01_trial022_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "26a33e8ba2b8e1f40aa551daaef3975ae5b9fdd587b2038efe1b50b58330385c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 23,
+      "success": true,
+      "video": "task01_trial023_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "53b8bec361b7030308844c2dba20db18ccad7c51b1565e76ec64f5dc2196fa3e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 24,
+      "success": true,
+      "video": "task01_trial024_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 108,
+      "sha256": "184a45670819afa2705e7016acc5548c339c407310209363ce8f6bcee7ce3dd8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 25,
+      "success": true,
+      "video": "task01_trial025_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "82685c75dd06092203c9d6a734c29f1d9a4a40487bbd51123fe2de9917068747"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 26,
+      "success": true,
+      "video": "task01_trial026_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "5e19bbb09d4c285fe201bb2c7680da50c294a16ca5fd095df6eef1801f718d9a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 27,
+      "success": true,
+      "video": "task01_trial027_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "20fdcaca1f3b9958aae8646534f0410550fb2d072d5f68975faaf12fe40bb50d"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 28,
+      "success": true,
+      "video": "task01_trial028_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "849dabcaac6350d87950ecc866d1c929d2510539497c31c4ca64e90a449fee18"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 29,
+      "success": true,
+      "video": "task01_trial029_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "417f6c3e6f042ce6ea7834c976474698bcf4b2dd4a5dc34805b42eea5ec1fe99"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 30,
+      "success": true,
+      "video": "task01_trial030_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "84faed10f575f9d133576e0f80f077dd1a726cfd4d53a8472a51b32464296d85"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 31,
+      "success": true,
+      "video": "task01_trial031_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "1985e2fadaecb69522f66df381f92b3e6449cd26bfa17f8d9227e76e12ce2242"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 32,
+      "success": true,
+      "video": "task01_trial032_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "5756b4bcdc86cacd866a10cd9bbbf7c4be979413a2135632722953a24ca663d6"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 33,
+      "success": true,
+      "video": "task01_trial033_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "cd50f804f1f4bc9ba87100d53e9c4b3da97a60e6e7b1a2a9e4d0b1a286b89d9e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 34,
+      "success": true,
+      "video": "task01_trial034_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "440a0998847f8035c8fe5aa510a86e562a0eb4730efa3edc6b4ddad9c8314c14"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 35,
+      "success": true,
+      "video": "task01_trial035_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "8ba0d67c7d43fddd6d67e01355207e59a9ed81a32126d7372d09c3ba9c78acb6"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 36,
+      "success": true,
+      "video": "task01_trial036_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "cc5012ca10d66024c669d997cec3a4b7e371ed509408b643bf4ca57a8062fa1f"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 37,
+      "success": true,
+      "video": "task01_trial037_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "696b1e2804237481add07769b0cb1583c650b9d099f8da782cc1a2ea30733b6a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 38,
+      "success": true,
+      "video": "task01_trial038_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "b3dc4d834574d7f505caf9c1c45a31d79c1968e8a5f40320b35af0c90b5e296e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 39,
+      "success": true,
+      "video": "task01_trial039_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "fc98a32da13341afe5321a6cf3b39352499f9a625882239be25e5600a24dc467"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 40,
+      "success": true,
+      "video": "task01_trial040_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "f7b3c7184157dee015da1ca4d5bfe8f5b0e1b106df888fb3c6d6a576a2812cb5"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 41,
+      "success": true,
+      "video": "task01_trial041_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "039512918224948c95cf676d667cda231499236008063878a9248dfadfd534f7"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 42,
+      "success": true,
+      "video": "task01_trial042_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "fcfef1e7aaf46e5d00128e3176c77d5025564f49643fd1039acb511479a503ab"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 43,
+      "success": true,
+      "video": "task01_trial043_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 108,
+      "sha256": "af725c0f65928602b9f115e8585afb7eb2a390aca201f2454a4523887a5019a1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 44,
+      "success": true,
+      "video": "task01_trial044_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "57eb50badbd351510ac0a39c4eb650143d2d8d02a8d38788f4a1a4a3aef057a2"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 45,
+      "success": true,
+      "video": "task01_trial045_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 139,
+      "sha256": "8308d43b0110ff9452402092f0cec7bdac1a188976d0c93e3fc6bf8a3b7aeebe"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 46,
+      "success": true,
+      "video": "task01_trial046_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "6d1f2f9273a81375daeb444ea17204b4854268cb4204f8391ed54fabae05319a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 47,
+      "success": true,
+      "video": "task01_trial047_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 108,
+      "sha256": "082ce8cdb3ee264f27fd35db0fe6bdebb044a0b20ac8871e2b48a6d5f2b9fe07"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 48,
+      "success": true,
+      "video": "task01_trial048_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "9f108f0d6157e261fbc3da908897d45299c8f381b996d88cbf2313224d293b4c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 49,
+      "success": true,
+      "video": "task01_trial049_pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "d5043a2f9d7d100f33ceec8a961d3bd3290041daa3b2a40a68483982e0cbab12"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 0,
+      "success": true,
+      "video": "task02_trial000_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 125,
+      "sha256": "2e1cfbdf8157151d2e0f5b28c99622ec630ed9db51f3f0d9d2669f4a0c96015a"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 1,
+      "success": true,
+      "video": "task02_trial001_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "e3dd0ebe760dbea29aaa5fac655a6bd43f4675b32f7e40e2a6f01c2836ea1cf5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 2,
+      "success": true,
+      "video": "task02_trial002_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "57ea533a248a993ea2f959b717666be4455f71be8cb4e2720ae652c70b913d0b"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 3,
+      "success": true,
+      "video": "task02_trial003_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 88,
+      "sha256": "67eafc99806711384d3aa7093ced8fbacd08885f0eefb72480e5a643e7780184"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 4,
+      "success": true,
+      "video": "task02_trial004_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "8fbda94fdaa0a155f20c3c13485233e4d4cc907ab83fdb885d400fe40e6c3e78"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 5,
+      "success": true,
+      "video": "task02_trial005_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "6c7d8fbfaefa34d58c1657edb88db7ba01c0ee13e45373dcfea9c99c00ac2996"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 6,
+      "success": true,
+      "video": "task02_trial006_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "2225c6ad5b662b554ded33e421b9fb738d98612d032a4a5b88bdbee687ed9d5d"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 7,
+      "success": true,
+      "video": "task02_trial007_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "f56a155110e7f3a0c3419488db9337fc01b04c6ac9e5d863bb3f4d9764763514"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 8,
+      "success": true,
+      "video": "task02_trial008_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 95,
+      "sha256": "50526e18961b470cdcdf01a2e4f9bbd271b88998e8c8be845fd47916be7f7725"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 9,
+      "success": true,
+      "video": "task02_trial009_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 95,
+      "sha256": "f5e577a11bcd2b643fa7c52d9fe0586ba256833eedf775db5d4882b465c058ae"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 10,
+      "success": true,
+      "video": "task02_trial010_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "658ba69988d52edfba5570e644baa3bd35cf63c7800ad4552ca0263ddefd75d5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 11,
+      "success": true,
+      "video": "task02_trial011_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "05aad3b7dcce5f8ff579692210ac6588a5069a251f1f69e7e6322fe7623218ea"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 12,
+      "success": true,
+      "video": "task02_trial012_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "2f52622aed0cf03cfd7cfe34724f35dfa82f9b31c0845b37640073f56101f584"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 13,
+      "success": true,
+      "video": "task02_trial013_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "40ba51595f02b29692ffacef3d444ebf016aedd52c7e05bd7f436d9d742b39e9"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 14,
+      "success": true,
+      "video": "task02_trial014_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "195fe259271d8fcf25b354ecbf8ec7503f117df7bcfbc4eb69d91a6db5538f17"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 15,
+      "success": true,
+      "video": "task02_trial015_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "2400ccc59c817b3f1ffd014aa7e1ecfaf556f87e9c2b31d373fc7c90ee577567"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 16,
+      "success": true,
+      "video": "task02_trial016_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "4477d5a330b5a2f48d53fb06549455df607b630e868074ca562b840a163a8d22"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 17,
+      "success": true,
+      "video": "task02_trial017_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "a8ae273d3616bc4c99b08c3ed6f40721febc158803793891a78ed51044a14e1e"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 18,
+      "success": true,
+      "video": "task02_trial018_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "89433885bfa416ad0b4cd98de783b123ba3a6c7ff2ee7a2ff84412f5b96b3b0f"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 19,
+      "success": true,
+      "video": "task02_trial019_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "fb47b1bc570855597c0fcb724869a3f9311c41ed581b7590c64c51d7063e6c28"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 20,
+      "success": true,
+      "video": "task02_trial020_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "328b6650804e5b5355b8367bea8d5ee0c42ea20e91435f5988f2ad72b0a86f91"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 21,
+      "success": true,
+      "video": "task02_trial021_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "3dad9a9f539055dc45e1e1661541e60796f4fdc1f0a0ee9d936a86a5ae99df17"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 22,
+      "success": true,
+      "video": "task02_trial022_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "84a0a63c4150b5720819edf46b93e5312247a441c9cf878ada5fef32da871d02"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 23,
+      "success": true,
+      "video": "task02_trial023_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "c20283efbb485479bc2b13139ee6b59434bf58d0ccef3e23063acb4561725021"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 24,
+      "success": true,
+      "video": "task02_trial024_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "8091cc33c02cca3a82bb3d1b80acf62fe6008aad2dca9b7b5571a2e7380a155b"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 25,
+      "success": true,
+      "video": "task02_trial025_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 87,
+      "sha256": "c2949ac12fcaa75915d7b5f0c28a7f55445543f66f973acbe04afc0d6012503a"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 26,
+      "success": true,
+      "video": "task02_trial026_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "d93193453e48b69a26296c08aa5509faac17061e572c39f882ef723d419d53bb"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 27,
+      "success": true,
+      "video": "task02_trial027_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "55bc61151b56debb709758bccfa48ccb5eec12d92fb78dab08a86f618d365a27"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 28,
+      "success": true,
+      "video": "task02_trial028_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "fd3a8023000b6782f761098b5336805a6df1168e859fd0f42a5445cd117f6c1a"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 29,
+      "success": true,
+      "video": "task02_trial029_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "8f9ffebcc8892e01f4a7f9dfdeb40d1bd4403f7ae5aed5da7e7083612f65e5f4"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 30,
+      "success": true,
+      "video": "task02_trial030_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "3c1e5331f078f5f1349fcddb3a8e462bfe8203f7d41a41dd89f7b8da6d53c43c"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 31,
+      "success": true,
+      "video": "task02_trial031_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "2c2b592a67bb63538c2dd04768ae74fcbc61a12348f9833e045c0142c6d8a239"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 32,
+      "success": true,
+      "video": "task02_trial032_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "f1ac4b24f254422673a9c8551721b6e22bb09270e2165d43fb22a846ab9a9913"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 33,
+      "success": true,
+      "video": "task02_trial033_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "0ed87ff3f0449bd5f4e64fbc3104f4dabe0ff5c696cdaf793868d30e834d323a"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 34,
+      "success": true,
+      "video": "task02_trial034_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "a62f09d38d3c021b0d735e4c7e368ac71b776a9d35a1c2990ff6e0b777a42fee"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 35,
+      "success": true,
+      "video": "task02_trial035_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "c60f43d023a578b34c696859b162bc5c6a727c9546d0302aaebe1d7332834a1b"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 36,
+      "success": true,
+      "video": "task02_trial036_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "09044fa7a9ecb4cc422be82fda29cf6e9648db2eaf512b44cc1fc35c8ff1ab45"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 37,
+      "success": true,
+      "video": "task02_trial037_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "42283e34042601bc646e4c6a885db41b26f9f31d927321ef886a97482fd5b079"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 38,
+      "success": true,
+      "video": "task02_trial038_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "6d373764e498b4ed10c254da788b4e0661c098ea7f7377626ba3aa6e8a7d7283"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 39,
+      "success": true,
+      "video": "task02_trial039_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "a4e64f2799f14c4696250b51fc076fbc9ffa132cdafa0a22595308354c958a2c"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 40,
+      "success": true,
+      "video": "task02_trial040_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "430e3683b9c2bb1583587afc07afb6837baf3c9373e6fbaeaaf97aa0999e27b4"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 41,
+      "success": true,
+      "video": "task02_trial041_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "8ed69ac4694eacacf7728124c593f416af5f8add3e4acdb226ad61cf102190bf"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 42,
+      "success": true,
+      "video": "task02_trial042_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "c242c03a3c8a00cede488181aa52238e854dc99d05548b00ed28ca5616866a65"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 43,
+      "success": true,
+      "video": "task02_trial043_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 111,
+      "sha256": "e420d2ed617b2670697ab16ff49ae304703c05c6383f5881f239d2cab125d4d1"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 44,
+      "success": true,
+      "video": "task02_trial044_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "a1769bc527308168c576424ec8df8097d5916ae4d5d80ee2bc8adf7bb86170f4"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 45,
+      "success": true,
+      "video": "task02_trial045_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "96303141052f37788a357c7e62de75b05b9acd5cf32416bc44fe384c815bdb98"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 46,
+      "success": true,
+      "video": "task02_trial046_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "d1392f6b91f8efd5498bd85ed895c8ca583770491452f7373433324ae98b838c"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 47,
+      "success": true,
+      "video": "task02_trial047_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "f152500d313663d59381cdd62021ff11eeabd9701b69d0bd9b90e72de3387e13"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 48,
+      "success": true,
+      "video": "task02_trial048_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 141,
+      "sha256": "246fa715f23566fca149732f1bd0d5205990a4309d7b83a1c6dd4815ea4c4b85"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 49,
+      "success": true,
+      "video": "task02_trial049_pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "4a89ca334b05a66f58e7de75ae6b021b2c5db2a509d375fc68f90dab0390beb0"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 0,
+      "success": true,
+      "video": "task03_trial000_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 88,
+      "sha256": "da25b6373f7db02de23af7ef928d3a1dd17035d6294d414bbbac4db9dd105575"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 1,
+      "success": true,
+      "video": "task03_trial001_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "357db2e4a2b0b99748112372fb76e1fe6ea0223e4daf498a32e4c107ef462c3c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 2,
+      "success": true,
+      "video": "task03_trial002_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "cdd379ba5389de843f1d5adcc7e4515af04953f15ec67fdf99c06508757c2c49"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 3,
+      "success": true,
+      "video": "task03_trial003_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "b1521c87ee7b9608873cffcc3c59d85696e388b1ed05df114bcb0678add0e0fa"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 4,
+      "success": true,
+      "video": "task03_trial004_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "39e6b956884f734674b31479ddf055b97aa3f3dd319dca7e90b0e9dc9c7586d3"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 5,
+      "success": true,
+      "video": "task03_trial005_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "7296454f6976277f8fa00535d5aa7371e71d20b797ee4991c7f7999b3c792cf8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 6,
+      "success": true,
+      "video": "task03_trial006_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "820b36cc05279a1d670ab1636caba3df3bc404cc14de589dc554bc544da65655"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 7,
+      "success": true,
+      "video": "task03_trial007_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "13ff8f9ff0260d5e87589c54fbade74443e8571b0123e753b14b70d179bd1788"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 8,
+      "success": true,
+      "video": "task03_trial008_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "96e62c58338caf8fd2d2c005f827f944c6937e66159ffcd34869a12b80a0970c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 9,
+      "success": true,
+      "video": "task03_trial009_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "c7e049b98f5abb0664ee952a5770e4c6e82292eb8ef5113c8b29fe2bd1affac0"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 10,
+      "success": true,
+      "video": "task03_trial010_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 82,
+      "sha256": "8b581c42d62c439a71a995a423519ee741508344cbd325a6bd8ec83fdd60a425"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 11,
+      "success": true,
+      "video": "task03_trial011_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "99ebb0e030f0ba00c58517897d766ca2c8473c9594a4ee8090e0120e384886e8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 12,
+      "success": true,
+      "video": "task03_trial012_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "5ae8f0153cc524273df796522d957526a1d75031d1296901dac566b912d22e81"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 13,
+      "success": true,
+      "video": "task03_trial013_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "f1e100e740b3d18ef336fd34fd9a3fe1b9f1402a66bb8bd486a845940680bd27"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 14,
+      "success": false,
+      "video": "task03_trial014_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "d4a53037f6b4da4c95497bb352f590bb498e7e1b80cadfaff2ea94cbd850a7ec"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 15,
+      "success": true,
+      "video": "task03_trial015_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "b40eb080fc678ed249607778dc23d85b91e9d77186a01d1e5ed0b91f068c59bb"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 16,
+      "success": true,
+      "video": "task03_trial016_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "0def3b3421962447c3078886327e4801ca762f98cda327e138b6bdfec40c28c7"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 17,
+      "success": true,
+      "video": "task03_trial017_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "f60fcbf2ae09d98f9d035c1f6c18e8d5dd74a15ee83c90ea2b029c9ce64b4aaa"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 18,
+      "success": true,
+      "video": "task03_trial018_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "9fbb925c77eb7dc2435e4997bf567b4343e8f49993b26642723bcd27a92900a3"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 19,
+      "success": true,
+      "video": "task03_trial019_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "78a388811b2ab4761f7a430e3794245ffb6121d228ab07e2235d030329815753"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 20,
+      "success": true,
+      "video": "task03_trial020_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 86,
+      "sha256": "17b0f43e1e833fc709c432468ce72df796653ef14971d1c4f8b8a0078b05aca5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 21,
+      "success": true,
+      "video": "task03_trial021_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "a1dffc159ca22b4249be22e57ea1392533865adf00b5f78293e1c8644b5e8c7d"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 22,
+      "success": true,
+      "video": "task03_trial022_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "06688bcd1d993dd92d1fab83eacc7bdc8d3414a7c9be67b139cf567ed13caceb"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 23,
+      "success": true,
+      "video": "task03_trial023_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "e24a7495fcf06864da536a76013c6db5a1070a26082c8cc966aa6a6451897397"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 24,
+      "success": true,
+      "video": "task03_trial024_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 82,
+      "sha256": "c184f8492057d06d1f45f1b1b8f1c3ca7026d6c3dc588ea510da60fee4597bc5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 25,
+      "success": true,
+      "video": "task03_trial025_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 86,
+      "sha256": "55e2a0fd4c2c606dfba208e56673ffd0a53e7f07bd67c61ef9ada9a403ccee9b"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 26,
+      "success": true,
+      "video": "task03_trial026_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "839ef2fd043c72686daa090c8f2ac713c578c988db82ecc5f97cd9054c593218"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 27,
+      "success": true,
+      "video": "task03_trial027_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "22ad84db64b25161c3c12757d2978560cf9c3cad1cd813ab4f3b96f205d42c12"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 28,
+      "success": true,
+      "video": "task03_trial028_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "949d2c60c7b1feea75f0702a6a584067f1da7b82cb506aad271c041ce3843112"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 29,
+      "success": true,
+      "video": "task03_trial029_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 88,
+      "sha256": "38d91c9589fea95ac14f5f2205f714763aa99defda116f61018f82da74174c4b"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 30,
+      "success": true,
+      "video": "task03_trial030_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "9b7d046bbfe584db79ec31d0ddd63dc9156358bdb81f61bb17722c6d9758f5da"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 31,
+      "success": true,
+      "video": "task03_trial031_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "991e6a272d63ddf8534f19255d415e8c8e94879ea64e5aae0572dfbc4f35acc5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 32,
+      "success": true,
+      "video": "task03_trial032_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "5d4b4e4f4c6b94e9dc691a76ac5934e4dbb789bebf7b3aaeb5599c45891d72f8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 33,
+      "success": true,
+      "video": "task03_trial033_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "3eaa305f63f1393078f205b6f89c7de655e622279ddd921f72e3d8f69f8d0f63"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 34,
+      "success": true,
+      "video": "task03_trial034_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "64b22c1e748b00ca63bbf7d375325c702f68eab8a3c8b120910bbb81a1d75432"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 35,
+      "success": true,
+      "video": "task03_trial035_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "2fdbc3fa9c5333040c53d692a4e2789d8b50f5a63dcda6935794c8abe065b5a5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 36,
+      "success": true,
+      "video": "task03_trial036_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 79,
+      "sha256": "84fb2b653306b4db3a0f20fc746fbe6964ff6f6176939c334116ea07421722ac"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 37,
+      "success": true,
+      "video": "task03_trial037_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "7026927b127edb685c0dfda80fb49a1e6542c470d40ebaadaa10a6a6c0abb031"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 38,
+      "success": true,
+      "video": "task03_trial038_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "ca045f28ffc8a728f06035e003bde7f0065fd30597716d29197660473a495c9d"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 39,
+      "success": true,
+      "video": "task03_trial039_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "b3efe41e1c1f3d7a28c8317c88e984ccd555c3c2a6be0681b77376efddde0755"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 40,
+      "success": true,
+      "video": "task03_trial040_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "1a03d889ed0836cd0bf17ff3772baf504e71f19cc34b9b4799c8934178ad9174"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 41,
+      "success": true,
+      "video": "task03_trial041_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "b6e59cc4a25a51fb720ffff19f4d5e5a4c4b317da8dda38252bb313566721ee9"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 42,
+      "success": true,
+      "video": "task03_trial042_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "2724391c81634c92a4f1886bf6e1f9a39696fe08b879e59a333a0f67d91a396e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 43,
+      "success": true,
+      "video": "task03_trial043_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 78,
+      "sha256": "2686f4701b0e679e977ee5224d0804cf2a73fde72571e724d28dfb2165d4a7d7"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 44,
+      "success": true,
+      "video": "task03_trial044_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "f4c41726ffac9aeeb425422708f22a8fc754f34bfb717f96ad1322d5ffe133c9"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 45,
+      "success": true,
+      "video": "task03_trial045_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "cb6953d1b92b55feb8504ce08e6dcf7ddaa5cbfc56617bbcf7530ef4128064cf"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 46,
+      "success": true,
+      "video": "task03_trial046_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "e57050f9c56a2519a64928ee3be457e8d6221782aad6504e9b23a6138951cd47"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 47,
+      "success": true,
+      "video": "task03_trial047_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "844c27a57bd7eb9df649fb1233ba7d093f95708b97d6366227cd4d28c2edc3e8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 48,
+      "success": true,
+      "video": "task03_trial048_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "c58d4d6b148b632f28193454ca0d83e93df2848d4646a1049d89fda1f866cb69"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 49,
+      "success": true,
+      "video": "task03_trial049_pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 85,
+      "sha256": "ea7d13ee90b3033bbce59c978ee22364690929d2181f5aa8cf5e7df2b3d01f2e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 0,
+      "success": true,
+      "video": "task04_trial000_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "a5c8e4909b5f0f4193a13e1f265d4e684844411e9637dd077fad3386b70e723d"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 1,
+      "success": true,
+      "video": "task04_trial001_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 141,
+      "sha256": "f25d8e5f0843a10ce3acdf34f0f798ce6d6fc0fc1918a6829f6c10602212d43e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 2,
+      "success": true,
+      "video": "task04_trial002_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "81ece28c1d2ec89672d424a8f2f879247908a00ec9575751bd19040a3db8dcec"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 3,
+      "success": true,
+      "video": "task04_trial003_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 143,
+      "sha256": "08cc6ffe7f766afb415d10126ad0fffe2c1c6787fb0b2784ed4e178ddb9999a2"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 4,
+      "success": true,
+      "video": "task04_trial004_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 129,
+      "sha256": "6ec603ccbe1e8ea5b66d57fc01b01585b61a9e69ba1c1594e6da46b73c25bbfd"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 5,
+      "success": true,
+      "video": "task04_trial005_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "3ff96dc096d23173289b43a56d53721267220553dceb401c08138bd632e8b8a1"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 6,
+      "success": true,
+      "video": "task04_trial006_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 129,
+      "sha256": "dd792b45bd95cc3045a195f11483f63601920d10140570d1eefe53989c2d1074"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 7,
+      "success": true,
+      "video": "task04_trial007_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 128,
+      "sha256": "4810b042d66071eba182809b08017e6534474ad6c67585bc14f43ec42e4cea58"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 8,
+      "success": true,
+      "video": "task04_trial008_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 131,
+      "sha256": "a789dc6e504e5ba092efd6e75993974c6e50405eff164025bf40fe493915322d"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 9,
+      "success": true,
+      "video": "task04_trial009_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "506f9ebeb6ecbbe1c2793be669e6c5ac5f3a99bbd9bd7fa7a7f6e03b6cfadd73"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 10,
+      "success": true,
+      "video": "task04_trial010_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "98de1e3fdaad61dba5987ad45e4cae6c72e814301cfe5218b2491d0de35f81a7"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 11,
+      "success": true,
+      "video": "task04_trial011_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 127,
+      "sha256": "cc928ceb1d416a1002b0ab142f6e4327b7bc9cf4c9147474a56d7639c7b273ef"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 12,
+      "success": true,
+      "video": "task04_trial012_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 126,
+      "sha256": "331ae0e9621fb562558b1440518d96085ffd118beab69372496cc746eff496b2"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 13,
+      "success": true,
+      "video": "task04_trial013_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 125,
+      "sha256": "3467363188be91314520bdf0b081c3dccd2fed9764763d3a242c203c6a00fe51"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 14,
+      "success": true,
+      "video": "task04_trial014_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "e46b4808726973e8611ddcb262788e435a3f31239a7bf38d5cbb9ab89337e5c1"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 15,
+      "success": true,
+      "video": "task04_trial015_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "e0a2bdc486ce268a1ec68fce26f37dbf710777197e64e2b1a9ae24124d71eff4"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 16,
+      "success": true,
+      "video": "task04_trial016_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 139,
+      "sha256": "730973452b1e0e06b9b37b169bc43550cb5dccd41ae2286c5eb7546936f287c8"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 17,
+      "success": true,
+      "video": "task04_trial017_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 129,
+      "sha256": "3c16d7a405b5353698055ad41ff3052162a7cb6a13b2840ecbdc9b63d6aed6bf"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 18,
+      "success": true,
+      "video": "task04_trial018_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 192,
+      "sha256": "cba28e949f40676385979a90a4d52818029680192e0f323b9caa88b19bf75ff8"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 19,
+      "success": true,
+      "video": "task04_trial019_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "fc96e1e3901b9132ba2599e7ad76557c5e2f991936226c097773a90b22f353e7"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 20,
+      "success": true,
+      "video": "task04_trial020_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 124,
+      "sha256": "f71be05ab2b719c7b5cd2bc89c3a9db85dea88ec7bea7c7de086360583d97030"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 21,
+      "success": true,
+      "video": "task04_trial021_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 128,
+      "sha256": "10698f9b6262c60d53123a64f3b1a60e31ec10910f7eb92e786346298b5ccc1d"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 22,
+      "success": true,
+      "video": "task04_trial022_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "dad72394c620f538cc17fb8e2aa5829a06dab7f73be20c8d5a7c6e3e0ed595ac"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 23,
+      "success": false,
+      "video": "task04_trial023_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "ca57bd0727255b210d932c4409914782ffecb91fd67a375e0dad1c13c4ab3db5"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 24,
+      "success": true,
+      "video": "task04_trial024_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "1a802eb3e4f430c1ac5b6f3344b648422584501644fddc95ccf1938f9dc41e79"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 25,
+      "success": false,
+      "video": "task04_trial025_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "889e392445b70719b539e4d30c8170f84191f65c6610b2ee9a5e884344e43d84"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 26,
+      "success": true,
+      "video": "task04_trial026_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 124,
+      "sha256": "91c1a6d361d94db47c88dec5997373916417304e6a2f4563b62bc53f71a49b1e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 27,
+      "success": true,
+      "video": "task04_trial027_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "c45efac26083cef21cb2090d25d1befebbe6449c4a4cff3e0052c072ce03e500"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 28,
+      "success": true,
+      "video": "task04_trial028_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "7cc825f25adc475dcaba95e351115687803bd140fd5c57f05b51adbabf746312"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 29,
+      "success": true,
+      "video": "task04_trial029_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "2d5dc8998c54e5a1bdbdab7e538092df2b353f0d1b0ddc5e0c8295e2a6b3492a"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 30,
+      "success": true,
+      "video": "task04_trial030_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 156,
+      "sha256": "ae00e6ff7af74970165d0d3f2c03d03ca95a813d435dce7cbeec96afc19fff8e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 31,
+      "success": true,
+      "video": "task04_trial031_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 126,
+      "sha256": "989195a1f4beff0ad69802927644a4d326a2fbcb2d4d78b0d8462f4eab472e97"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 32,
+      "success": true,
+      "video": "task04_trial032_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 173,
+      "sha256": "4eba99cafe735f397e3faeec4b72c322e9ca6bc5eeac84232db7c62f5bb2a206"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 33,
+      "success": true,
+      "video": "task04_trial033_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "b0d406fb333c3ed21dbcf91b2c5554efb0de5a2e9697646ced21ac87c6c1a001"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 34,
+      "success": true,
+      "video": "task04_trial034_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "565b91d3ae3823f410d8d1e3db9a68024457d4caa11929481e5a2bdb90097d17"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 35,
+      "success": true,
+      "video": "task04_trial035_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 133,
+      "sha256": "d0a96501291e5ddf5fa4e8adb7ffb65778836cfb6d326910e985869f024d9243"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 36,
+      "success": true,
+      "video": "task04_trial036_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "9613346702c3b5eae62cb487b6d360c55621e866efa809a512b10fce85f1915e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 37,
+      "success": true,
+      "video": "task04_trial037_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "932d33a0bede28b5a8e8c017c784cf7f0201b8f073fa5011104292ab721a13ab"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 38,
+      "success": true,
+      "video": "task04_trial038_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 125,
+      "sha256": "7686b55f6574887817e9c81e5b9b3281c1ec60ae4b2c3975055e7ab06f47219d"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 39,
+      "success": true,
+      "video": "task04_trial039_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 131,
+      "sha256": "25f7f0a95dafa603df85e5f040cec927c65fd4dd98f5d583f082752c2811cfc2"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 40,
+      "success": true,
+      "video": "task04_trial040_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "a6667f079f732c79aacb28a4c9a1dd52ae5303a9c16c6919c2838687bf988960"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 41,
+      "success": true,
+      "video": "task04_trial041_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 126,
+      "sha256": "3533ba2149f6f80debfeaa873cc0ed05bbab9a07614c4c41bd93e1589f83ea51"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 42,
+      "success": true,
+      "video": "task04_trial042_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 133,
+      "sha256": "8a29ed004e48904fb1d6f7220f330acf36e09630239abd67426eacca7379655c"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 43,
+      "success": true,
+      "video": "task04_trial043_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "12f33ab7876f6fc909eda9edf7cc07f89339c5b77e2ff15b840cef8c28e91bae"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 44,
+      "success": true,
+      "video": "task04_trial044_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 133,
+      "sha256": "b84f3fded149a28e68a56eaacc30e39116fb9838e0f85fd6dd94e857d0375ac6"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 45,
+      "success": true,
+      "video": "task04_trial045_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 134,
+      "sha256": "b190f2d30e0005888c41596589ec60a9f5cce4efa06cc73164f344640aea4936"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 46,
+      "success": true,
+      "video": "task04_trial046_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 126,
+      "sha256": "cf09856ffe4151a3fe490a6d77286681f076e8a2c6ebc3e2e76711f81834c0fe"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 47,
+      "success": true,
+      "video": "task04_trial047_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 181,
+      "sha256": "ce465e4e59f2b38b55fe0a909e3b202f61e19f1d20e221f8b45bc97816aa7008"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 48,
+      "success": true,
+      "video": "task04_trial048_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "c4cf04ee391a21410cc920daa6ef216742c49428491f2b8b4531549cf4f7bdea"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 49,
+      "success": true,
+      "video": "task04_trial049_pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 133,
+      "sha256": "889032a8d509355c24905c9e30355d06405d13f725e7f98ea2d2f0264e205b0e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 0,
+      "success": true,
+      "video": "task05_trial000_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "90ecc2f948522be4124055365b679c001c2d84f6ba63cfa6bba49b27077abeb8"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 1,
+      "success": true,
+      "video": "task05_trial001_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "b0e932528b4cb49f7d843c1327e598ea70987f331b2da2dd3b8e5f22bc606685"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 2,
+      "success": true,
+      "video": "task05_trial002_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "72b4fa6e0efdc8b70d1d4e5f255d4e2fd7742b8d01625bee160d3d91535eb77c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 3,
+      "success": true,
+      "video": "task05_trial003_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "5da472b247c7592fd5e77bb8d18cc1f8f9782b85bba76201c3afd971d86be75e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 4,
+      "success": true,
+      "video": "task05_trial004_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "a6a46b4db3736363ef7bd6977d9d8431a1f460acb8fc7019e94ec5867ef29d78"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 5,
+      "success": true,
+      "video": "task05_trial005_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "a19c17e411afc21a320bad90790e664ef1fe4e91c101e4a3781198477055573e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 6,
+      "success": true,
+      "video": "task05_trial006_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "6c520195f4e294a775aed1a9adc0846651cfa19da2bb3e1c33675457508481a0"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 7,
+      "success": true,
+      "video": "task05_trial007_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "7a97acf1c9946676957922b404aec0f3f7c7cd4488d9334cbcd51c97629e7c29"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 8,
+      "success": true,
+      "video": "task05_trial008_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "8a59cf8c342001011da7a824fda08cf5d30ac3b91f0213787b61e779f5af7360"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 9,
+      "success": true,
+      "video": "task05_trial009_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "29eb2f954dbfe8d28c87884a703b0b0780630a8c5d30d19734252b536f694742"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 10,
+      "success": true,
+      "video": "task05_trial010_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "eababa53850a25133f469c3f7d5ed9bbf975d475a6b88808afbac85f47793b1c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 11,
+      "success": true,
+      "video": "task05_trial011_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "983710b895165791e76c9858c633b0d8fdf209a1690d2d40047739a17776fdf4"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 12,
+      "success": true,
+      "video": "task05_trial012_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "2720492a409a28d3dfbd13638c751023622aa3a26c13fa798e5a7497b8c99c80"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 13,
+      "success": true,
+      "video": "task05_trial013_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "95c1bb5b340b323b85ec71dd271ad0fd4ae4f81326c0ba3c728da4f384f5cd6d"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 14,
+      "success": true,
+      "video": "task05_trial014_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "be9692bdbf9642c5248271248203730d8a552d4fdc6e845e3453ddebcf63cd39"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 15,
+      "success": true,
+      "video": "task05_trial015_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "8f8557cce410859af86bb78d282ae913c78151bed88dc9cda46bfd674887924b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 16,
+      "success": true,
+      "video": "task05_trial016_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "d1a8f435b1b403f96c2a0a65581a5bf9371b7299d24b76cfb6f77d08e99339da"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 17,
+      "success": true,
+      "video": "task05_trial017_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 86,
+      "sha256": "08998d60f4c9042d801b3a1d8cac3d206e7df533fd03ded8328178fd38750fdd"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 18,
+      "success": true,
+      "video": "task05_trial018_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "f978c4b7ec8f4b8f48aacfbe23293d100363d53bca11e098ffcb89bfb2e8fa7d"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 19,
+      "success": false,
+      "video": "task05_trial019_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "e582eb94ebd620baede30892266be9c20962707f1b1c12f2169cff5e32f0501a"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 20,
+      "success": true,
+      "video": "task05_trial020_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "b3c655a6a2c085ccf023b0b55ae71915f2fbff19ca60c24728ae1a43cc043eaf"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 21,
+      "success": true,
+      "video": "task05_trial021_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "c2f6d3c87b719c60dc3efb12e8f2c8338976dad5838454f289060aee8bc2bca1"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 22,
+      "success": true,
+      "video": "task05_trial022_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "a3574c43cbfaf7d19b4ceed6747ebf99b25a2f84f23f408f9d2e8ec70bd4391f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 23,
+      "success": true,
+      "video": "task05_trial023_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 88,
+      "sha256": "941fae565e6cef2895ce0a1e2f7a1ed169c55ff57ba6c28b06f43575ebb1217c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 24,
+      "success": true,
+      "video": "task05_trial024_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "ef4191368623af5bd27b8e2ff966c32704c33802f89c39cd90c6bae9ba2ed4c7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 25,
+      "success": true,
+      "video": "task05_trial025_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "5581aaac4a1ca3c4fc3c4142cd50a5cba4639ff473d072678668269683b4a467"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 26,
+      "success": true,
+      "video": "task05_trial026_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "4ba237b7f1f7356ca1c492430cb797c707bf8f07afb6ca69a006a406eeed375f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 27,
+      "success": true,
+      "video": "task05_trial027_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "19b938eac5511bd2c4e10fde1f73ad85b358c622abfcafbacb396a34b83964aa"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 28,
+      "success": true,
+      "video": "task05_trial028_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "ebac928812e538401796f5757f05f5d03ccd719bc76a81a773df13405472df6c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 29,
+      "success": true,
+      "video": "task05_trial029_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "4be29b51f76fdf5c02acd5e4f2e01e7846a3a6805a28e54e372fc51d4f8ddc76"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 30,
+      "success": true,
+      "video": "task05_trial030_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "5cca18a722d675f2b7563e0c2878f13f8ab5ee397c2e1bec6c97fcefbb3671c6"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 31,
+      "success": true,
+      "video": "task05_trial031_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "ce7595f101564f3af5a4971a576e5a40ff54e3223379b30f0fb3afe84d5dd319"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 32,
+      "success": true,
+      "video": "task05_trial032_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "4615a06d16b2222440b0827a88695867fbe98a98f49ef819c796df2632e1393e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 33,
+      "success": true,
+      "video": "task05_trial033_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "d9d3250d847f068138724455f9c2d96472dfb9367194df4fcc5afd688b9625de"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 34,
+      "success": true,
+      "video": "task05_trial034_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "6cc4d2b13b0303fd9d70f4cf841c265fe5afebf5b4fee56710f97fc14f6755a6"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 35,
+      "success": true,
+      "video": "task05_trial035_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "58470e26f00c2fe92479948cd453bb9f41ca853dd28fe18eaa68bb944f7d75ed"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 36,
+      "success": true,
+      "video": "task05_trial036_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "020ef825bcfb16ae265b80f4e00b3577263ea22f7040876ceb11819240f42902"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 37,
+      "success": true,
+      "video": "task05_trial037_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "57fe6bbc817b24fc02a830e8a3acf7ae7a529ccdfb1b3fd91e850dde4b3500b7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 38,
+      "success": true,
+      "video": "task05_trial038_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "adadd50d805846a7d7331990c4b4d13535a3cc7a7d231dba21e31696d9cc83c2"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 39,
+      "success": true,
+      "video": "task05_trial039_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "409b995446cc9256c19c86ceebd89ef1cb86c10b86692153ae2d2773051ef958"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 40,
+      "success": true,
+      "video": "task05_trial040_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "48320f97618a00acd6be1876d2b417d13c66f93cd37e1399b516839ce87c6424"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 41,
+      "success": true,
+      "video": "task05_trial041_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "d4cf1b7f6220eb4ad41d9cf2cfc6df5e70848f5b2233a4f35298dd1e42ff9cc7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 42,
+      "success": true,
+      "video": "task05_trial042_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "69ca97816f4dbf831d702451bf089940fbc256136a0641ef495b85f01f37677a"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 43,
+      "success": true,
+      "video": "task05_trial043_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 176,
+      "sha256": "5e1c51ec421f69f7eb0f2e8586441dd84620fe92762d17fc2084f28aa9107ec7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 44,
+      "success": true,
+      "video": "task05_trial044_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 90,
+      "sha256": "be05ce0ad151c7e1b42b151d55fde5f76f816ad5d33afa3da447768d5d703481"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 45,
+      "success": true,
+      "video": "task05_trial045_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "871057574b2fae74b3fa68cb2e39fd1fef621ae10e0efa08de1edbd02522bf10"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 46,
+      "success": true,
+      "video": "task05_trial046_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "8477863adf34575c254c0df70823fb0a0d6b8bff417b3f1204c7ae8b627cd5a5"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 47,
+      "success": true,
+      "video": "task05_trial047_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "8bd2bc7823a775266cc5de7c7a29e016855b200d8db0b77c1d675d5cd115d23f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 48,
+      "success": true,
+      "video": "task05_trial048_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 84,
+      "sha256": "7fb4323eb5fba2a09a44bd77897ef63b28392e382fa70de76220923a57081071"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 49,
+      "success": true,
+      "video": "task05_trial049_pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_success.mp4",
+      "frames": 87,
+      "sha256": "071feec95c40ff1a015f6ebb20e47884c52f40478714847312c4fdcf6de148b6"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 0,
+      "success": true,
+      "video": "task06_trial000_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "5a532888789af820c53e73c856760f8b23852a408d9ae5481de6f548541e969f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 1,
+      "success": true,
+      "video": "task06_trial001_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "2757143ec597a27cb2e5ffed85050bfc03f25e8a7395d1c4a273c94a348051bc"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 2,
+      "success": true,
+      "video": "task06_trial002_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "0728106f63772bbf9220fded8c5b4b438583e9f0a0d80a525831508274c3dd9f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 3,
+      "success": true,
+      "video": "task06_trial003_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "89bec04ad0f706c7365fc1cccc02cebb469b3505aa5551650d7f17e9a12785a2"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 4,
+      "success": true,
+      "video": "task06_trial004_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "5651b43cc177fda13a72519a0ef614647b53ce5331598486386fe08e546e8994"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 5,
+      "success": true,
+      "video": "task06_trial005_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "31a69faeb90465d48b432d19903311dd0b927c2d71c6ccec7cf6d1d38bca29e5"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 6,
+      "success": true,
+      "video": "task06_trial006_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "ca363a2953949f91e1356c97228df1e79e4de3ab3bd7decaba2866144d4391b8"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 7,
+      "success": true,
+      "video": "task06_trial007_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 135,
+      "sha256": "07275e9f45fe26ceb5c5edfa87e2931f2d1ca6fbd89c3cf4cbd8615dfb5d455a"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 8,
+      "success": true,
+      "video": "task06_trial008_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "9eb10ca1ceba758b949e3dd403326d77b38c053b0ef43770077f140bfdfbaca1"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 9,
+      "success": true,
+      "video": "task06_trial009_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "138e126de7269364fdaa83a39c031236a0baf5018fed240deeb504f40cf6d618"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 10,
+      "success": true,
+      "video": "task06_trial010_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "33d1bb24a421afc02cf83bcb2e08f2e319648b6c3598e65da60ceeb22026f9cf"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 11,
+      "success": true,
+      "video": "task06_trial011_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "574957a22c3838efa789bef1621caf24d535856935c72d97db35506e06d71a35"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 12,
+      "success": true,
+      "video": "task06_trial012_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "eea873da346293b717741e3e87efde0b61388b98997798730df999b382794aeb"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 13,
+      "success": true,
+      "video": "task06_trial013_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "b3a0f20cc50c00453ad49fda24721641c95d898a78d808d37118e1b4b4d89f4c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 14,
+      "success": true,
+      "video": "task06_trial014_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "d5164f0b3aade16a9519597dd5c2ac79ed7f292c3278e110db1687a04d2dac6f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 15,
+      "success": true,
+      "video": "task06_trial015_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "da29cc6fc0d969f9bee80125aa15240471b2f06ae7e671409cc2aba1e4ac9965"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 16,
+      "success": true,
+      "video": "task06_trial016_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "983ab6ef1fa8ac259b4fcefe3918a827e5713bd96cdd4f04d78707802478c32c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 17,
+      "success": true,
+      "video": "task06_trial017_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "54af53123de19311dc2a17c004e3e0fabfe20eea8a35cdc95dddadbbb7a9c1b1"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 18,
+      "success": true,
+      "video": "task06_trial018_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "02328354be76341c903424890e3f5388d91d5a05a8052cb07f3b2ddab415f368"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 19,
+      "success": true,
+      "video": "task06_trial019_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 128,
+      "sha256": "dceca2e495d9cc6c3ac7b6a2cca5f4c51437a625141287150483cfacbb48dcf1"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 20,
+      "success": true,
+      "video": "task06_trial020_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "fbb806ba984f702abcf6fe88f85e200be064d2967075af42434f6c825e7587e2"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 21,
+      "success": true,
+      "video": "task06_trial021_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "f8960855106835fa249b2749997a3f15f2685e6e08ca5011cdee1fbed5030785"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 22,
+      "success": true,
+      "video": "task06_trial022_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "a963901b4b5edaa09283e17e3f3a1a714eab88c0cd10838e6e02a1a8fdfa206e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 23,
+      "success": true,
+      "video": "task06_trial023_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "837fdb847ca927dd8b21c2c6d3b7501a47f5f0ae448d3ed5e3271c7097a7baa3"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 24,
+      "success": true,
+      "video": "task06_trial024_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "02bff8c56f3211dcedb2504b8aabbbaa219988d4a88e147584621d420285f255"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 25,
+      "success": true,
+      "video": "task06_trial025_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "98ad67c04746b36c63f7b7c544ddd552645f44639c1f93179a4bd014bde66bc6"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 26,
+      "success": true,
+      "video": "task06_trial026_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 129,
+      "sha256": "47753e42fda769604683dd003c7fd8911a7ebdc344b18e7bc1d048c6cb23ec52"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 27,
+      "success": true,
+      "video": "task06_trial027_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "cf6e7f4e7cdbf8611914725168b0b8244c38e78ac6121223f1ea063b0301a19d"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 28,
+      "success": true,
+      "video": "task06_trial028_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "39254606277e50a39753750fa8a16d2624212d07a61583da4ea40110a8331223"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 29,
+      "success": true,
+      "video": "task06_trial029_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 108,
+      "sha256": "2dc02b2fe3eb96982506482853ec9ae25ce290ab40249f1134d80dd8dfc6cb08"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 30,
+      "success": true,
+      "video": "task06_trial030_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "df0b914dc413a64cff71dcde877db4c4085b82ade9cff57a62abfb0f00f2271c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 31,
+      "success": true,
+      "video": "task06_trial031_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "2b9b21608d4b1cdfd8b37ec7923fbd41233d647cb81e75f0d6f5895e564c7d84"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 32,
+      "success": true,
+      "video": "task06_trial032_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "183fd7a825953070233d9031ccc7dbd3f8c419e8a8ff2197220fcd8c058671dc"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 33,
+      "success": true,
+      "video": "task06_trial033_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 124,
+      "sha256": "23ea08b6aaa457f5f1c08785736e2f6b0b3f8a71c51fe76bf26f73b41d080140"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 34,
+      "success": true,
+      "video": "task06_trial034_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "d12bc4265b74c733d7f9f6ea80314eddd08db0d6aaf4b399b2416204d5d26481"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 35,
+      "success": true,
+      "video": "task06_trial035_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "d1ffc4121e9259d9ff924026577336456618f59f31730c72295109de9e4e7a30"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 36,
+      "success": true,
+      "video": "task06_trial036_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 106,
+      "sha256": "b4c20d771cfb82d4962b2e2e556591bfeeffb70e406a631d174343d3f9a5019f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 37,
+      "success": true,
+      "video": "task06_trial037_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "ca28f8057ba607177ad06a08e74d0bf2ec3d31736e237b90671a5a2c6c8ad479"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 38,
+      "success": true,
+      "video": "task06_trial038_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "725061f751d7623a7a1fe80f642fe9928b85a01a8095987a14318de629077482"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 39,
+      "success": true,
+      "video": "task06_trial039_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "26975ea8985ad8204e8c2dbdc092f97e5e5649cf60e7ad7de5d631ab5a8a541b"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 40,
+      "success": true,
+      "video": "task06_trial040_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "5d39d7a2587c372278e9c2f3a939185ed4060b8472ff08aaa37996d13b5f9648"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 41,
+      "success": true,
+      "video": "task06_trial041_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 104,
+      "sha256": "01e7cb397f30d9f5b99eca938ec7a3b224c09091b48e13af6442993269562905"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 42,
+      "success": true,
+      "video": "task06_trial042_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "e6f60fd4fd85f2cf8b1fbe6d09bb14d62561b3cc6f748d297e3fc26a96082ce2"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 43,
+      "success": true,
+      "video": "task06_trial043_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "74250db7a1c62c1956ca9db57ee65767f6228216417aa7563ed4d45e77e52d5f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 44,
+      "success": true,
+      "video": "task06_trial044_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "4148a90c7165cab3054c01647d8a141635bc75fa18811072082f0814c0e359da"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 45,
+      "success": true,
+      "video": "task06_trial045_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 113,
+      "sha256": "fe5340118632754709fcd57a6e33526f04c15ac0a230761903453f7592078cc7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 46,
+      "success": true,
+      "video": "task06_trial046_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "a60a8bc452a98c296af29da2a52a850f76ed0c7f840a34187014e406d4f45d98"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 47,
+      "success": true,
+      "video": "task06_trial047_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "4b23a651b86b1ea5542b0c7ba05ca10e3fb62829ee8445440644b1cfb33454aa"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 48,
+      "success": true,
+      "video": "task06_trial048_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "2d817655a7a2a02b64d6a8952a1b836c255b2ac6fe9dbe133e204a3e1059f5c4"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 49,
+      "success": true,
+      "video": "task06_trial049_pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "a29abf4d7181526dfcb90a9a0d2393da889eb93f3013f160a3d8c799dac0e6bd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 0,
+      "success": true,
+      "video": "task07_trial000_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "4087295cc5de3a1e8633380cae6bf0585e24f526832c0e0ea2ef2a2c032a8f49"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 1,
+      "success": true,
+      "video": "task07_trial001_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 113,
+      "sha256": "a1f343e53fa75346edfa13fbc79118409f5ba3a32c76c028dd6b07fd9a0bc2c3"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 2,
+      "success": true,
+      "video": "task07_trial002_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "6034f568493affaa61a9cd3311de8d8cac9a9334edf522553ae7571d9d7f07d2"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 3,
+      "success": true,
+      "video": "task07_trial003_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 124,
+      "sha256": "de945082c898a11a4e90b65a27d8ba33152b8f8340ae92e64fd74cc7665d99cd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 4,
+      "success": true,
+      "video": "task07_trial004_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "d360586e23d7cfded2acf42cb320a73b1553eddd0ff55bdf0e0d13e870100bee"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 5,
+      "success": true,
+      "video": "task07_trial005_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "6e6fc1cd36410fffe260ea4b54bcfa9154428f54bdfe6b5f1aa7e49b8f857ea2"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 6,
+      "success": true,
+      "video": "task07_trial006_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "80be7af4f49545369d90fc7cb5eb3d96207faf384352cb5e09941072b1cc754b"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 7,
+      "success": true,
+      "video": "task07_trial007_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "821bdbbedcd77d9eebe3cabf4d038f140b07548f0664dfb854d0bb4965086078"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 8,
+      "success": true,
+      "video": "task07_trial008_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 127,
+      "sha256": "8c544bc6835a6d8af64626a349daa269e125d72438e2d4d4e7884b9ece3417d5"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 9,
+      "success": true,
+      "video": "task07_trial009_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "d11cceb29985d347e19522ec1ae1c8a8d7f517bd74ea7ddfa78cd300346c8be4"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 10,
+      "success": true,
+      "video": "task07_trial010_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 185,
+      "sha256": "1ad8d256c468f9c5343239e39930a83553f19c860d00d97a9d1ebec1aeb05bdf"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 11,
+      "success": true,
+      "video": "task07_trial011_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 191,
+      "sha256": "8844fecf852b067bd2e7151978c2a6296a433418b4f0b293a82a094294435e8d"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 12,
+      "success": true,
+      "video": "task07_trial012_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "2d4a514346d275870ad1b564f7d4454a6928bc93849e68008e64dfe379cfbfb7"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 13,
+      "success": true,
+      "video": "task07_trial013_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 139,
+      "sha256": "3c5f16ad08c67cdac4b9d28a8d5c2f3e222205cb61cb45d490eb87b6c4fa518e"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 14,
+      "success": true,
+      "video": "task07_trial014_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "debd5b911fa5f76a5de74a795fe05cc962a1d797fec187289002ac57cb18b2a1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 15,
+      "success": true,
+      "video": "task07_trial015_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "ae2a5c4bb237cc28cbb8c9e5f8de7da339c2507c09945e47bbc95e62e152da02"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 16,
+      "success": true,
+      "video": "task07_trial016_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 142,
+      "sha256": "26bebbe20bb3b29faf0ece761a70393ae810bb00c3315910f61fa8fc38171e7c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 17,
+      "success": true,
+      "video": "task07_trial017_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 125,
+      "sha256": "cc6d10a35a3002a1bd7eb5c2ef92d5ceebd0c5e90d2d0b302a5115c6604b33de"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 18,
+      "success": true,
+      "video": "task07_trial018_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "872d466b3d2516710c8b45421ae81b053352146d05301f35aa6827be628c771f"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 19,
+      "success": true,
+      "video": "task07_trial019_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "0afea6bf317488db3c070d044e2467011f38cdb701a1bcbeb1cf6d051856957d"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 20,
+      "success": true,
+      "video": "task07_trial020_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "f613785b60f25d93cd5f0df5f50443288141f932dbd2ba367d9bda3f3f901bc4"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 21,
+      "success": true,
+      "video": "task07_trial021_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "b525bb767010dab36d7cf0afa7f3c6670ad515c8e2dd97c6f5e51a194ce2fc46"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 22,
+      "success": true,
+      "video": "task07_trial022_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 147,
+      "sha256": "9177f69205c424704dd3a514d5783fe2c2a3edcccf62af08d2ee100f835bf443"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 23,
+      "success": true,
+      "video": "task07_trial023_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 125,
+      "sha256": "39288dfd4813b1982a42ee3af0c418bbde98088867f9e949e397f5c27a25ce31"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 24,
+      "success": true,
+      "video": "task07_trial024_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "d6a5a5d4d5671298281bc9cc51b25fabcc8e803ab57055e1b56879c23d4142b1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 25,
+      "success": true,
+      "video": "task07_trial025_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "0b423100a361f725e431cd1f0ec913cf63f631839d00b410fbc1391516bb3170"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 26,
+      "success": true,
+      "video": "task07_trial026_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "b8dfd3977eb612f5394d5cdca32f2fb08d3d92ff51487f2358cc693dfe9a2e9c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 27,
+      "success": true,
+      "video": "task07_trial027_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 159,
+      "sha256": "4e5869b6bde1e36fffd42ddedc9e083295ed99ff27f1199100b7cc2aad17e862"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 28,
+      "success": true,
+      "video": "task07_trial028_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "2568995a3c2f562ac2655cd3af33aeb2c44aec41190cf32d94bf7905367cc9ce"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 29,
+      "success": true,
+      "video": "task07_trial029_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 115,
+      "sha256": "d7fb290002efff30989f7d63d90063825370ef4250d3b24a6d7d1b8d93c7435a"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 30,
+      "success": true,
+      "video": "task07_trial030_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "793d9c92f41b11059ccee0bd12227b7fcba345f31b4f650d1355d78e18db6557"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 31,
+      "success": true,
+      "video": "task07_trial031_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 132,
+      "sha256": "8e6cfe33e2762966ae60bb61baf857e0ded79c8e9544692561d929e6a86aa7e4"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 32,
+      "success": true,
+      "video": "task07_trial032_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 115,
+      "sha256": "77c461c32fccbedfff07f8cb057674bcc8b3878e253acd3e2d3b991295892db7"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 33,
+      "success": true,
+      "video": "task07_trial033_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "3474669ed96c8976556e43c2c748323b4d55a85659bef31236fdc29c88a10614"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 34,
+      "success": true,
+      "video": "task07_trial034_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "9340aa0f80915cdf6f914a2d6c2f2a9cc500322de6a85bef621977caca049fa3"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 35,
+      "success": true,
+      "video": "task07_trial035_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 155,
+      "sha256": "df5096b2500a1ed1e8019469ada1bd377ebc7272e868acd1c87b55094d2fbdc1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 36,
+      "success": true,
+      "video": "task07_trial036_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "7f0a6ade77f444c35a99ced5520377b980012c987545c798fdfe177f936a0f4f"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 37,
+      "success": true,
+      "video": "task07_trial037_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "1ddd1b2c46c9a33b9e484d1fde3c7dd7ff39664d82f3718e96666adf584339fd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 38,
+      "success": true,
+      "video": "task07_trial038_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 113,
+      "sha256": "db3db2d380f6bdb9868eb699cac66adb492a53f2a18318fd0a3006f37c12df1f"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 39,
+      "success": false,
+      "video": "task07_trial039_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "620fb2b37604dd04804367a94819b74be13a56b56dc1a519182c8b65a59f49c9"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 40,
+      "success": true,
+      "video": "task07_trial040_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "d5c6e89b19f7487428b7a3f1179a920ddc01b9f2a1f5722fb70cefd7b1960b0b"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 41,
+      "success": true,
+      "video": "task07_trial041_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "14d191f431ee8d12d7aa051c62fadd457a6ffe9ee9ffa0896830f6de23a64bd1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 42,
+      "success": true,
+      "video": "task07_trial042_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 124,
+      "sha256": "12a19df7727fa2f4dc7e3cd4a6bcef0316bf2884015d70f532f638569bed2337"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 43,
+      "success": true,
+      "video": "task07_trial043_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "5b31f738f37ded8f97c65cfd610be73050acd8de98292be9033f02bf3c0119ef"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 44,
+      "success": true,
+      "video": "task07_trial044_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "f0ef74cc56af963cff35055c975d7e9677db60c6a116772b1e23d7a4fbf047e0"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 45,
+      "success": true,
+      "video": "task07_trial045_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "abcaeab027ddef9284412154373762631c3a17e76cc754791629cafdbe941a11"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 46,
+      "success": true,
+      "video": "task07_trial046_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 127,
+      "sha256": "da9f337f42c75c484e98c2254340cca221f7b0ef258da51fb3f80645c9b33f11"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 47,
+      "success": true,
+      "video": "task07_trial047_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "40bfc737f81a5e32fcb7e86ada79b154c5179e569afb6432af7592b968a0073c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 48,
+      "success": true,
+      "video": "task07_trial048_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 109,
+      "sha256": "61deb5e97b1b40827732801cb9ba95a4fceaaa0317a906d0f86c1074bfebc0e6"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 49,
+      "success": true,
+      "video": "task07_trial049_pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "119356c04736f4ba6f3260a6403bd50060dcbd4593832785ee8fc4d43790e585"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 0,
+      "success": true,
+      "video": "task08_trial000_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "a325b843ae899aa7852c1468297ddb7ff4a1385c12ba934e79c77ef826eab576"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 1,
+      "success": true,
+      "video": "task08_trial001_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "edfacd0cef3d4a57b97d8953ab45ce161d6b1206cdc6b1faf4a1f5483778911a"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 2,
+      "success": true,
+      "video": "task08_trial002_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "d1840e927a49544244f22a79f68c17caf29e2e73553bddcd614997c90336c9d8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 3,
+      "success": true,
+      "video": "task08_trial003_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "0440ddaee7b2d6f969af558f0fedb6222b1b73cf0422b561e991199e3918837f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 4,
+      "success": true,
+      "video": "task08_trial004_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 95,
+      "sha256": "ed93ed64a8f717e6b357ebc896b36e97cc1292337f08786578d1971d313997b7"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 5,
+      "success": true,
+      "video": "task08_trial005_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "988827b0437251d812ab46b5ef219409879c360b8b1a824aa8cf6b6b81b509ac"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 6,
+      "success": true,
+      "video": "task08_trial006_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "a48b970e994f9a1afedce507ddea8e79ce06fbc297b130129d596ca55955105f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 7,
+      "success": true,
+      "video": "task08_trial007_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "2181d43d86ad6ff91067fb3409974c5cb009b0cef1000b15fd337d855282b396"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 8,
+      "success": true,
+      "video": "task08_trial008_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "5fadb7ccd30c7cbde6d1e99c7682e610652f7d1ba99dee130951f385fc270081"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 9,
+      "success": true,
+      "video": "task08_trial009_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "12b602ca54ef1f883894ba736c7bdc628737cc9e76cf938a57b430ca67249b9f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 10,
+      "success": true,
+      "video": "task08_trial010_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "30390dfbaf64565f16cd10e38d903387749cefebb68f360476d34e3fc9d8d958"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 11,
+      "success": true,
+      "video": "task08_trial011_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 95,
+      "sha256": "4a005f58aad5fc4d75894bb3be397ca6a6dc92a2e6c6d0b5e835576d8b7e64b2"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 12,
+      "success": true,
+      "video": "task08_trial012_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 98,
+      "sha256": "9c1d53adda2d2ccf20756ddceafaae593b4b6e7eb93c9a9c5fac84550020129c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 13,
+      "success": true,
+      "video": "task08_trial013_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "905e01119584bf6a5b3f1abaa42c96379a8f9f3e8a25f074e1cde09a2772feb1"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 14,
+      "success": true,
+      "video": "task08_trial014_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "0a04af73f8166c99059d21ccf10cecdabcd06839e15b2fdc1582b53e8c25f4e9"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 15,
+      "success": true,
+      "video": "task08_trial015_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "f05d2617845b773fa7f0e82509667dc9c0e6ece8061cbc869d97429989ff98e1"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 16,
+      "success": true,
+      "video": "task08_trial016_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "4e74469bd25bfbc86c818708730eb18979cf2361a7a47d81decc3742faa2c090"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 17,
+      "success": true,
+      "video": "task08_trial017_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "72d69a3c2f62a041bba236104ec605eabef3b211e82880d7e94a2b15316b8260"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 18,
+      "success": true,
+      "video": "task08_trial018_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "ad43d0968b76f9c72bd472745ec7106df52c9dac22c4e232680289d2b93d1c05"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 19,
+      "success": true,
+      "video": "task08_trial019_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 101,
+      "sha256": "f996367aa916a5fe74c1a4ae8024eda612f2f281908d8d3493706b2d85b5638e"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 20,
+      "success": true,
+      "video": "task08_trial020_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "79233f961170d317c66628aa969561c3d0dac645c848185fe84a1861adcc7b32"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 21,
+      "success": true,
+      "video": "task08_trial021_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 103,
+      "sha256": "7551f4ad3753bad0f24049d62bcbcd256c54d90d8868a64b2db8d9e743b2e5ea"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 22,
+      "success": true,
+      "video": "task08_trial022_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "4a9b190c67682a6ef0e4de9f6fd31e3685af33c9867874b29f2335ce0ee1fa17"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 23,
+      "success": true,
+      "video": "task08_trial023_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "d8578ad13c6c569ceb4376855e3755c55cff37b20fb6ed06788b4365062b7589"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 24,
+      "success": true,
+      "video": "task08_trial024_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "7b815763d3f95cbf8a16ed1127f10d9ca054b213174dae24c4eae530fddb0da5"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 25,
+      "success": true,
+      "video": "task08_trial025_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "d46ec264a3194a8f0f453126ca58805f56116554cd0764dde7a053984b3fdec8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 26,
+      "success": true,
+      "video": "task08_trial026_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "f7986791d66edcb0b9e7bf6099794a5f14e44ef06b83d73202f3740c4a20ca07"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 27,
+      "success": true,
+      "video": "task08_trial027_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "eb41617c98a8543daa3a73d51f2db7d5974b64fc795b4ec38fe9bf4eb0321cde"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 28,
+      "success": true,
+      "video": "task08_trial028_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 95,
+      "sha256": "0737ec88dfb028dc782f6c0c827a4eb2ca3ef86675f75bd23d558224dae7b70b"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 29,
+      "success": true,
+      "video": "task08_trial029_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 105,
+      "sha256": "3a1c7e225836ac9b4695f1560e1c536b6b7d6a51a1ecbfc4987bd7d5d09824cd"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 30,
+      "success": true,
+      "video": "task08_trial030_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "1963ed6c1b0a3cd4e1ef6b296cc528e14a695a390140fcd0bf75b24a31cf9be5"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 31,
+      "success": true,
+      "video": "task08_trial031_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 95,
+      "sha256": "53c61c8b11e9380c844497a7aa204751f6059d93b89b87a026bff92113c14f99"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 32,
+      "success": true,
+      "video": "task08_trial032_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "140c2513de322b7a65f7c5a09ab13dbc6d6ccab6fd9b26e02358e27ebf109d1e"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 33,
+      "success": true,
+      "video": "task08_trial033_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 100,
+      "sha256": "1b3c82e8781a05f2b04bc1ca5048ec2b6400c2d4daf389a3e92e2fba41798b3d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 34,
+      "success": true,
+      "video": "task08_trial034_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "e4577fd9eb7c350e4f2a1f49986505f91c3997b3a01fdaabb570b59eaf6d6ae8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 35,
+      "success": true,
+      "video": "task08_trial035_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 83,
+      "sha256": "04fa1640b22a2439a320a027c809f1a5741d13323bf24913d835b7c7e5280f65"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 36,
+      "success": true,
+      "video": "task08_trial036_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 97,
+      "sha256": "b40c0e4478723da7fe184cef5f0e5a9275da9e349edd264049c5fba14d9d9c52"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 37,
+      "success": true,
+      "video": "task08_trial037_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 91,
+      "sha256": "bd672eadad13998b010da3c9649eeb3a4edac06509863de92c7693dd216d6887"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 38,
+      "success": true,
+      "video": "task08_trial038_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "93430a9f9cf107e976f8319973950ecc5c2108e99f127c2c83209ed03fdd7cd4"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 39,
+      "success": true,
+      "video": "task08_trial039_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 92,
+      "sha256": "fde1dba3d3a28b613e8c49617a7a2a1f3f23a6dd1647db1e652dacc85e12d09a"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 40,
+      "success": true,
+      "video": "task08_trial040_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "b738ca88abeb62ac54bc93d3fe9d04b7f5bd33fc49c880aa467b4312b99eee07"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 41,
+      "success": true,
+      "video": "task08_trial041_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "65a05f142629cf925b215322b3aa63fa7275557fc55c82ec5486e5ecefcbec5c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 42,
+      "success": true,
+      "video": "task08_trial042_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 96,
+      "sha256": "e859833ea7cccbf86c3ff254e664ee86b5edd7674c12f96cd8f14c1970fed226"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 43,
+      "success": true,
+      "video": "task08_trial043_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 99,
+      "sha256": "64025af3a4447141c7c1bd5855186caf1ad20e316b3d39e1ab9e40a507e706c0"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 44,
+      "success": true,
+      "video": "task08_trial044_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 102,
+      "sha256": "cd3740b5168387a773db4d9122113ec7387b4d1f462c58fa9105dca6e80d687d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 45,
+      "success": false,
+      "video": "task08_trial045_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "c9e1120eae1e057b6610fa4c0ff3516f16e89fd032c4a22f3f0a0a33cd7e33b0"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 46,
+      "success": true,
+      "video": "task08_trial046_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "abf6b026dafeda68a3075d526dea57f3dee6bf9efdefe6f7c0a885c6c0eb1124"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 47,
+      "success": true,
+      "video": "task08_trial047_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "22a79c94fef682ca8ff2d8b503985c3b84e6457e3f206bbdadf33ff4c4dc96f9"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 48,
+      "success": true,
+      "video": "task08_trial048_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 94,
+      "sha256": "614eb4a799ade4ab0b15ca089324d2a663827e03e6eafa1fb6826a195d1ed005"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 49,
+      "success": true,
+      "video": "task08_trial049_pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_success.mp4",
+      "frames": 93,
+      "sha256": "719d668c3c9b89ee6d5b6d94c03749d55f985a1cc96434966d6b355236ece611"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 0,
+      "success": true,
+      "video": "task09_trial000_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "3c6ba56059b2757256845a68c40190bcd05e3facb9487fafdff235bde39304a2"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 1,
+      "success": true,
+      "video": "task09_trial001_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "061ea690c057fef96c010c101cd94f8bd3ecab4942c01be50b7ad82058c3abfe"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 2,
+      "success": true,
+      "video": "task09_trial002_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "010f4049ddad9c73976d15a89cfbbea2865ed1c0f00283345e2bbfa96cc2c4b8"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 3,
+      "success": true,
+      "video": "task09_trial003_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "501d4b760027fcae073db0b906728819dc07aaa83d37a614ddd35cf32054d975"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 4,
+      "success": true,
+      "video": "task09_trial004_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 148,
+      "sha256": "f232293a654dc278bb400c1ef8c7df7456ff43c456b221b4bd0992c7f28533aa"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 5,
+      "success": true,
+      "video": "task09_trial005_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "0098139391ff77df11e88837957270215670ae2e9b8b661657aac091ac709a09"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 6,
+      "success": true,
+      "video": "task09_trial006_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "2d6106295addb62546e9a3f0d14a492c7d7b204f0525247752d161a214de5c22"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 7,
+      "success": true,
+      "video": "task09_trial007_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "40bd1238609f951bc303864b3ba87e302e96d63c89417416deb13c369be16d73"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 8,
+      "success": true,
+      "video": "task09_trial008_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "a22da913a5e3933b8d5de41de31d8ff2b30c0bfda32caaa157a9e3c5b5c9349d"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 9,
+      "success": true,
+      "video": "task09_trial009_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 126,
+      "sha256": "f2ea3e2270a3bbd355c673d9637a5b1b9b515ff9b75e5f3c8b61a3d47b711094"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 10,
+      "success": true,
+      "video": "task09_trial010_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "513911ef02930badf36edb91c066d8e55d3f074c8403440dd67fa4382276f928"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 11,
+      "success": true,
+      "video": "task09_trial011_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "948fe406477545ee21b14c16a3f4c649f606ded0f8ce1362d2411827407b0b18"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 12,
+      "success": true,
+      "video": "task09_trial012_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "8fe8ffcd6e313a2fb9bcf521281987b5753e35687054fc37ce0cd5076daeeb95"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 13,
+      "success": true,
+      "video": "task09_trial013_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 117,
+      "sha256": "a5bdc531fc9d1ccc33f266f0e61d52a48a79dcec30f827a01e9fe79558055b1a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 14,
+      "success": true,
+      "video": "task09_trial014_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "017bfa24e12d1bbf554d80c8994d4905a635e0d8e4d4942176f3428d089a4e2e"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 15,
+      "success": true,
+      "video": "task09_trial015_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "c4dadbeb0808ca7b56c9a940a1d667e5b4078fe56fa046bf03738906ce49c211"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 16,
+      "success": true,
+      "video": "task09_trial016_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "74e9dc336b0fef683c7eca19269aff0687296ea92f5e302f681973e23a6c59d3"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 17,
+      "success": true,
+      "video": "task09_trial017_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 113,
+      "sha256": "a35f2388f8f1d6e7441424eb1e511c561aac00d1d1f924c839ce35ff251926dc"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 18,
+      "success": true,
+      "video": "task09_trial018_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 170,
+      "sha256": "564c0d840e0e9321f1d1c4ce8eb902bdf917a9eada59267b12ff2a73f7ad5e39"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 19,
+      "success": false,
+      "video": "task09_trial019_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_failure.mp4",
+      "frames": 220,
+      "sha256": "c5cb50b05749824963555be5fd4e18bdc79c125c6d9bdfc8c4733c963ea358d8"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 20,
+      "success": true,
+      "video": "task09_trial020_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 145,
+      "sha256": "9a7af83616e8aa522e47ffa3f2399ebc60f3fd482f1cde478baf41e6971ecbac"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 21,
+      "success": true,
+      "video": "task09_trial021_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 115,
+      "sha256": "00f6198af0a33ac576ba611434cdeb9617510b620bb42edb6c8d216f4ebc1f1f"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 22,
+      "success": true,
+      "video": "task09_trial022_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 167,
+      "sha256": "5d3a88cdc4b39da6ea8fe8725f61d332b04a6eb6e6fbf3f35bb402c7579e5307"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 23,
+      "success": true,
+      "video": "task09_trial023_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 113,
+      "sha256": "a57728b4109098502160afd75c1405dba90a6c19c1265c3cb623efb6a7888ac2"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 24,
+      "success": true,
+      "video": "task09_trial024_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "185bc847649cd4abb823d5a1b077f4dd372ca454771e2448e3f37c6c782d4f2e"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 25,
+      "success": true,
+      "video": "task09_trial025_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 125,
+      "sha256": "3e8c4c35b134894aca1ca109f5f5b7ec36a3a9c5c14d7590ae2f391304b31e70"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 26,
+      "success": true,
+      "video": "task09_trial026_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 111,
+      "sha256": "5245c0462f6ab67f9f11bf401cb4855a09259c64aa8b0af16c2042a64f843246"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 27,
+      "success": true,
+      "video": "task09_trial027_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "a93b38838bbe772bb2d0b0bc8117d1d379374151e4b4d0008af1f5ff3ec69eb2"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 28,
+      "success": true,
+      "video": "task09_trial028_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 129,
+      "sha256": "26757673aba1b2362dc8d645c1ef95a1ff31035e8d1cb1eda50a9e0441d35ab4"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 29,
+      "success": true,
+      "video": "task09_trial029_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 112,
+      "sha256": "bfeff6265231e91ace77d9242f0dee01ac61caa8013c721b40e6613d883070eb"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 30,
+      "success": true,
+      "video": "task09_trial030_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 151,
+      "sha256": "6839896ada005ead0f201a56ca195357c13b4254c01b94ebbc3c3e67da02e42f"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 31,
+      "success": true,
+      "video": "task09_trial031_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 119,
+      "sha256": "87227a06d5d3ae6c7075b647d9f677a574158dbb36e224103a1f520ca831f2eb"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 32,
+      "success": true,
+      "video": "task09_trial032_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 107,
+      "sha256": "f3ef7e5f03a42396b0b5b7259debc28071f49eeb47b4525cd4f70a9919fa8e23"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 33,
+      "success": true,
+      "video": "task09_trial033_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 111,
+      "sha256": "319159455283afbd28eb42392c4a79e9937e34d8b6625df705f0974a98f589ee"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 34,
+      "success": true,
+      "video": "task09_trial034_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 110,
+      "sha256": "0272de83a43e2ccf099537745f5aa5fbc3a8755967fc4be911e292028668af53"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 35,
+      "success": true,
+      "video": "task09_trial035_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "8a07a045c69796eb7f9e0319842108a962abc38163e112eccccd3ab35c454f89"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 36,
+      "success": true,
+      "video": "task09_trial036_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 118,
+      "sha256": "9924f1111c3abea817b2e1989bba68e8e3a4c5f760d25d4e53452d5b49aadafb"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 37,
+      "success": true,
+      "video": "task09_trial037_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 111,
+      "sha256": "18e39ec5f0d7b107471149995321411fe761ac0678699f557e687c7e3b70601a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 38,
+      "success": true,
+      "video": "task09_trial038_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 120,
+      "sha256": "2f845dc05b38e456219fb514a41a891bb8d38879b025425c57ba0b330a77d709"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 39,
+      "success": true,
+      "video": "task09_trial039_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 121,
+      "sha256": "2b28033e3fe8b7b37e961d8c54d4ce3a20258fc6b240da128ba6620f97ba8c7e"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 40,
+      "success": true,
+      "video": "task09_trial040_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 123,
+      "sha256": "63ed49398fedcdcd960aea2a2e436574d45e352f15aa16602e0329fc1904b42d"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 41,
+      "success": true,
+      "video": "task09_trial041_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 136,
+      "sha256": "443f2711d6ff4fa3010d90ced61ec1cf8473a51f77f89ec303c053a6624735f8"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 42,
+      "success": true,
+      "video": "task09_trial042_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 169,
+      "sha256": "81a97c64ef527b1f6cdae668b5f030e14b37d1049b2b394c0b060c1f1214e493"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 43,
+      "success": true,
+      "video": "task09_trial043_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 111,
+      "sha256": "936474c5be3ce7b173538c08753a6c3ba3169ee39a2824ba8a239d01fc6ae349"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 44,
+      "success": true,
+      "video": "task09_trial044_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 113,
+      "sha256": "8328b357162d8eafa20636d0b6d94fa713a3b4466ce457f80c4142019f5dca76"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 45,
+      "success": true,
+      "video": "task09_trial045_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "2590a2178b1aa729b7688a0eb8a4cc1d9e6eef70eedddd42f10082af29320e72"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 46,
+      "success": true,
+      "video": "task09_trial046_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "8009194041f40b3028115d66082e124903af9e52c025407e0573a42e193b2da5"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 47,
+      "success": true,
+      "video": "task09_trial047_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 122,
+      "sha256": "05106444d2e87a54c06c1a348d157d02e5d1bc7bbba7c99f0044f3d5436f398d"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 48,
+      "success": true,
+      "video": "task09_trial048_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 114,
+      "sha256": "4115d6632cf43311d4e6b0d897058b723b615a6cdb1fd67e9882a3bbd84b8881"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 49,
+      "success": true,
+      "video": "task09_trial049_pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_success.mp4",
+      "frames": 116,
+      "sha256": "71d7179d27957fa805e28f430e6fe7e067c18ef573be376a5a5bfde1301626f1"
+    }
+  ]
+}

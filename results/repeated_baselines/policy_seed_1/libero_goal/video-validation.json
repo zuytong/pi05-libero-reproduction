@@ -1,0 +1,4006 @@
+{
+  "status": "passed",
+  "full_decode": true,
+  "videos": [
+    {
+      "task_id": 0,
+      "trial_id": 0,
+      "success": true,
+      "video": "task00_trial000_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 119,
+      "sha256": "29a5853a0477e1dd1c95b6384f15813423ca1a2d571fda3e3652730d07911917"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 1,
+      "success": false,
+      "video": "task00_trial001_open_the_middle_drawer_of_the_cabinet_failure.mp4",
+      "frames": 300,
+      "sha256": "cc97deb592f409b34a44a0eb8b1e93f5ac2ed7f75c7f353b8e29603a54987f20"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 2,
+      "success": true,
+      "video": "task00_trial002_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 138,
+      "sha256": "ec5794d36f4d2e2c8966eb34ddd9ee205d57bc0ae42ea52553af0940fbee03b3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 3,
+      "success": true,
+      "video": "task00_trial003_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 120,
+      "sha256": "0d34dc04fd906792806389c393eb21b0b76f238f752caba603393aae010c2dd4"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 4,
+      "success": true,
+      "video": "task00_trial004_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 128,
+      "sha256": "4dfd05ad7c9284e9b33a1f774ae5648ec0c27fa6a2e3c4a8c415aec690913daf"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 5,
+      "success": true,
+      "video": "task00_trial005_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 124,
+      "sha256": "231740c0795124799a0f5734e69012cabd8501c7ab9c7f05a9ddaf989009e2ae"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 6,
+      "success": true,
+      "video": "task00_trial006_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 130,
+      "sha256": "a31ba718dc65b7333279bc970dea1dd93748901cd9e5fc60b12da56f9d424dd2"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 7,
+      "success": true,
+      "video": "task00_trial007_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 138,
+      "sha256": "7c9d08e7ccbce6c8ea6eb893577391cb518543f6e08fbc1098b8afd1c3e0d9f7"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 8,
+      "success": true,
+      "video": "task00_trial008_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 117,
+      "sha256": "e2d0fd0c2de147acd9c64454d6cc7d868585868c6149e6201ba029995b5848ea"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 9,
+      "success": true,
+      "video": "task00_trial009_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 152,
+      "sha256": "d0b096a062a72005157e9a9fb646c4ac58a23122cda852548379737eb8a16108"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 10,
+      "success": true,
+      "video": "task00_trial010_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 132,
+      "sha256": "71f6f827a062f4fc58c750da14cf1a4e846f7123438f810d8017da08949f6bf4"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 11,
+      "success": true,
+      "video": "task00_trial011_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 131,
+      "sha256": "f910af6e923b655b3b5b965c7c79435d71e44ecf47261c19662e9ac6fdfcb998"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 12,
+      "success": true,
+      "video": "task00_trial012_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 142,
+      "sha256": "13f2840dd734767b77c42ccfcc3dc85d2bcc8ec6774563832d6c470409563c0a"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 13,
+      "success": true,
+      "video": "task00_trial013_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 138,
+      "sha256": "b3ad1f774d23f9522e3a84c159c9a03eb70f8d23a14ab27093baff92bc369354"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 14,
+      "success": true,
+      "video": "task00_trial014_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 115,
+      "sha256": "c2fccd81878356bd686255fb791f10da1aa7d43a94bd99d6b6c2e391bc050f27"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 15,
+      "success": true,
+      "video": "task00_trial015_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 123,
+      "sha256": "779059f36e2fcb1477292e8886b3d6247d4d196e50b5da139ce30a4edf228be8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 16,
+      "success": true,
+      "video": "task00_trial016_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 119,
+      "sha256": "f11878071612af18fe239c5a56e151ef937ce2d9efa3b56238bcb5a14572828c"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 17,
+      "success": true,
+      "video": "task00_trial017_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 153,
+      "sha256": "86886ea5f48f9d8f72df53d09a6ab814782998a06ed6436ab33c94a4e04522e1"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 18,
+      "success": true,
+      "video": "task00_trial018_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 109,
+      "sha256": "3353f32493b99afe57ca60143dc6b2b22b2f4ad98cfc70864fc22ff548a393c8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 19,
+      "success": true,
+      "video": "task00_trial019_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 199,
+      "sha256": "7ff2ebf82938b8b7adb9e144e90b80cc13f96005f75e7dffc543b72be167dc66"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 20,
+      "success": true,
+      "video": "task00_trial020_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 132,
+      "sha256": "e05a76cfc36d1f86ef07809ae9807695782c5bd74b2b5bf0c57ae57bd5f3a857"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 21,
+      "success": true,
+      "video": "task00_trial021_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 213,
+      "sha256": "d48b03fb0185345468f0d12884fa24476c5e19306bc8b4a38fa43bf6af19eae3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 22,
+      "success": true,
+      "video": "task00_trial022_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 124,
+      "sha256": "33f9763dbcb31d09e339a464f5fcb17e12247204867f34bec3a00f456bde0ef8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 23,
+      "success": true,
+      "video": "task00_trial023_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 122,
+      "sha256": "7b53037899975bd1ecedd10635b1082c1005653e84c2d288bfeaa4562a6a3e01"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 24,
+      "success": true,
+      "video": "task00_trial024_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 144,
+      "sha256": "1bb0f619804353024a9bfbc4bd218b1d0b08199d55b2006276f6f6cf3c2372db"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 25,
+      "success": true,
+      "video": "task00_trial025_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 120,
+      "sha256": "50ce12fac17174c11a60f1b117ef9e1c0ddc18f1e418b362805da69ae7b08405"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 26,
+      "success": true,
+      "video": "task00_trial026_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 139,
+      "sha256": "e3a5711a569e92460ec8d7c224091ee1613a60f6789f9dfd1a73c6d5d6ba1eb7"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 27,
+      "success": true,
+      "video": "task00_trial027_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 116,
+      "sha256": "5827a1f364d73ab56f5cb01665526411367c636d4fc307b23abd873cf33b6ab0"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 28,
+      "success": true,
+      "video": "task00_trial028_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 119,
+      "sha256": "47e86b5f907f97614e5aa53109a98a858c8c02b6acdc04bead021420e0d975b6"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 29,
+      "success": true,
+      "video": "task00_trial029_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 114,
+      "sha256": "7cf1daf7d52c8c947269fa01bdcc52b591bdef563c8775a0a12ca9adf738ec29"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 30,
+      "success": true,
+      "video": "task00_trial030_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 110,
+      "sha256": "3023c354cd2e0adde62caf24bf85b010eeb449d3c10b9cdb84c8cb205e117ae3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 31,
+      "success": true,
+      "video": "task00_trial031_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 135,
+      "sha256": "82e06bcd8030a8c19a089136a9a3dcd2ce8d55e8b581e55cd8346b731ed3b6bd"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 32,
+      "success": true,
+      "video": "task00_trial032_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 121,
+      "sha256": "9e2f701aee8c4de0f9824dc4d0fc640998c9760fcf14dc780bda1c0f088c91a2"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 33,
+      "success": true,
+      "video": "task00_trial033_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 114,
+      "sha256": "4669d69b78ab823b92bbafd7798934ddf721c8c4fb777ebc1398c183b604971c"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 34,
+      "success": true,
+      "video": "task00_trial034_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 114,
+      "sha256": "5d00bed2c42457f31d7695516796a8758250637b4c87743358617960b60f5ffe"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 35,
+      "success": true,
+      "video": "task00_trial035_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 108,
+      "sha256": "df5e4fa83b47e4d9a5a0ea1e91eb4143314fe84c506b003d773515568eaec3e7"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 36,
+      "success": true,
+      "video": "task00_trial036_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 123,
+      "sha256": "9d625e066ae20b0e5bfbd05f5235ba96fda37bf6e52625a9c0e8ac47892a2a11"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 37,
+      "success": true,
+      "video": "task00_trial037_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 119,
+      "sha256": "9f0bad059e76394d065a420d4758a0d1b17ec77a9cc9e9cbdc78e7cbe244c628"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 38,
+      "success": true,
+      "video": "task00_trial038_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 131,
+      "sha256": "94a454a194a7b351245c5085822d548b0d8d33844ad65d0dca505fdb60e441b3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 39,
+      "success": true,
+      "video": "task00_trial039_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 128,
+      "sha256": "91fa9080acca65b83ae782be0f8649d011cd6a1b15e7258a52ebb17cf02bfd95"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 40,
+      "success": true,
+      "video": "task00_trial040_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 131,
+      "sha256": "5f17d8e47a93c29f79450e4f1bb581a13849eb242827ae8e6ab3ea81e80f04f8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 41,
+      "success": true,
+      "video": "task00_trial041_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 122,
+      "sha256": "94aedbeda62005979f2bdcb4d12bdbf7f2b35258490c4059eaf23606d530e037"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 42,
+      "success": true,
+      "video": "task00_trial042_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 110,
+      "sha256": "f4e3f6101456e04421361e578edef05b962614b8543a352b5102fa543e66d0ad"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 43,
+      "success": true,
+      "video": "task00_trial043_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 126,
+      "sha256": "8c404a995e612cbc19f11f779b386f4676ae0093040d06ac92d561df9a312f5c"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 44,
+      "success": true,
+      "video": "task00_trial044_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 118,
+      "sha256": "ef430622009240bfca9bc2cbca2c43a480f2946c897459dbd9228ebdfa96c4ef"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 45,
+      "success": true,
+      "video": "task00_trial045_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 115,
+      "sha256": "f872e063829c8449c8ba9f0ed9d175d36e7d6b2945c02f17fc3795cfceeca88c"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 46,
+      "success": true,
+      "video": "task00_trial046_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 134,
+      "sha256": "7160e8097f0665bc0408d6b9c1917d0cdd8d9007f905f4dc7b896d59eb7f9bc7"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 47,
+      "success": true,
+      "video": "task00_trial047_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 123,
+      "sha256": "a2bb934fd5d99f41eff044bec6991b34a59e40b84d7759e24ef6c022b6333787"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 48,
+      "success": true,
+      "video": "task00_trial048_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 256,
+      "sha256": "eec05d17836848ff9420e503dcb6a514570b04e9eda5cacfa62e90f90e027c34"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 49,
+      "success": true,
+      "video": "task00_trial049_open_the_middle_drawer_of_the_cabinet_success.mp4",
+      "frames": 143,
+      "sha256": "699ccae4e10b43f2fa9e44bdcd7680ec1c9d1afd030e6a4d8fe370512d5a9f43"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 0,
+      "success": true,
+      "video": "task01_trial000_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "bc93f97bbea027903fe1e0e1d1b4b04360953013b4b761b680b9b466dc7304d4"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 1,
+      "success": true,
+      "video": "task01_trial001_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 90,
+      "sha256": "e382985c9b68228e09b2f9c88f5a90336d8cf3641af10b140692e2f34ebd05fe"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 2,
+      "success": true,
+      "video": "task01_trial002_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 79,
+      "sha256": "b5f6a42d6e22a80d4778bddf396e8481fc7bc6bbd624804428bafb42405e8892"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 3,
+      "success": true,
+      "video": "task01_trial003_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 80,
+      "sha256": "3f1e1b5392ebbbde3f0d2b520c833aa998202f54379b545a134ef3d95f944372"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 4,
+      "success": false,
+      "video": "task01_trial004_put_the_bowl_on_the_stove_failure.mp4",
+      "frames": 300,
+      "sha256": "2f080e5469b54458461ea774cd973e94d07e32f2dd3f833dc5f217afcbc88c10"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 5,
+      "success": true,
+      "video": "task01_trial005_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 83,
+      "sha256": "c13e4d7c916f9d9084d638665189cd8eb475caec8a303e964d7ee3241c292f39"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 6,
+      "success": true,
+      "video": "task01_trial006_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "beb7352fcc6348be477ecc9fe0a5ee487c2df7aacecd1fd85a79f706ca3f1d61"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 7,
+      "success": true,
+      "video": "task01_trial007_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 79,
+      "sha256": "a540667ae993c442ffd2a3b8fe04a4f60325596deaba7cb3f31384f27f0660d3"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 8,
+      "success": true,
+      "video": "task01_trial008_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 93,
+      "sha256": "e9ff0a8c25e3cf69ab7ee61ce5764971e02664e0c209f65a55d2bddb6c6ef170"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 9,
+      "success": true,
+      "video": "task01_trial009_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 94,
+      "sha256": "e39f562e27c717810087714b2e13fe4bb27d2d651481b0af555c1a79940ab2cf"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 10,
+      "success": true,
+      "video": "task01_trial010_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "9b1626350976c116621408c7d6fbc1e7cda6e82ea388004f2c048fb9e8cc49b8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 11,
+      "success": true,
+      "video": "task01_trial011_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 99,
+      "sha256": "4241686880052f69a69b0b49fef4667debe0b5f4594b73863c15b53415cf385a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 12,
+      "success": true,
+      "video": "task01_trial012_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "f3cf6342aafe0417592165d4513fec911cfc1260b3c88af3570b40b9d1eaa5bf"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 13,
+      "success": true,
+      "video": "task01_trial013_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 82,
+      "sha256": "f52e5af55a2961fcae440e2ff8887b77adf7def22037f7615d4bdbde3057afff"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 14,
+      "success": true,
+      "video": "task01_trial014_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 83,
+      "sha256": "36d3655fb67cf3cb5bd108b0b8057ad130968e00f4ce798803af3fbde4bf9222"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 15,
+      "success": false,
+      "video": "task01_trial015_put_the_bowl_on_the_stove_failure.mp4",
+      "frames": 300,
+      "sha256": "a592996626cbc37fe5eb966ba6bbe9624ccbc89895f781ef8c50744489b4fece"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 16,
+      "success": true,
+      "video": "task01_trial016_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 88,
+      "sha256": "d0cfe3a70c7675cae9d23f7ac2dcbd9616d29fb94ca5b5aa4955233da04b1c7a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 17,
+      "success": true,
+      "video": "task01_trial017_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "acfae149b47cc9e683f01361a883f7864e6f63de0e891023c27db52358176afe"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 18,
+      "success": true,
+      "video": "task01_trial018_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "9798b0cbebb99ee730129fcc2dab45a771c839aed949dbe4e02e2db7ccceb44e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 19,
+      "success": true,
+      "video": "task01_trial019_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 90,
+      "sha256": "04ca9058ae560fa9384b1c5365ca06d2df24186949ac834dd07827644ae7c210"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 20,
+      "success": true,
+      "video": "task01_trial020_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 88,
+      "sha256": "d831603b245f453225f7c53e799f5b8d81edd9596ce3681bf6f1739bc4c59df7"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 21,
+      "success": true,
+      "video": "task01_trial021_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "7c2a9196a5f82a80290b19d847b0ff287378faab3cd4a5e6dcf289fa7d05495d"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 22,
+      "success": true,
+      "video": "task01_trial022_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 88,
+      "sha256": "3a7973fbd111f970818f9a599df2b2b45514d7fdca448fbc48fa04b58433d784"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 23,
+      "success": true,
+      "video": "task01_trial023_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "b646389e810796736fb692a3c40d1283f59302eeda1bcfbf1133865cf76841b8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 24,
+      "success": true,
+      "video": "task01_trial024_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 84,
+      "sha256": "8fb2991e4bc74bb3e838f0334cb6b3cd0095e922c9e13f22204648eada4f39ee"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 25,
+      "success": true,
+      "video": "task01_trial025_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 88,
+      "sha256": "6ebf461dd4082a100a50e801aac7e50c7c79651b42bbdfa1da5e8157b11d5efb"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 26,
+      "success": true,
+      "video": "task01_trial026_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 84,
+      "sha256": "971bcb9014dfe895f9b11e7d9ec26247d98404807db0a5275bf448d35299c173"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 27,
+      "success": true,
+      "video": "task01_trial027_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "f78123d411ad57c7dabc41610705e5105ce1762dcb9d97a18c035d0dca0c5250"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 28,
+      "success": true,
+      "video": "task01_trial028_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 89,
+      "sha256": "277b4a4c6af274299d5a120f1c7830ec93351b5a87ee70f4ff19ac2eb67bbf3e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 29,
+      "success": true,
+      "video": "task01_trial029_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 80,
+      "sha256": "725bec81330ae9084bd331ca44b72c81e681105961a9ce10c64f33b31010bd74"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 30,
+      "success": true,
+      "video": "task01_trial030_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 85,
+      "sha256": "a66f2268d5b61a28cb72231f6e58718b4fbc53b6ebe6c914c8f827e89f50065f"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 31,
+      "success": true,
+      "video": "task01_trial031_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "4baabc288d07f605293c2074bf199080fd73335827817b94b302a84ec64416cf"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 32,
+      "success": true,
+      "video": "task01_trial032_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "765141416effb62cce74a192263fcc140eb6f738b1d81182e92dcc2cfcfb2d7c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 33,
+      "success": true,
+      "video": "task01_trial033_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 85,
+      "sha256": "38ddd9f27da5dda70cd686cc4545aeb0447ec9b98fbe99dc89dc8df6b3e178b3"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 34,
+      "success": true,
+      "video": "task01_trial034_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 84,
+      "sha256": "05a01c48f5c644bb0091e1a58b78caaea3d2a453b41848a0a67e1f5c9d39c28a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 35,
+      "success": true,
+      "video": "task01_trial035_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 89,
+      "sha256": "3f3fe00345a1344b8ea2469d84f2015aa0c3ce30a5253b2540060940c534a09c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 36,
+      "success": true,
+      "video": "task01_trial036_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "b96264e873cb259844605f3a9addfd87e2fc2caae801ee78fc48818f9806cba0"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 37,
+      "success": true,
+      "video": "task01_trial037_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 84,
+      "sha256": "dd20b00e1184f918bb4fdf08fc4a065f7dd30d9526dbe3599331131e73d37dbf"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 38,
+      "success": true,
+      "video": "task01_trial038_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 84,
+      "sha256": "ff3654aa83f79d8d9e8e1b2c43036a0b6ead0c457cfb07b4c2c00a043c0d7c8b"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 39,
+      "success": true,
+      "video": "task01_trial039_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 86,
+      "sha256": "7c687be18438b34b223c319c8d5e93be5e5a2d4f08fdaa603389d9e975fe0e4e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 40,
+      "success": true,
+      "video": "task01_trial040_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 126,
+      "sha256": "b3fecb5050734bcd0bf96bb041da6680bf06c67f54690c04b1c7b4283ef0efdf"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 41,
+      "success": true,
+      "video": "task01_trial041_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 82,
+      "sha256": "abfb8dd074816c8d968f2e63eab614034a7c72d796c7ea1c4e8426bbed92695c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 42,
+      "success": true,
+      "video": "task01_trial042_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "56c6645cc9f67c7379886392ad9e000946497f998136aa1e2a09dd9b8666ca25"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 43,
+      "success": true,
+      "video": "task01_trial043_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 87,
+      "sha256": "9d86908046f3dd778559fd83f31c94d398fe143e18f2ca67af22f4b4c1980fda"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 44,
+      "success": true,
+      "video": "task01_trial044_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 81,
+      "sha256": "760793ddfa594f902a75cac02380ea72eecd1dbf8e804031839f6774a2a15929"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 45,
+      "success": true,
+      "video": "task01_trial045_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 84,
+      "sha256": "ddd377cf15758d7e7dfcd1760a77a8257d826b4d0867a6c2c210a444a6a46642"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 46,
+      "success": true,
+      "video": "task01_trial046_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 89,
+      "sha256": "aea54f6c59a53f911f961d75b51ff95549da0f8e26e803e3c54806668aef6c52"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 47,
+      "success": true,
+      "video": "task01_trial047_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 116,
+      "sha256": "fa72bf7f81c9c95e2f29801b4153b245703e2f04533e9557bb2fb7cbccb179b2"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 48,
+      "success": true,
+      "video": "task01_trial048_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 92,
+      "sha256": "c9ec1d29e0852804676a7f49953660bcaaea6f3210c0c97996cae61ab34a9b6f"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 49,
+      "success": true,
+      "video": "task01_trial049_put_the_bowl_on_the_stove_success.mp4",
+      "frames": 79,
+      "sha256": "95c331bb2bfb92d10c4b989bfe683710e2ecb8e39362c98983e23874f0039965"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 0,
+      "success": true,
+      "video": "task02_trial000_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 79,
+      "sha256": "c849a5bb2a84739ef439d621f369f501da99f4533763e988b8b028c342b50f42"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 1,
+      "success": true,
+      "video": "task02_trial001_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "897f06d9ec668e29bd54dd989b9892b1a59678eebd328bb241d432dce0c2fc09"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 2,
+      "success": true,
+      "video": "task02_trial002_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 100,
+      "sha256": "d695492664d3e386f4cba6cbc8fb771f7e92faee6fda2111d1412d6d292b9500"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 3,
+      "success": true,
+      "video": "task02_trial003_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 93,
+      "sha256": "46bc70004fc69661a0c2f4b229724bbc8c7b61eb08389386ccb02467abe9926e"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 4,
+      "success": true,
+      "video": "task02_trial004_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 97,
+      "sha256": "9b935ecf73ef6130c1366dc5aaed73855a9ef063fb175645cb8eb12e4ca6f8f9"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 5,
+      "success": true,
+      "video": "task02_trial005_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "9008062621879b88ab944f5f0a6ade770a2fc9f7fdfa47df596efb3749bf28e8"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 6,
+      "success": true,
+      "video": "task02_trial006_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 90,
+      "sha256": "b91b75eab55de7c5f91ba5f71afcbd7d774712b78d2d79399226b80fc4a3a891"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 7,
+      "success": true,
+      "video": "task02_trial007_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "a40422c111cb04f4315a9d93b3bf200197ae57901df5c8ff3694619c1a48aaca"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 8,
+      "success": true,
+      "video": "task02_trial008_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 89,
+      "sha256": "9c2264d9e4a798384caabe6393c8ff379518bf8384d893cb1d4f85233615baf1"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 9,
+      "success": true,
+      "video": "task02_trial009_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "baf9c40b81820eed90fffe42f07e4f326a37bcc6e982e198bd576d4e18246ad1"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 10,
+      "success": false,
+      "video": "task02_trial010_put_the_wine_bottle_on_top_of_the_cabinet_failure.mp4",
+      "frames": 300,
+      "sha256": "6979cd0da401c2449ec1f4f46877863344e9be84f161e1bd7a43f44d435451f3"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 11,
+      "success": true,
+      "video": "task02_trial011_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 85,
+      "sha256": "68f2b99bac09ec58d944dd394b992fbebf528118d4566832eca5091bc67f1f40"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 12,
+      "success": true,
+      "video": "task02_trial012_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "1e998661b60778e327128e1ebb6e9250c9ae94ca562ac0f1d45560a44f74b34d"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 13,
+      "success": true,
+      "video": "task02_trial013_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "8b9cd36edd9cbbb89b5349b76932eca44f35d5d159198fd5b386aecbc28964f3"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 14,
+      "success": true,
+      "video": "task02_trial014_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 93,
+      "sha256": "d77f607d854fb8768b9ac321a163dfd5d306e1cba874f4e5a6be38f04f34ede6"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 15,
+      "success": true,
+      "video": "task02_trial015_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "9e9a91e031059ff1b4d3c6e4c196bd8c2fb9818c6748b05298932ca1e83f05f5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 16,
+      "success": true,
+      "video": "task02_trial016_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "66ca98f0d84db70e23f2eb221a8c9575c4db8b9f476ce4cc46dce3609f33ab21"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 17,
+      "success": true,
+      "video": "task02_trial017_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 98,
+      "sha256": "c0282ecf5544ed98ffe41eb2ca7dc45a5bf04a24488e005a977f7054fdc66c84"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 18,
+      "success": true,
+      "video": "task02_trial018_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 93,
+      "sha256": "cc46577ad180ae7edcb9b7cfdf203cfbae0b07bf5c0e4c424939086857da2658"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 19,
+      "success": true,
+      "video": "task02_trial019_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "8df78e02acfe0f573bdd793b8b0f50e62d4ee7d707d22ab2e7f30f3651a2a6d7"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 20,
+      "success": true,
+      "video": "task02_trial020_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 85,
+      "sha256": "784b3d9732bd9d681056237ba959dcaff531870e2bc818de8619df907fb7b3c2"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 21,
+      "success": true,
+      "video": "task02_trial021_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 85,
+      "sha256": "0f3be30368d4e199ad1b89d464d5bbe08b22ea9eff47d75d29c436000060cd92"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 22,
+      "success": true,
+      "video": "task02_trial022_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 103,
+      "sha256": "b31567672ac41edd9e35c3eee03c94fed4cfd546157586c94aded04f7e1fafd8"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 23,
+      "success": true,
+      "video": "task02_trial023_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 81,
+      "sha256": "5e11b4ae355f240a4d339afee5f5652ffd81325561e156e8e837aca9c031aa67"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 24,
+      "success": true,
+      "video": "task02_trial024_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 93,
+      "sha256": "9ea5eec9f2290a67ac356835aa4b05bcb41311953ad20c0e68f695739db2070a"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 25,
+      "success": true,
+      "video": "task02_trial025_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "3f8566f8dd7d96d86ed1f2b9bea64420ae42a9233a016eb31a2922665b1cac37"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 26,
+      "success": true,
+      "video": "task02_trial026_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 83,
+      "sha256": "83d4b06529fd882e9845f2a8ce6b967edb6a171b1deb55e6ae81f39bf8fa49cd"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 27,
+      "success": true,
+      "video": "task02_trial027_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 90,
+      "sha256": "a4edca431e833148da7a04a3c9366aea753242f347518e76e4b70a89ede5b4c3"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 28,
+      "success": true,
+      "video": "task02_trial028_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 109,
+      "sha256": "68c266858d705f601980ce4eedb1f1c60a680495b0ee8b18488d7023ef8b7fa2"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 29,
+      "success": true,
+      "video": "task02_trial029_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 90,
+      "sha256": "51a573038aae8b1061d897651a8dc3981a86432f0bd0125e12ac503d7578fdd5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 30,
+      "success": true,
+      "video": "task02_trial030_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 88,
+      "sha256": "3a8c559e4ddd553b11d0cd39143dbdd72e825aebe0d4a761fdf602545af90807"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 31,
+      "success": true,
+      "video": "task02_trial031_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "7c655e2f0092c6ace50056fe302070ffe816396e70be266e837017fef7901d41"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 32,
+      "success": true,
+      "video": "task02_trial032_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 89,
+      "sha256": "344dc1ffdf9a5d4ec275062b3e0fef46ac1fbc2ff73dce559d111551e9507f92"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 33,
+      "success": true,
+      "video": "task02_trial033_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 90,
+      "sha256": "1e3414750d55d78097929f57125d6c802fc91f3c2663da028bf4c253a2e759d6"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 34,
+      "success": true,
+      "video": "task02_trial034_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 98,
+      "sha256": "be49470643a39b4f73a1dc80e6cbc60f4f9713cdd477796440c531e81b0d8fe1"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 35,
+      "success": true,
+      "video": "task02_trial035_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 94,
+      "sha256": "26e4ec5c7515f6eec598cf6ebd9fe82ab65d965ed92df3e7c31bc994ea7a6ab5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 36,
+      "success": true,
+      "video": "task02_trial036_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "24a1c70fabc19dbd95ae3cfddf3e40edcf37389c75de633cecb2b1f2261bfe43"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 37,
+      "success": true,
+      "video": "task02_trial037_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 110,
+      "sha256": "4bb2f923745703b994b50bafa53917bbaeb6093870e2a50a0b74b40a0bd053da"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 38,
+      "success": true,
+      "video": "task02_trial038_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 91,
+      "sha256": "2b26ba7b826549f870c661afd2d3fba7a99d6229f2c4955d8133d7eb00b38764"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 39,
+      "success": true,
+      "video": "task02_trial039_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "ac461c262105a4be526c31ec5d421110539e433661f8d02df392bf057860914d"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 40,
+      "success": true,
+      "video": "task02_trial040_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 94,
+      "sha256": "53874d943052825536f10a64b1fb388ff0312e345d881b7855401a29d78f0701"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 41,
+      "success": true,
+      "video": "task02_trial041_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "a0e3985ed2c799bdb4ee0ea43018374a1fbaac09818f6edfa3a4f6e4cfc7e768"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 42,
+      "success": true,
+      "video": "task02_trial042_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 86,
+      "sha256": "0cab4f293b1466bc17cc4e44209c225b7b5bc9d000b1b987e242c4d336af7a19"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 43,
+      "success": true,
+      "video": "task02_trial043_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 89,
+      "sha256": "5c3f4f50461f6614513c39f1f159cfdc21c2bde3a4d375139e5ef892a9c86832"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 44,
+      "success": true,
+      "video": "task02_trial044_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 95,
+      "sha256": "2f7016fd930cd01ad04add6a90840e05518bb895fd338f6c0b81c07af4634fda"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 45,
+      "success": true,
+      "video": "task02_trial045_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 86,
+      "sha256": "852fbcc62cc31a35c0f1f2e080faf595369c492296e1af72751bf113ef1a08d1"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 46,
+      "success": true,
+      "video": "task02_trial046_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "2b30d6dff779b6ef3bcd0aa243a6fe6df8582bf29772f1b2d826cab9a923eee0"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 47,
+      "success": true,
+      "video": "task02_trial047_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "3ed0d784ba6ebbaf06b404762b6322fb9a9b6389b0dfb41ed59f7e98d378f84c"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 48,
+      "success": true,
+      "video": "task02_trial048_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 91,
+      "sha256": "23d748a3b8ecce3af51c6d3fb8fcbe684ac361b5c441912a23c8adcf383e9a37"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 49,
+      "success": true,
+      "video": "task02_trial049_put_the_wine_bottle_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "ba112f3636cd8e4835ba99544625b6f4052a39ce41badbf06cebb34fa3ec64ea"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 0,
+      "success": true,
+      "video": "task03_trial000_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 196,
+      "sha256": "bbcb5c44b99a12b0cd0cba8930fc09365a6e6b8e8797ceb52b0e453d81bd86f0"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 1,
+      "success": true,
+      "video": "task03_trial001_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 189,
+      "sha256": "e586be12825c62aa53edf583f9e68e89140a512fff0b54df937b607e9ead9bdf"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 2,
+      "success": true,
+      "video": "task03_trial002_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 183,
+      "sha256": "b637d56fb2c1d46af24b032ac8b38f16dfc167782c578f88c4207bdd76695f59"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 3,
+      "success": true,
+      "video": "task03_trial003_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 275,
+      "sha256": "6cef764ab420c83ef1422b792147ec9d7234406062517f458db693297efc5f84"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 4,
+      "success": true,
+      "video": "task03_trial004_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 208,
+      "sha256": "a55cd0d127abb939b39b66f179844f5f4d701fd6181f5034ff38be6f60680ed5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 5,
+      "success": true,
+      "video": "task03_trial005_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 219,
+      "sha256": "eb11847859ba21f454d78e8eeb54b8c66dfe68b6ca27612856d2e7f68fa71a5e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 6,
+      "success": true,
+      "video": "task03_trial006_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 186,
+      "sha256": "691fe80a043b2de0b1ce1411e384c7f6a82578befe0b5fed5c530ff0d8da0f2a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 7,
+      "success": true,
+      "video": "task03_trial007_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 190,
+      "sha256": "b8ac4df12f8d600419929a7fc063ab5dfccd576dae787ca6bf266cd9d038c8a5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 8,
+      "success": true,
+      "video": "task03_trial008_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 188,
+      "sha256": "bc6ce56b90a1b556a5bbfc550c345a4c833563324cb0439b66f57b23978e0368"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 9,
+      "success": false,
+      "video": "task03_trial009_open_the_top_drawer_and_put_the_bowl_inside_failure.mp4",
+      "frames": 300,
+      "sha256": "45699c485462f95213ef6626678427f257fb8b0c08cdfed1dd061e32921d3f61"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 10,
+      "success": true,
+      "video": "task03_trial010_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 189,
+      "sha256": "cebc8aae81f567bacf76cd15a1b8a9075768c54d3c8e0adcd6dea7f02314a9b2"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 11,
+      "success": true,
+      "video": "task03_trial011_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 197,
+      "sha256": "f92a2d28848ab4f83b3d496ab61e4a3076de196e7f1f030f81782ef9f3677a32"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 12,
+      "success": true,
+      "video": "task03_trial012_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 180,
+      "sha256": "c4a22a73eef8c9cdfd11ea9f631f1c8006d1a5d4d1d1037a716478cc4bd37083"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 13,
+      "success": true,
+      "video": "task03_trial013_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 200,
+      "sha256": "0c767f7cc6078efd9c8e7415206c494209a85fffb8400c993dd794ec6d3a611f"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 14,
+      "success": true,
+      "video": "task03_trial014_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 192,
+      "sha256": "cb5b0d3204d415446ec03732e1cd7e7bba922c723a7a69a14228fe53f5e3fdbe"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 15,
+      "success": true,
+      "video": "task03_trial015_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 201,
+      "sha256": "010591508eb8bb8974787f815256d7bd0523a4eef753d70ce83cc1ebca89087e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 16,
+      "success": true,
+      "video": "task03_trial016_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 246,
+      "sha256": "18a34601d2ab28cc8894c4cefbcf4d3daef61d891daae78190359260d29bc28a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 17,
+      "success": false,
+      "video": "task03_trial017_open_the_top_drawer_and_put_the_bowl_inside_failure.mp4",
+      "frames": 300,
+      "sha256": "02e1768d2e12ba7bc278a6656b8095c58980a96f689b8c0c74dec1541e763130"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 18,
+      "success": false,
+      "video": "task03_trial018_open_the_top_drawer_and_put_the_bowl_inside_failure.mp4",
+      "frames": 300,
+      "sha256": "d413a83bea79923dad891aba69f915167ea4cf6bfb740d53c6f4b3dbf0ef96fa"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 19,
+      "success": true,
+      "video": "task03_trial019_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 180,
+      "sha256": "56079ad75f1e96de8ceebca45c469615feeeea9973413186791f8a8b442c5452"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 20,
+      "success": false,
+      "video": "task03_trial020_open_the_top_drawer_and_put_the_bowl_inside_failure.mp4",
+      "frames": 300,
+      "sha256": "d6b642a5edccbe7417f5781eaa62ca701cad89dde75aa4ee1cf9518e20dfc91d"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 21,
+      "success": true,
+      "video": "task03_trial021_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 202,
+      "sha256": "bb7a257bb1e17e6ceb9d00bbdf51d147bef99e490217fc4c92a2bc97a097dc72"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 22,
+      "success": true,
+      "video": "task03_trial022_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 188,
+      "sha256": "fb337f5e0f4887f92095c94ca82fbbd74a1e785da341a11b5f29debd6c921225"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 23,
+      "success": true,
+      "video": "task03_trial023_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 182,
+      "sha256": "d6d806e2382590caf0292bcaf52d6afd01c2051fb5fd49ddfd34a8737f65a226"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 24,
+      "success": true,
+      "video": "task03_trial024_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 176,
+      "sha256": "2e7894352a450a4383a341845fec429b6d153e5a9b648710ee9f8aa856da92ae"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 25,
+      "success": true,
+      "video": "task03_trial025_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 183,
+      "sha256": "35ad25a658c0e3a9746dc91fd5a7fb964554d19bf4616f918428609cc169ccb4"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 26,
+      "success": true,
+      "video": "task03_trial026_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 177,
+      "sha256": "4f4b47fe49bff5adc7ea3d8007c8775006b5bdb7f2eb97c82c45968c28641b36"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 27,
+      "success": true,
+      "video": "task03_trial027_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 172,
+      "sha256": "28b3cac7b0b9e8cd5a65cc88310b441af4bf4939414894387a444794c03d6da8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 28,
+      "success": true,
+      "video": "task03_trial028_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 187,
+      "sha256": "653e174b07b52b5713a41462548326032fa281aa34a2bbb320e6a072f2117b97"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 29,
+      "success": true,
+      "video": "task03_trial029_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 186,
+      "sha256": "d8658a10d1202d1c9d746b840b977de99dead9963d240d32f37f96df15ea075d"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 30,
+      "success": true,
+      "video": "task03_trial030_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 199,
+      "sha256": "16ac2efeae3010a7b2b233bdc5a19dae6526a33471296ffdb0a9b2323c6fb94b"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 31,
+      "success": true,
+      "video": "task03_trial031_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 195,
+      "sha256": "0facb5d9a8a217725510d5fec86fad7aa9faaea50b516daacf3af2ee9223dfcf"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 32,
+      "success": true,
+      "video": "task03_trial032_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 172,
+      "sha256": "c76717034695f2b576052c87e9093333d8cad5ec2a23978afa3b1743ca5cdb07"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 33,
+      "success": true,
+      "video": "task03_trial033_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 201,
+      "sha256": "d9baafa52f1741082307929b6a30df2ddb76996c26051b8ac18e9c303f7f5da4"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 34,
+      "success": true,
+      "video": "task03_trial034_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 197,
+      "sha256": "de5e6d26a6ac7c454b7b239360a971ad8c14a3f0182be3c8e489669060a87886"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 35,
+      "success": true,
+      "video": "task03_trial035_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 181,
+      "sha256": "86a761d9473521aa26a52fcd09696be472b5683b6a4abf7e42ef07137f3dc9f6"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 36,
+      "success": true,
+      "video": "task03_trial036_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 194,
+      "sha256": "d469e5f7617efe0547656e2138528adf9d03bc7f6c1edac7efc3410983709e31"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 37,
+      "success": true,
+      "video": "task03_trial037_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 184,
+      "sha256": "befb27109ede0e8cf54d559ef7aff6fa94e8256a4b236e6dacd2c5027b9eea08"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 38,
+      "success": true,
+      "video": "task03_trial038_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 253,
+      "sha256": "6b62d3e34bb9481a4274fae4d773c844f28f963318e01b8e440ab42fd23bba88"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 39,
+      "success": true,
+      "video": "task03_trial039_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 196,
+      "sha256": "f207d0a4654e5e012354da885d9602e424d5ea0b095a359405000b521df72ee9"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 40,
+      "success": true,
+      "video": "task03_trial040_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 180,
+      "sha256": "1c37bd0909135c691722fc41fec55dbffbb1eced25faf3812926d2b1021d4f0f"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 41,
+      "success": true,
+      "video": "task03_trial041_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 183,
+      "sha256": "645c2f00326b04eed77cf2c7e0ce696e548f3b7e5c7e97eaa570453a916fb8ba"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 42,
+      "success": true,
+      "video": "task03_trial042_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 195,
+      "sha256": "9643b6c24f646778055bd180dd418c56c644b5e0dc064ef3029e302e2a6a7a4a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 43,
+      "success": true,
+      "video": "task03_trial043_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 175,
+      "sha256": "e5c17abae1c5cacfd86ea4330f622e778472e29088518d137999b215faf8c80a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 44,
+      "success": true,
+      "video": "task03_trial044_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 261,
+      "sha256": "8d44191f8be867bc759ac22b31e7a35ee068eb91a49aca585ce4e472067dc383"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 45,
+      "success": true,
+      "video": "task03_trial045_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 177,
+      "sha256": "b41277c3ad354c86c83dab30dc474b863de2fd654f0f9cf5a0605ae5c0157f8c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 46,
+      "success": true,
+      "video": "task03_trial046_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 181,
+      "sha256": "b9707eca2f9827a143d7da5f24037e8dbaa93fbd79190675695ff0bfcedeca72"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 47,
+      "success": true,
+      "video": "task03_trial047_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 189,
+      "sha256": "9bb8db4e9ddde1b1155b1564dbb1da1d88dbe8c9afb68954c66e2fe22aa24f8b"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 48,
+      "success": true,
+      "video": "task03_trial048_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 194,
+      "sha256": "4265939a9c4d504c966778dfdc283d03e0e8c0f78b181752b6f2fbc01be7cbe7"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 49,
+      "success": true,
+      "video": "task03_trial049_open_the_top_drawer_and_put_the_bowl_inside_success.mp4",
+      "frames": 198,
+      "sha256": "af78c304750818f8d378ff2e70c9e93cf098fc15233385de9e8e1bd591633164"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 0,
+      "success": true,
+      "video": "task04_trial000_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 81,
+      "sha256": "5d650c009508dceae7ce73fc5cf38f2d1a620a5d8e9393da7c5837d1e4a0c49e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 1,
+      "success": true,
+      "video": "task04_trial001_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 88,
+      "sha256": "b2c887ed141a8ded3ac70a44333c2c4081129a0f220962a2d5eadab999a7ac0c"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 2,
+      "success": true,
+      "video": "task04_trial002_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "8a8863a7eb9d8aa9fd05b24dff58f61f5c0092a59446c94f46b32780aaf44308"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 3,
+      "success": false,
+      "video": "task04_trial003_put_the_bowl_on_top_of_the_cabinet_failure.mp4",
+      "frames": 300,
+      "sha256": "17b3e68f5f6e65c58d1cb69eeb6581f9aee5744423b6260a7f5701fb965a9900"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 4,
+      "success": true,
+      "video": "task04_trial004_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 89,
+      "sha256": "31f8bef7475984be636904426b3aa5cfcf0da60c773fb7beeecb3a0874af4678"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 5,
+      "success": true,
+      "video": "task04_trial005_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 78,
+      "sha256": "1161df17cc944ecabc8e7b9f2e3130659193eb34d478e0cc0bd5a1026ab07981"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 6,
+      "success": true,
+      "video": "task04_trial006_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "71e25d075c3eb31f86748ec16f40cecfcce228dacf9269d69f0fe407762b0569"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 7,
+      "success": true,
+      "video": "task04_trial007_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 88,
+      "sha256": "056e5b9048b0627f666cc653ac3739c8c10d52e0e5d39713527146ddf29455a8"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 8,
+      "success": true,
+      "video": "task04_trial008_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 83,
+      "sha256": "cb76c4ca773a34e125b8b6859cd9d022fbbb4ed4ddd4f311871675efdaa2d1ef"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 9,
+      "success": true,
+      "video": "task04_trial009_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "9c661c6e29342bf446e7e052de89d107c1c30a6912710c93938a95fc23847930"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 10,
+      "success": true,
+      "video": "task04_trial010_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "9e5142b92b63b938bade1753d99c9678340c6231573f7ac9ac319e99a2214920"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 11,
+      "success": true,
+      "video": "task04_trial011_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 90,
+      "sha256": "1c8b49c112991d8706b73b747d35e94eb5aee4a9e9f8abb51829d21725472a3b"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 12,
+      "success": true,
+      "video": "task04_trial012_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 80,
+      "sha256": "09ec2d9c15e54c8b084e872ab85601cd789c9b55e0323b8c2815c3d7d35c91f3"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 13,
+      "success": true,
+      "video": "task04_trial013_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 88,
+      "sha256": "58f113cf834b0af90a6c7f7fdd03bc1cf22de992670098c13a5a6dcd2aff8f61"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 14,
+      "success": true,
+      "video": "task04_trial014_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 78,
+      "sha256": "819939749e2a9f182ddc671dadb02e7f2d85371ba9e5d4690951e69a53dde4b8"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 15,
+      "success": true,
+      "video": "task04_trial015_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "d38b72b68c827d91eba596a6ace29748a34900c20ae4565be7f46d985857a253"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 16,
+      "success": true,
+      "video": "task04_trial016_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "6a33006c4ae3093b781f69cd1c4f027f6c3ead3f3de4bb446dece18a4a7b6139"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 17,
+      "success": true,
+      "video": "task04_trial017_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 82,
+      "sha256": "01616273a2a094ee3323d2b88958f407e9bcbfe9a4ddffa0655a76bb19929dd2"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 18,
+      "success": true,
+      "video": "task04_trial018_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "4cda0a2e4e136841a47712da5db2f06a17e1cfee62749c44167d114549f1e188"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 19,
+      "success": true,
+      "video": "task04_trial019_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 81,
+      "sha256": "8f0f842ea196d1863f278db332e9673ea6ad49352c87c305900a72c0c1a71fa8"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 20,
+      "success": true,
+      "video": "task04_trial020_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 89,
+      "sha256": "a7a626f602c0d14cc549db7cbb5181526ab3f3935a5645ce35d29b0d2a61b119"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 21,
+      "success": true,
+      "video": "task04_trial021_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 81,
+      "sha256": "cbe0d1511aa46aa80aca694e3837fd41afec1aec5f0fd5634522c0b0e1c98e07"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 22,
+      "success": true,
+      "video": "task04_trial022_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 106,
+      "sha256": "dcffd3df883a6966f820297167a5e7770edbf35f6264af1447043bb77b7a5658"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 23,
+      "success": true,
+      "video": "task04_trial023_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "d18b62994415eb91709117bbeb3cd9277e9bb66a55e1feda9a38ab3f0cecdbc5"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 24,
+      "success": true,
+      "video": "task04_trial024_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 80,
+      "sha256": "13e8e0e790e881c3a8156626ad0f4a261d740b237b1c86e8bb985f2977141641"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 25,
+      "success": true,
+      "video": "task04_trial025_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 92,
+      "sha256": "8e231d6e2277c302c23efb8970302409f490b7323f7c003ca26ec97e17187a5a"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 26,
+      "success": true,
+      "video": "task04_trial026_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 86,
+      "sha256": "d2024072014b53a7bf6d3d1659ca34617da14c262b2464ae6c15f22d76ea2127"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 27,
+      "success": true,
+      "video": "task04_trial027_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 93,
+      "sha256": "dd696db5517bcf6516f35ad3fc92985a1b52da65e636e12bed10e76b409e8baf"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 28,
+      "success": true,
+      "video": "task04_trial028_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "9ec2ad3ed828b54a8b8a1b3d065be6c9e42696a43bae98eebc8f751710f133fa"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 29,
+      "success": true,
+      "video": "task04_trial029_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 85,
+      "sha256": "53fbf951e9c08cf3bcb71708ffd168dc7e725106a2ae717cc270426fb074d4ce"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 30,
+      "success": true,
+      "video": "task04_trial030_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "b850df0fe8d75e1ded8a09390c048714688b08ec9d8c59a3e27009fb68cc0cc8"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 31,
+      "success": true,
+      "video": "task04_trial031_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 81,
+      "sha256": "f429029556b68f20c1589cd49173342ec738e2e3933318eec16f9cf508caf269"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 32,
+      "success": true,
+      "video": "task04_trial032_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 80,
+      "sha256": "6de434d8c95225a20856b0f36260330bcdf74720b0f11caee5682fd7865fa532"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 33,
+      "success": true,
+      "video": "task04_trial033_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 81,
+      "sha256": "14d29172e8aa115691460c218fb5f1ae4c7c685d53fd9c06f10904960339de50"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 34,
+      "success": true,
+      "video": "task04_trial034_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 90,
+      "sha256": "0004ad6937f05df00cdf53ee125410504dfb5f6e87aaafc4dd056b5949afb0ae"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 35,
+      "success": true,
+      "video": "task04_trial035_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 83,
+      "sha256": "1a97de91f0d4c0279e39a922b7950b65099999a078d1bd2c51e24ad39fd11878"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 36,
+      "success": true,
+      "video": "task04_trial036_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 86,
+      "sha256": "ff88201de4674834c49117881b8628da92a84f5bfa3b2ebf891a82576bcc844a"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 37,
+      "success": true,
+      "video": "task04_trial037_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 91,
+      "sha256": "39ec3ee8b922c074041fdf43bd25f2530c93f69f22aa1af302db6637ee504c20"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 38,
+      "success": true,
+      "video": "task04_trial038_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 89,
+      "sha256": "3ca50f699eaff82d01d45950ebd5df3ebb8c437b2cd64e5d53fe4796b4302ba0"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 39,
+      "success": true,
+      "video": "task04_trial039_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 88,
+      "sha256": "103f2d4fe53d804453cda5b8e4dbd6f354faf420276929e5e79e64505fdae19d"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 40,
+      "success": true,
+      "video": "task04_trial040_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "aa5921c7d21f031918b267872764c75f080f6611a50e0478b57647a1571d5835"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 41,
+      "success": true,
+      "video": "task04_trial041_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 84,
+      "sha256": "e59dbab5ced64ae426ce81fd2aa41ec8781548e2b64c0f9564b7d9d6df999cd4"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 42,
+      "success": true,
+      "video": "task04_trial042_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 83,
+      "sha256": "37dc0398cd4717171560e09d7ee12e521857bf10b722be3ff19fe28668d7a4d2"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 43,
+      "success": true,
+      "video": "task04_trial043_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 83,
+      "sha256": "cc80391fb919f776689ba218c97e1cd610cefe2a04eb385772ce33c64a277319"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 44,
+      "success": true,
+      "video": "task04_trial044_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 75,
+      "sha256": "9766ddcfa0a8bf5c6895ef4740afd83e20790305b6607c3c21bea2781d918efa"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 45,
+      "success": true,
+      "video": "task04_trial045_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 86,
+      "sha256": "914e2a56573eec5ed9a41c1189bc32e1ba6ca25950575f01d4fe168120f7c045"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 46,
+      "success": false,
+      "video": "task04_trial046_put_the_bowl_on_top_of_the_cabinet_failure.mp4",
+      "frames": 300,
+      "sha256": "043836fd103b18f96d76bf250491fea237898aaa2895328fde2a346eccc4865e"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 47,
+      "success": true,
+      "video": "task04_trial047_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 87,
+      "sha256": "b4ff51a60f348e25c239a7172ed6f1918ad8df2a76f3c7597b7ac6b2d9139d77"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 48,
+      "success": true,
+      "video": "task04_trial048_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 97,
+      "sha256": "5ef0b9bb110a6851daf4c3c5d6e78c338fc8fb1eff33013474aae30f2a57a1c5"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 49,
+      "success": true,
+      "video": "task04_trial049_put_the_bowl_on_top_of_the_cabinet_success.mp4",
+      "frames": 83,
+      "sha256": "24fda85b303dacdd5db490b02d6f669cbae4d161a63c7e0ff1de46d810e28a5e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 0,
+      "success": true,
+      "video": "task05_trial000_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 137,
+      "sha256": "39d4b58f116a4eccf0a5c8704af725577490f77a0d8c6324c9f8524d2100036b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 1,
+      "success": true,
+      "video": "task05_trial001_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 132,
+      "sha256": "a412c9cd616a4b5c45b0a775020141228563472a7641fc6e9b3cbe3ddfe6f492"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 2,
+      "success": true,
+      "video": "task05_trial002_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 118,
+      "sha256": "3d0f4e106fb1c9cca3e1a16c1dfc6d1a22df347b392105ded02041a92c3bd178"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 3,
+      "success": true,
+      "video": "task05_trial003_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 108,
+      "sha256": "7003e8e0b8e256c1402639819c570b65642afed1993f7b664215c2e2656e0927"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 4,
+      "success": true,
+      "video": "task05_trial004_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 124,
+      "sha256": "643967b1e4f50d546be77e3820d34da35872969e7c9decc6b081d99ec2ea3f8e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 5,
+      "success": true,
+      "video": "task05_trial005_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 121,
+      "sha256": "40e9161c06ef64735667e636c2551192cc096f7945487e944e69a0fb06a7930a"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 6,
+      "success": true,
+      "video": "task05_trial006_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 124,
+      "sha256": "bfac56766e3331ce0a97e9ac2fc9efcaaeaa88fe87133ad06d5b0a9b3887eff3"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 7,
+      "success": true,
+      "video": "task05_trial007_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 106,
+      "sha256": "b5ed8cf86099258d5165547c4a02166295be5d5121975702e97c151c8873ccf9"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 8,
+      "success": true,
+      "video": "task05_trial008_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 156,
+      "sha256": "dd9ecbae4a085cf6d28b2c1c8bcf6068642aba0bfd7ed0493bc075b16eb47d18"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 9,
+      "success": true,
+      "video": "task05_trial009_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 229,
+      "sha256": "cc637f4287ba4a6e28d2a996caf9f5b66987338cd1b7b09ae72b73bd2c4f8ed5"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 10,
+      "success": true,
+      "video": "task05_trial010_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 118,
+      "sha256": "2dd6cecef2b8e953a0135f249786ad7c59b2a1acdb1be35bb17899cae4bd4266"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 11,
+      "success": true,
+      "video": "task05_trial011_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 119,
+      "sha256": "7c30284aadef54be3e23dbee6a285acae37c97532ef1ccd81ae43144b72fad2d"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 12,
+      "success": true,
+      "video": "task05_trial012_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 122,
+      "sha256": "4d136ba8d03b08a777cef161fd566299f27d7147391f8c55c3f808ecc6ae75df"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 13,
+      "success": true,
+      "video": "task05_trial013_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 179,
+      "sha256": "e0844d80dc29f5b7724d489d1f0580b3e1d56b9babbfeae4e2d787c86acc31b4"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 14,
+      "success": true,
+      "video": "task05_trial014_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 140,
+      "sha256": "3003bfe67ac327e7f44e95baffcf2347baf92ca100185a9889094db513566123"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 15,
+      "success": true,
+      "video": "task05_trial015_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 120,
+      "sha256": "5e6b4a6234ea919bb09f6d442c948da12885c21d9dd6794d4152d7eaac5f4c72"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 16,
+      "success": true,
+      "video": "task05_trial016_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 120,
+      "sha256": "2b496d9935ece5b56f7308046d09c231377caecd84810f5dbca0ddd199fbbc35"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 17,
+      "success": true,
+      "video": "task05_trial017_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 130,
+      "sha256": "e06ee7f96261f48614087d27ded2346ea253ebae0dd194586e5290abaacf7a9e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 18,
+      "success": true,
+      "video": "task05_trial018_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 117,
+      "sha256": "4cfb4cce42f115b911b0cd67fc1e764331ea135f5c87930371c48cf58a7fee9b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 19,
+      "success": true,
+      "video": "task05_trial019_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 133,
+      "sha256": "638b0001d2a449cfeef4c1bd558768c066908948881daa5502aca409dd478b63"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 20,
+      "success": true,
+      "video": "task05_trial020_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 134,
+      "sha256": "9fc10b7af8d20626dbb55a081ccf85443146940d8f1f94add20fcf98ac1f0a5f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 21,
+      "success": true,
+      "video": "task05_trial021_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 123,
+      "sha256": "12358aa73a37399390c3283109392ca5e375ca6bd16e8d4cd912e8d43ff3d5e3"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 22,
+      "success": true,
+      "video": "task05_trial022_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 136,
+      "sha256": "6a32656ad29456752f17cd97a8b392b6a7e665e02961ae3600ededa75d426738"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 23,
+      "success": true,
+      "video": "task05_trial023_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 138,
+      "sha256": "396e2e53b29c4dbc5331ee17ceb6a069a336787c4e6680968806ab0e3b248bd2"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 24,
+      "success": true,
+      "video": "task05_trial024_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 128,
+      "sha256": "cc4f58a73730d6042c62d223fa724b3dde7c4916d7ad0aae2cef4ce466dac1f9"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 25,
+      "success": true,
+      "video": "task05_trial025_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 118,
+      "sha256": "246949d6d62094f1e0f3e6fd70856ce36acbdd8fe610d71ac6994b01dd65ca7f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 26,
+      "success": true,
+      "video": "task05_trial026_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 128,
+      "sha256": "054661b8c1510e539c990d8a82e786c547e7780f402a5469914595a7ed2bc5b5"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 27,
+      "success": true,
+      "video": "task05_trial027_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 114,
+      "sha256": "f87230ceadad6222522708401aaa5ccdda62badda9a04887ce35a64f5e39f2c1"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 28,
+      "success": true,
+      "video": "task05_trial028_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 131,
+      "sha256": "8db6a713d93b9da1ef2944d5ab41d809aec07bf55159b1e4551d8de8d468706e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 29,
+      "success": true,
+      "video": "task05_trial029_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 122,
+      "sha256": "f6afce355b63ff01aedb6387588053b938d3ff4cbaa319061995170892f9df41"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 30,
+      "success": true,
+      "video": "task05_trial030_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 118,
+      "sha256": "a542d9e51a1b3d0f836c5dcbb04e9f7da0561b938ffcd4562881c4ec122c5d19"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 31,
+      "success": true,
+      "video": "task05_trial031_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 130,
+      "sha256": "958c1e37324f792ba8a20d64aac226472d790e9251fcea5b8a008d1945258483"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 32,
+      "success": true,
+      "video": "task05_trial032_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 131,
+      "sha256": "4c35b5463e5e663dc3153b8cdd05f06e11a5609c0b1f34ff6eb68a1e6fce98a6"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 33,
+      "success": true,
+      "video": "task05_trial033_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 119,
+      "sha256": "5029d3aafc684df87a00154c6f61f9c3d37bc496f81ba5fe5faab74dea5e622b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 34,
+      "success": true,
+      "video": "task05_trial034_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 132,
+      "sha256": "96de92dca960c15ace253e5ba7a9b2f282c52272157239c19bebf8d838208196"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 35,
+      "success": true,
+      "video": "task05_trial035_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 249,
+      "sha256": "b1e898880fc799ed6245588b5c2b1c66fd0bae1bc6b44269d23c58a64051ab9f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 36,
+      "success": true,
+      "video": "task05_trial036_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 125,
+      "sha256": "fe51da0977575b2f015f9087ecc161056daf201f5c84316ceaa3fb16ad5ebefd"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 37,
+      "success": true,
+      "video": "task05_trial037_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 118,
+      "sha256": "67e2820822177ee87c8f0aa843cb11ce97a5a4f95ad646eee3035bcec9d43e70"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 38,
+      "success": true,
+      "video": "task05_trial038_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 127,
+      "sha256": "5778f3d6a06ba657c0ce233f56e450566237d0f56bcb9aac92d133c3455f9080"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 39,
+      "success": true,
+      "video": "task05_trial039_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 126,
+      "sha256": "aeb77b4f119a3cee03848dda08e4d52888ce67a099432aef494c976fac8bcf3b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 40,
+      "success": true,
+      "video": "task05_trial040_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 119,
+      "sha256": "76e3b887685588a6a1db1a4ac798faca4b839537fe9201f8cb7a31432969d1f1"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 41,
+      "success": true,
+      "video": "task05_trial041_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 135,
+      "sha256": "9ace2f4f26aa870b4a4112c503c54634939952674e4dba02f7614f4a6ddc5258"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 42,
+      "success": true,
+      "video": "task05_trial042_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 118,
+      "sha256": "8b996fb2b834d60ab5ab7baaa831edea2fbb2d3b93b29eb2ce39ede931635fcf"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 43,
+      "success": true,
+      "video": "task05_trial043_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 134,
+      "sha256": "8630c388aa70ff27258df5a9b01689204a654d9bf2c043f0bc17c0a4f5ea2919"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 44,
+      "success": true,
+      "video": "task05_trial044_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 133,
+      "sha256": "ffc5f2923206408e27ebf48372208d2b0703ff73e02e3d8004333eda002f946b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 45,
+      "success": true,
+      "video": "task05_trial045_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 120,
+      "sha256": "8dc033f3097de83678051db564d60bdccfe8aefe3e5d6eb09e10f1823f04e766"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 46,
+      "success": true,
+      "video": "task05_trial046_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 156,
+      "sha256": "a3e9382adc3165d51b2b17c42086b43cab39a8f523d411c69d38b67b4b27611f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 47,
+      "success": true,
+      "video": "task05_trial047_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 134,
+      "sha256": "041dfaa100f2d5e74054a733e7190f354e6139451247c54dee17232dfe913a8a"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 48,
+      "success": true,
+      "video": "task05_trial048_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 143,
+      "sha256": "a1589b7ed7ea42f963ac5a67c6506dae06850338de752cb91f239c4c16f1dc52"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 49,
+      "success": true,
+      "video": "task05_trial049_push_the_plate_to_the_front_of_the_stove_success.mp4",
+      "frames": 113,
+      "sha256": "21962b97954c0b0a086a3f39b769ed8c5ce619dd2e2c68c710b6d4a8f91d79e3"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 0,
+      "success": true,
+      "video": "task06_trial000_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 88,
+      "sha256": "6c1f5ea61a1110ada10c21fa8d3970b29d58439a62fcbedfdc8cc1805430fba5"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 1,
+      "success": true,
+      "video": "task06_trial001_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 94,
+      "sha256": "82890d51ad98e7f92abebfbdc081d7a8f04b9482c701d35776035800b04229a6"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 2,
+      "success": true,
+      "video": "task06_trial002_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 97,
+      "sha256": "817ed5a393bb4f8ca762c6e6666a29f5838dcb5a9038367a620ba183b845857c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 3,
+      "success": true,
+      "video": "task06_trial003_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 88,
+      "sha256": "a6c03a0947ee47cc7f315192bac265643c75c7544a2011f81c652a2edd1eed02"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 4,
+      "success": true,
+      "video": "task06_trial004_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 84,
+      "sha256": "0ffff49e2d65188253a762dfed42beece3397cb044f0a4b07fac5f554d289de7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 5,
+      "success": true,
+      "video": "task06_trial005_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 90,
+      "sha256": "769f06e15adf072f883f52ff997861300daf60d81e32a3c14dcda768fc34956a"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 6,
+      "success": true,
+      "video": "task06_trial006_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 88,
+      "sha256": "169fe93508820ad6e72365b21ef516e5c821d84d73ff7557a59500a1063636fd"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 7,
+      "success": true,
+      "video": "task06_trial007_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 84,
+      "sha256": "518bc8ca293a7dc59afd920b862605281db3f89df5ce087219b8ad1dfa8a59d7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 8,
+      "success": true,
+      "video": "task06_trial008_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 94,
+      "sha256": "6833ae0c114681273ef4261cb1f58310a56eff1aea0cd7bd9f2b8e2721c0e991"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 9,
+      "success": true,
+      "video": "task06_trial009_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "4a4c48d66af4d6df7bfacff448eff940ec48ee376c0b39e6e5a701980eda5d58"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 10,
+      "success": true,
+      "video": "task06_trial010_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "804d7352209d61624faef4b0e42baaf3333bb4dfad47be52d53f38cc2c4a57f0"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 11,
+      "success": true,
+      "video": "task06_trial011_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 123,
+      "sha256": "debf1740f437a789f91e350c114b22abae0c7f176e352a42e40ed7642d75095c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 12,
+      "success": true,
+      "video": "task06_trial012_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "bd808a69994dda68fb8f5505c4b330804eef67e25271aacd6ab699247b051389"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 13,
+      "success": true,
+      "video": "task06_trial013_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "b4dac7c7c09b7ac0a7f847b9e24f5639c1c40a5e0d6c2cb382216f959719a728"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 14,
+      "success": true,
+      "video": "task06_trial014_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 93,
+      "sha256": "ec88c7095050096b527bbc7576d8e996cd5af6d7c810320061916bdd8ad908cd"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 15,
+      "success": true,
+      "video": "task06_trial015_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 84,
+      "sha256": "c72fd974d70524bf39a5f3976d1ec8dfa700d87812174f4907f114155a34b845"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 16,
+      "success": true,
+      "video": "task06_trial016_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 93,
+      "sha256": "3d7edb4a9e5fd116f1f22af282045c247cf02ae2bcb2706a05541a478afe5f8b"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 17,
+      "success": false,
+      "video": "task06_trial017_put_the_cream_cheese_in_the_bowl_failure.mp4",
+      "frames": 300,
+      "sha256": "986f7d0f44de8fa4a693123c4defdc21da4792afe019d6fc360a946c9ecb9fa4"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 18,
+      "success": true,
+      "video": "task06_trial018_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 88,
+      "sha256": "66cd4050249cfe180c7216ad7f95cc2a89ee1e79dcabe84545289b46285f070f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 19,
+      "success": true,
+      "video": "task06_trial019_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 83,
+      "sha256": "8ef910df206bae8add75110d0980003feafb091d1456cc3952b68400863ac639"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 20,
+      "success": true,
+      "video": "task06_trial020_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 74,
+      "sha256": "710ec2394d6d2513f4f6b0b27b713539c91a462f76c522e7f8734abf7ce9f12d"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 21,
+      "success": true,
+      "video": "task06_trial021_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 87,
+      "sha256": "56bd085bed74d433b6b9f4f780eb2c567fed82f61c1244a3dc8c569eebb84e5b"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 22,
+      "success": true,
+      "video": "task06_trial022_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 98,
+      "sha256": "0c4ccd4c413f0a3d3cbc9ebb256342aacd9cfa98ea40266dabf1682da79764bd"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 23,
+      "success": true,
+      "video": "task06_trial023_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 91,
+      "sha256": "e900a049660116796d268547eac0025bb81f646271526291319fcf9f96b071c8"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 24,
+      "success": true,
+      "video": "task06_trial024_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 90,
+      "sha256": "f8bcb7ba3c25e2a34fa15db1ace69fbb8bb1000ba2ed905f15d1c81ba27d9d9e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 25,
+      "success": true,
+      "video": "task06_trial025_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 84,
+      "sha256": "f48741d92f9d35fddd6e5ad83b698aaeccea4a56a2db2051206c35a6f9976763"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 26,
+      "success": true,
+      "video": "task06_trial026_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 90,
+      "sha256": "0f9a5e7dfce0d9c09813129a4051adecb2547cc32aeb5b77a747c9acbc86d261"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 27,
+      "success": true,
+      "video": "task06_trial027_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 95,
+      "sha256": "439acfa2b3df41cca74478810e845baf500a594df65a6c2e118bf3b432c5bb2c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 28,
+      "success": true,
+      "video": "task06_trial028_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 88,
+      "sha256": "4b3725db635225a49a4969598b02951794632d3d043402fe3f3431d2cbcdc84f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 29,
+      "success": true,
+      "video": "task06_trial029_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 100,
+      "sha256": "81403d64eb855254d5b47526cbbaf181493610839ae2ab0bddb85f4f87b8d800"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 30,
+      "success": true,
+      "video": "task06_trial030_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 104,
+      "sha256": "77a02850313c8097e1330a494f3ec68a7ac248c7f04c5191f93ecf4419c44b93"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 31,
+      "success": true,
+      "video": "task06_trial031_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 96,
+      "sha256": "450311b89dea87dc3be031ef43abff68be94a622a4bf6d1a5a8e660a12579e8c"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 32,
+      "success": true,
+      "video": "task06_trial032_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 86,
+      "sha256": "4226a7b0a360cf79aa11ad255c3223de3dca7914d483b9b943c99d8446ba11ea"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 33,
+      "success": true,
+      "video": "task06_trial033_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 86,
+      "sha256": "d63b73c8ed682d667598a3f9a2452d5992102f39ea65216ce25caa9959b059e7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 34,
+      "success": true,
+      "video": "task06_trial034_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 92,
+      "sha256": "b98d739e3a425d157c7a2e3cce16b1196c423ec7090e2cfe95da9675d618a002"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 35,
+      "success": true,
+      "video": "task06_trial035_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "3aa5d908b0907f5ad4e908c481c7004f2002f7620b65582d3a737da5e5568af4"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 36,
+      "success": true,
+      "video": "task06_trial036_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "2996ff5d3e060bad15e06aebc9e913f9f810f24077e77ada0e9a81016fad6f8e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 37,
+      "success": true,
+      "video": "task06_trial037_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 97,
+      "sha256": "9e870d4bf10cf9e259026a630519b1c2bc665dd6f2607e8a0b86d46509378b56"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 38,
+      "success": true,
+      "video": "task06_trial038_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 99,
+      "sha256": "6e8433a972d40fe6675d9930c1fc592f35844d57076df100b7e1b74b47e990bd"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 39,
+      "success": true,
+      "video": "task06_trial039_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 85,
+      "sha256": "5211e9a8e9be417672b0c675270737263b80472cd86ac6a4b20ba96dce093c27"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 40,
+      "success": true,
+      "video": "task06_trial040_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 87,
+      "sha256": "e23c3ca7dd17e6bf68b68085db92e904929b4bd1e75c7a0db38aaa32ef1a00ee"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 41,
+      "success": true,
+      "video": "task06_trial041_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 90,
+      "sha256": "23a4a62a6103eccd0c1e3e66c8b84c74d498615a2514629f0741e6164672a2f9"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 42,
+      "success": true,
+      "video": "task06_trial042_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "437b8950a863a2a29bcdcacff115d4eb29e5f130c3a195e96f74e0a4dd51f6fe"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 43,
+      "success": true,
+      "video": "task06_trial043_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 89,
+      "sha256": "91618630c10c16377f2546e76b065c90aa7d25214260466d4ca0a753b2275e3d"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 44,
+      "success": true,
+      "video": "task06_trial044_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 88,
+      "sha256": "33673e944dc7211a902023a622a6f164724e3ee5a86930d39d5f736f0664654f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 45,
+      "success": true,
+      "video": "task06_trial045_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 82,
+      "sha256": "27e54d5d27cdf2ac33f0a01743d8689d6986b67f23a3364b82125f00eecc1de7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 46,
+      "success": true,
+      "video": "task06_trial046_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 86,
+      "sha256": "4d907fb16fcb5d2ecdc97b841cd2050c2596b5094dfa26820fdadff690ccd777"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 47,
+      "success": true,
+      "video": "task06_trial047_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 90,
+      "sha256": "5c9d5cbc970a00c580a26b8bc103f01950e5b86b4408920378e0e3b11f8d48b7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 48,
+      "success": true,
+      "video": "task06_trial048_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 92,
+      "sha256": "749568f042c297c96c3e1f48c4d39585370d3686dc4882f276136ba270137505"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 49,
+      "success": true,
+      "video": "task06_trial049_put_the_cream_cheese_in_the_bowl_success.mp4",
+      "frames": 109,
+      "sha256": "dd9efb3f465cd0a853a16008ea7bee083634d5accbdc40adeb44c4f038ae373c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 0,
+      "success": true,
+      "video": "task07_trial000_turn_on_the_stove_success.mp4",
+      "frames": 82,
+      "sha256": "56169e8c070e5f61a3d9b9959bddde7c3edc148a5bd8966ac10fbebc59a998bd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 1,
+      "success": true,
+      "video": "task07_trial001_turn_on_the_stove_success.mp4",
+      "frames": 74,
+      "sha256": "75e15d523d78592b262a3d8d92b96a7d3ed5ec91740acb8ffd2bf3a50ab7e282"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 2,
+      "success": true,
+      "video": "task07_trial002_turn_on_the_stove_success.mp4",
+      "frames": 73,
+      "sha256": "73fb61ced05875c1761666380ed1d4e003f77a4d3c8ce9c3d070c8bc8a6a92b1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 3,
+      "success": true,
+      "video": "task07_trial003_turn_on_the_stove_success.mp4",
+      "frames": 73,
+      "sha256": "8a85f8af508a9b04724999729375bc872394be1972dae3ab2fa43c52ad7d7f7f"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 4,
+      "success": true,
+      "video": "task07_trial004_turn_on_the_stove_success.mp4",
+      "frames": 72,
+      "sha256": "e68faff5377ccc505bb4a46928720d5cd3a8841fe5fc27fe0f07c62120996379"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 5,
+      "success": true,
+      "video": "task07_trial005_turn_on_the_stove_success.mp4",
+      "frames": 113,
+      "sha256": "f88fb9d80cc0fd12126952241b793c9751750679fd949a0e6800b376506fd2c8"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 6,
+      "success": true,
+      "video": "task07_trial006_turn_on_the_stove_success.mp4",
+      "frames": 79,
+      "sha256": "3c5f670099cdf349e07c741956bd72f9ece020dda83fd0aea44ffb28a9b91082"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 7,
+      "success": true,
+      "video": "task07_trial007_turn_on_the_stove_success.mp4",
+      "frames": 78,
+      "sha256": "1768b01daf308b65b54d0615105c1116370aeede5b6a550d5481fe70b4de61e5"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 8,
+      "success": true,
+      "video": "task07_trial008_turn_on_the_stove_success.mp4",
+      "frames": 68,
+      "sha256": "9911e97b37126cd4dd92c6b7e7728ea57b4ccf28e709148b31e04592c6412d66"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 9,
+      "success": true,
+      "video": "task07_trial009_turn_on_the_stove_success.mp4",
+      "frames": 75,
+      "sha256": "a9b0afed3d9ad2ca0def5829ea643b212a8dacf1ebebb8e3ec0c3cd534345ef4"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 10,
+      "success": true,
+      "video": "task07_trial010_turn_on_the_stove_success.mp4",
+      "frames": 71,
+      "sha256": "7063e94d99b9e89f5ff2e03db7438a049aef0ea475cbe5c1d5e43d587aa8a9d1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 11,
+      "success": true,
+      "video": "task07_trial011_turn_on_the_stove_success.mp4",
+      "frames": 75,
+      "sha256": "5237629be446fc6704c57344fe0c9c7198c73d088001175621c4717f3c909fed"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 12,
+      "success": true,
+      "video": "task07_trial012_turn_on_the_stove_success.mp4",
+      "frames": 65,
+      "sha256": "25f71d35e7bb3c11ae7cbcf990d20fb6f681fc9c726acefdadaf37ebff20e11a"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 13,
+      "success": true,
+      "video": "task07_trial013_turn_on_the_stove_success.mp4",
+      "frames": 77,
+      "sha256": "8ac758220b4733c66dc701224b8f9ff9faa964edc73fd8b23faad0ece0a39e9c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 14,
+      "success": true,
+      "video": "task07_trial014_turn_on_the_stove_success.mp4",
+      "frames": 73,
+      "sha256": "3edc7928cd4914ad2a872e7164ebc067bbfdbcc24f07239227835234b51c200d"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 15,
+      "success": true,
+      "video": "task07_trial015_turn_on_the_stove_success.mp4",
+      "frames": 76,
+      "sha256": "39fc4bd662b2977009c946f01ff2b6a856b6e59554ac8dd06bd4a23c36c6ea98"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 16,
+      "success": true,
+      "video": "task07_trial016_turn_on_the_stove_success.mp4",
+      "frames": 104,
+      "sha256": "9ff755096a7749a4846d16c506124355ec335d325436967ea3c7e7d287c7ba15"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 17,
+      "success": true,
+      "video": "task07_trial017_turn_on_the_stove_success.mp4",
+      "frames": 79,
+      "sha256": "cfaaa31082c4df0a149ea7cb764952f5ae0b33f8f6b92f8d954258b4e4b4d7fa"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 18,
+      "success": true,
+      "video": "task07_trial018_turn_on_the_stove_success.mp4",
+      "frames": 64,
+      "sha256": "494feb24177cc6b94527e59fd43c95c731e1c4789376155116a29f35c9a469e0"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 19,
+      "success": true,
+      "video": "task07_trial019_turn_on_the_stove_success.mp4",
+      "frames": 71,
+      "sha256": "30cadeae2c41dc7ebefdbf59d9f2bdef2f6722e94ea505f09656923e4969ead4"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 20,
+      "success": true,
+      "video": "task07_trial020_turn_on_the_stove_success.mp4",
+      "frames": 77,
+      "sha256": "44a20c20ccf9e293771193b3ce50b9f4ca352a9bcf80628bc5c2ad435a4e310e"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 21,
+      "success": true,
+      "video": "task07_trial021_turn_on_the_stove_success.mp4",
+      "frames": 74,
+      "sha256": "9250fde65735ac8a08cbd6941041a65a6960ce4257bfe5637e113291a980cc4e"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 22,
+      "success": true,
+      "video": "task07_trial022_turn_on_the_stove_success.mp4",
+      "frames": 72,
+      "sha256": "c99d55b3af7517db6dc2a85df74852d706a4be6a6d665f8d6cae80d129915343"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 23,
+      "success": true,
+      "video": "task07_trial023_turn_on_the_stove_success.mp4",
+      "frames": 71,
+      "sha256": "c2196da36efcc4ee857aa7f3871f7381091dcc4fea2f0b7f5942967c1f675d8a"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 24,
+      "success": true,
+      "video": "task07_trial024_turn_on_the_stove_success.mp4",
+      "frames": 76,
+      "sha256": "b4f424907cfcb055b1ff6c3e10296113892efc1827987b01f1e483a8a8140e62"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 25,
+      "success": true,
+      "video": "task07_trial025_turn_on_the_stove_success.mp4",
+      "frames": 71,
+      "sha256": "f7ab3bbe596553ff51ad8728a74229da3ccd5d8eeda9a293dd644a6ae0f27c9f"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 26,
+      "success": true,
+      "video": "task07_trial026_turn_on_the_stove_success.mp4",
+      "frames": 71,
+      "sha256": "c257cf56d52799cebbdc0d00b1e22f7143762fc3ad0e6230537641ddae0a5bb2"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 27,
+      "success": true,
+      "video": "task07_trial027_turn_on_the_stove_success.mp4",
+      "frames": 73,
+      "sha256": "9c1ac4e01b114e6593baf00d38b2e8544fe6111ee9f945ee0191401e3c815ea8"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 28,
+      "success": true,
+      "video": "task07_trial028_turn_on_the_stove_success.mp4",
+      "frames": 68,
+      "sha256": "eeadd0aefd6c3387e96d2e7acd52f6a4108bb23221d9f30a12c473864f1405b8"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 29,
+      "success": true,
+      "video": "task07_trial029_turn_on_the_stove_success.mp4",
+      "frames": 69,
+      "sha256": "c875df816e3ec58fd3bff455c6c523d19ff118207df3b8b98102513aeb2d6edf"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 30,
+      "success": true,
+      "video": "task07_trial030_turn_on_the_stove_success.mp4",
+      "frames": 69,
+      "sha256": "a3982d642d1960ae8c0e43d495fb663fa6b20fb16529820a9e44d690544bc285"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 31,
+      "success": true,
+      "video": "task07_trial031_turn_on_the_stove_success.mp4",
+      "frames": 88,
+      "sha256": "d169947cb13945151917b22a5470018b1d95a1da5630afb87459d57f344bb31f"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 32,
+      "success": true,
+      "video": "task07_trial032_turn_on_the_stove_success.mp4",
+      "frames": 76,
+      "sha256": "0fdc26cf303bc1275878e8ada3182fd5dc6f844a72190c739fa822ccfec51f7e"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 33,
+      "success": true,
+      "video": "task07_trial033_turn_on_the_stove_success.mp4",
+      "frames": 76,
+      "sha256": "91668dee52c9e9163fdf43a5c3a76fd5a8fc2d50988b8d6d61449f9519e09166"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 34,
+      "success": true,
+      "video": "task07_trial034_turn_on_the_stove_success.mp4",
+      "frames": 71,
+      "sha256": "4378e9ca3044a671a3969b93c68c2b3c3ecadc6d66885819b7632dd546b2dd01"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 35,
+      "success": true,
+      "video": "task07_trial035_turn_on_the_stove_success.mp4",
+      "frames": 78,
+      "sha256": "2b09110a097601e98deb0349df98a56790f5b66f7073d92d8f2e1318c1bd30ce"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 36,
+      "success": true,
+      "video": "task07_trial036_turn_on_the_stove_success.mp4",
+      "frames": 66,
+      "sha256": "6c37dfd49b11bd6aacf167eda838832c01cadf9f0c846196325e3c2268b2130b"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 37,
+      "success": true,
+      "video": "task07_trial037_turn_on_the_stove_success.mp4",
+      "frames": 73,
+      "sha256": "d74ffcc56f3f61c3ac4a84ae905e828e0517dc79775e1e399f980662da5195e2"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 38,
+      "success": true,
+      "video": "task07_trial038_turn_on_the_stove_success.mp4",
+      "frames": 102,
+      "sha256": "98ba569be54e80600525badff3d600af2f81f597af6ee7fa0a714f88a720872c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 39,
+      "success": true,
+      "video": "task07_trial039_turn_on_the_stove_success.mp4",
+      "frames": 75,
+      "sha256": "6b4438554c30c678d0f563a9b8e8231d0bfd429f1ac9f8461f7c4c58d2c514c6"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 40,
+      "success": true,
+      "video": "task07_trial040_turn_on_the_stove_success.mp4",
+      "frames": 70,
+      "sha256": "77aa4e2cc68259e7ae93afa48d8b6ab85636025ec12aa3a1cdae1e8c86d7b475"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 41,
+      "success": true,
+      "video": "task07_trial041_turn_on_the_stove_success.mp4",
+      "frames": 73,
+      "sha256": "45d58ece66d8ecaf9819d9c5ade8824fdc581bdbaaf52aaa9fc4edf5d1fbe567"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 42,
+      "success": true,
+      "video": "task07_trial042_turn_on_the_stove_success.mp4",
+      "frames": 69,
+      "sha256": "f80a49dd4543754822d58d67b992471936d4c360dc5a07e3f6621ee774b45e83"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 43,
+      "success": true,
+      "video": "task07_trial043_turn_on_the_stove_success.mp4",
+      "frames": 72,
+      "sha256": "d5d15cd7f4aea41d7af976ea4a2b1a8666004efb5777cef5164650c7d280aa76"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 44,
+      "success": true,
+      "video": "task07_trial044_turn_on_the_stove_success.mp4",
+      "frames": 66,
+      "sha256": "caf09962ab1ef98ca47500fc2a55da0d309ed380a25858d6f91560cc2dd55e1e"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 45,
+      "success": true,
+      "video": "task07_trial045_turn_on_the_stove_success.mp4",
+      "frames": 80,
+      "sha256": "8e35bc050587863c9859b6a5f605275401763d27492ae41c753b0295a1047a09"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 46,
+      "success": true,
+      "video": "task07_trial046_turn_on_the_stove_success.mp4",
+      "frames": 80,
+      "sha256": "5b69d8711d1c98ae56478a44a154a37346447b4c15ee78d630c25af66c04c6e2"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 47,
+      "success": true,
+      "video": "task07_trial047_turn_on_the_stove_success.mp4",
+      "frames": 74,
+      "sha256": "be7ab0f62280ac21f665b6a41e9339f371b3151c727d56ec4f8b5f860ac643f0"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 48,
+      "success": true,
+      "video": "task07_trial048_turn_on_the_stove_success.mp4",
+      "frames": 81,
+      "sha256": "9538e81aa8a8f0ae615b2673d57c3d026be56ce1f045d222cf8139856be18ec5"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 49,
+      "success": true,
+      "video": "task07_trial049_turn_on_the_stove_success.mp4",
+      "frames": 77,
+      "sha256": "9ab9c55eb920d4c1e92bc13536d603a94b1332ee9d11702de67a5a26dc31558d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 0,
+      "success": true,
+      "video": "task08_trial000_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "1eb25b83aa5ce9b717f74fa6a08e44998425003b3e73afb0d2047155f1ae763c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 1,
+      "success": true,
+      "video": "task08_trial001_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "696c2602c5bbf7e6742c36914de08721711bcec828c0201f74dc6cd17f1ce66d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 2,
+      "success": true,
+      "video": "task08_trial002_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "031a6368875bf805e66401d7927b5aedeb89514f0ae4d0fef9421620e7488082"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 3,
+      "success": true,
+      "video": "task08_trial003_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 69,
+      "sha256": "6e87fad4767d0ba0f50c31940550d7144ddcae295f0aa2ca8ae61d89a63679eb"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 4,
+      "success": true,
+      "video": "task08_trial004_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "3f387a1b253ac083706fd45996242c5c7adf7b30c284c46e17456cb56f5d8c62"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 5,
+      "success": true,
+      "video": "task08_trial005_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "c57a64561e87e14c6c4b8eb96ad41ccfca2b7d56d23951b2e6df2bf57d2ac460"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 6,
+      "success": true,
+      "video": "task08_trial006_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 71,
+      "sha256": "ee7887d7b9785ea1debe1a8e602158e3ece1b8c75d8f42a49b11b2d3977b48a2"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 7,
+      "success": true,
+      "video": "task08_trial007_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "8bfc20ccc2f49daf6025372d2de433a28727ab6d93fd96b54e63ff8975a03345"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 8,
+      "success": true,
+      "video": "task08_trial008_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "994ca8c42356b8eb8f38cdc9daaa8f59b44eeec62089975cc361d1878181a9eb"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 9,
+      "success": true,
+      "video": "task08_trial009_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "46604b2db122721cd0bb843df5c75c65179042919903729b717c025bb7262cd9"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 10,
+      "success": true,
+      "video": "task08_trial010_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 79,
+      "sha256": "b095b82a0e2f7eb332010a272947642f5e76673b207a33a39de8276ebe33791f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 11,
+      "success": true,
+      "video": "task08_trial011_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "3caf0cc291377632cade498005e3ee91494fb55480465d983ec64ad4d345d44d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 12,
+      "success": true,
+      "video": "task08_trial012_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "4a6c252e597282cf4bbb174734d0ad0bcda19ea777f4345d83f5194bf61abb38"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 13,
+      "success": true,
+      "video": "task08_trial013_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "44aebdc7bec36b196c7ff541d96fbb4d2f3d7c59bd58baac09ddfba1ff282807"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 14,
+      "success": true,
+      "video": "task08_trial014_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 71,
+      "sha256": "45614b7a06d316c98eec811644a1ddbb36e1b9484cddafd78173e7487d0a89b1"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 15,
+      "success": true,
+      "video": "task08_trial015_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "4b509ec22372e3ca284ea55ccc5cf81ef8477c666f19a463039668c3c085f16f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 16,
+      "success": true,
+      "video": "task08_trial016_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 68,
+      "sha256": "349306735b8759c792292ccf46a255383f57ca5be5cb098e93da9cd6702d7b5f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 17,
+      "success": true,
+      "video": "task08_trial017_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "f5ca90cef2d6b7efb76aae7e117f7abccb39a6662aa5009259a11acaa68d7c85"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 18,
+      "success": true,
+      "video": "task08_trial018_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "e44a27553a5bf00924ff6eea9e362787e7d6e6eaf77790312b2fdebb68b2e4c0"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 19,
+      "success": true,
+      "video": "task08_trial019_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "f99dd2406fe40006291bf24e62a91174c479b683c0e0636f4763be35b196ffef"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 20,
+      "success": true,
+      "video": "task08_trial020_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "c6c1fe4290ccb7bea183c245b7b7271e939b58be518f37e67b5e983f566ba07e"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 21,
+      "success": true,
+      "video": "task08_trial021_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "54b1923efda46573ba13f90b6398af156baa9dbe04b5f158cd8d4f13bea6d4f8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 22,
+      "success": true,
+      "video": "task08_trial022_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 71,
+      "sha256": "541cdeb5883e0214806fd60a8fa998c0b7ed35ea673d4c39d41932fa74200763"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 23,
+      "success": true,
+      "video": "task08_trial023_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "391c63182ad4bc9286f5a5cff9fbd3c9311bb010fc2da60a1e335a105a551521"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 24,
+      "success": true,
+      "video": "task08_trial024_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 69,
+      "sha256": "7d8acdd628cadf77af0adcaf8e466ebd99eb359d4b03a28ac5ce8497f41b354d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 25,
+      "success": true,
+      "video": "task08_trial025_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "59629720f77a3e39af1806b24bed99bcd9b8cea5b819374d07da2966dbb466bd"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 26,
+      "success": true,
+      "video": "task08_trial026_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 75,
+      "sha256": "8d1a5e5e9f796e5413f662708be6964787cd728d9ce9a47369650737ff393736"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 27,
+      "success": true,
+      "video": "task08_trial027_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "6e041f4be0b68c75544b1f2d1ad824ff21d7f35aec2cc4ef9c9a42bd3ac53bc6"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 28,
+      "success": true,
+      "video": "task08_trial028_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "bdefcceaba8900195f0e3943f30c8974bbe17cf461417628d58ebf4d4313e1f2"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 29,
+      "success": true,
+      "video": "task08_trial029_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "5f2df0711c62453941339368e51adbebb00eaedc960db8cfc01c1b1d603f24f8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 30,
+      "success": true,
+      "video": "task08_trial030_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 89,
+      "sha256": "0beaa581b559efc93c73638911f88c4f864743281092ca27777807bbe2ebbef8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 31,
+      "success": true,
+      "video": "task08_trial031_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "ba5af488ec79ae400dc398d0ba0be17be4fc9db29776629ddc1927604a0ff98c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 32,
+      "success": true,
+      "video": "task08_trial032_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "7c9aa32b15d4625d9db249c54aa464e57863718980684ba8306d0c5efd477e52"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 33,
+      "success": true,
+      "video": "task08_trial033_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "4d3e91a94602b1b18f657cc817cef4ad87371199532dd9f0ac4a0bdcf2e53257"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 34,
+      "success": true,
+      "video": "task08_trial034_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 79,
+      "sha256": "50fdd39c68654a0a87eaa1d7335c7d9e470230fa4b2f87366d177b825deafdf5"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 35,
+      "success": true,
+      "video": "task08_trial035_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "a0a2d8a18285cdfc5a93111b061a1a5ff8bbec903de7b0ecda553c90172d7965"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 36,
+      "success": true,
+      "video": "task08_trial036_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "d7cd45677c09ccae1c9d9a0fb53692673b25364284ba67e6783800ddfadf1bb2"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 37,
+      "success": true,
+      "video": "task08_trial037_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "be19abd2334d3928fe4dbf747fe8a7f2bec403b2dc185a42f1cf23f61e01e7e0"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 38,
+      "success": true,
+      "video": "task08_trial038_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "37029b45cf71ec7ae2940c0044bf4ad6a20050edad7f767416f1af03ecd2b58b"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 39,
+      "success": true,
+      "video": "task08_trial039_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 70,
+      "sha256": "7b1f4dfeecc11ae3ed8acdda162f07d134e406c4b3900ba95e44baf30494e61f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 40,
+      "success": true,
+      "video": "task08_trial040_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 77,
+      "sha256": "1dd390ddc5460814d7942d4b809675baf6793333ef0d0e4029348cc6263410bf"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 41,
+      "success": true,
+      "video": "task08_trial041_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "b3e250941e995c53cfceb0c5bad900cf09411962e2e996de96b859ad4a6d027d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 42,
+      "success": true,
+      "video": "task08_trial042_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 80,
+      "sha256": "c2e6c80522a2d432813606901437e4fda7175bb5d3f7b82405ee425091312259"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 43,
+      "success": true,
+      "video": "task08_trial043_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 73,
+      "sha256": "dc4cbc4367b6cc57adc7666f9289d3dd5a2b45c62e86a794788e069f1a3dee50"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 44,
+      "success": true,
+      "video": "task08_trial044_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 86,
+      "sha256": "f4e508451ea5085f0b454c9f4b26396d070f475da93cbb893220d2ca64536cd9"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 45,
+      "success": true,
+      "video": "task08_trial045_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 74,
+      "sha256": "2f6fad6043dab19f5d1a13cafd05edeaf2d6bbcdac85b7154dbe2c3939f66dd4"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 46,
+      "success": true,
+      "video": "task08_trial046_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 71,
+      "sha256": "1cebcab80ba60687ee0e76ef79f39799fdc398c8870f5fbd7559cc4b84a6ac56"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 47,
+      "success": true,
+      "video": "task08_trial047_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 76,
+      "sha256": "99f8e9ab7e1f90f704ad139c41e1d224584806469afe6db97d8264738fcafbdb"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 48,
+      "success": true,
+      "video": "task08_trial048_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 72,
+      "sha256": "95cadbfc63fd777544f7a2a063ee88451c19c02ef4285e9bd29f548590258aa3"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 49,
+      "success": true,
+      "video": "task08_trial049_put_the_bowl_on_the_plate_success.mp4",
+      "frames": 81,
+      "sha256": "289299ca3a7a48eb1131016dc0d1e28e00a7b991171ca64d36283409edb868ff"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 0,
+      "success": false,
+      "video": "task09_trial000_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "146bb794efe8fa713b84e6a491e9bbce798e412970d066cec8e55543de5b7c96"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 1,
+      "success": true,
+      "video": "task09_trial001_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 118,
+      "sha256": "16841de8a7e392ee0e821b9a3475a70850f1d702988da3ad364073748929dc3c"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 2,
+      "success": true,
+      "video": "task09_trial002_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 139,
+      "sha256": "859e3d2bf0ca5a091469bbad9e6c448f580ee4abcaed75bd13f0a34556bf2b2f"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 3,
+      "success": false,
+      "video": "task09_trial003_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "d5a6ec9cf9eb17cfcd0b33d0957b53d11db7b04a2630ab5ac9ddfca017746d88"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 4,
+      "success": true,
+      "video": "task09_trial004_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 152,
+      "sha256": "a9956ef32e779c3fb143d7ae81f90201beda71ae2e387e9b92497a3d253e047f"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 5,
+      "success": false,
+      "video": "task09_trial005_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "0d93b204cc708c63808f44945c3f0d03a09c405ee2f69261e14651c2b8f5188d"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 6,
+      "success": true,
+      "video": "task09_trial006_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 174,
+      "sha256": "dee67add2a637046c315c748c08f05e786dc42eca0bf278a4f172aebbdbacb1a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 7,
+      "success": true,
+      "video": "task09_trial007_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 134,
+      "sha256": "50106df4a43a75ce57dcf0fc3f0913b184c9763ff44e268e355c5ef592207abe"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 8,
+      "success": true,
+      "video": "task09_trial008_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 172,
+      "sha256": "89b5e65225c291baa6330e07086f5915eacb79c35124747ddf99cc7d2ea1d8a1"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 9,
+      "success": true,
+      "video": "task09_trial009_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 156,
+      "sha256": "453f7330ca3a9a52d4715505a9aeb8302eb04fc482554206c22142555122b10c"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 10,
+      "success": false,
+      "video": "task09_trial010_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "9c03da043f9c6d70ea5e97afec556d32c4c2296796392d46e95231601abda721"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 11,
+      "success": true,
+      "video": "task09_trial011_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 148,
+      "sha256": "6128fd98b41267facf50fd47757f7c584626004bcef9d051aa423bb97240d75a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 12,
+      "success": true,
+      "video": "task09_trial012_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 137,
+      "sha256": "99036085145bbcfd6ecff57a6365d3d0328a1a03538ab512e16c4f6a49c708d0"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 13,
+      "success": true,
+      "video": "task09_trial013_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 125,
+      "sha256": "7fb3dadc21f73e2b0cb1cd380b7f2a58ae5c3f338890c4974c2646d062703177"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 14,
+      "success": false,
+      "video": "task09_trial014_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "3f4135790ae30d65bf616088ba89935a91259b917b9740230aba833e81290d3a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 15,
+      "success": true,
+      "video": "task09_trial015_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 120,
+      "sha256": "5596633c06cd65a20a11a3472c49c425547ac83192c989458f1942cbde0d7f2a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 16,
+      "success": true,
+      "video": "task09_trial016_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 124,
+      "sha256": "2e6f537ab274a2e679255d6f540e34178f56a06d9180eddb239dd0b6baf64359"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 17,
+      "success": true,
+      "video": "task09_trial017_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 166,
+      "sha256": "48b6107db6e78308140aec8b663f229a6e0c0c7844abdd50475d6b12b79b7f43"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 18,
+      "success": true,
+      "video": "task09_trial018_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 144,
+      "sha256": "a87c1d4ce5b804c2d19a2661eabb5bf5f209ce8cf9bf94ad867b463e4ea55802"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 19,
+      "success": true,
+      "video": "task09_trial019_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 145,
+      "sha256": "92dab4adbeb1b49644ed8bc68680ef7f34898332ca27b0b54cbe1467a8f5466d"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 20,
+      "success": true,
+      "video": "task09_trial020_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 141,
+      "sha256": "25697f6b08cf8d1469d9eba2d5ac6c561eed0ea865c63136b5c2f5dab284b0bf"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 21,
+      "success": true,
+      "video": "task09_trial021_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 168,
+      "sha256": "1d5d9d5c102735cee5c5fbcb153a5b3f3a49fc61a707a089a1b507aa1c7580c3"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 22,
+      "success": true,
+      "video": "task09_trial022_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 127,
+      "sha256": "727779bf7a3ff3e6022b49de83025765c4aa88e2be652267102ec0782ecfc76c"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 23,
+      "success": true,
+      "video": "task09_trial023_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 153,
+      "sha256": "3b82b70adcbeddc878697dd39666ace65078c89acaa5007098179d6fb53c93b9"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 24,
+      "success": true,
+      "video": "task09_trial024_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 161,
+      "sha256": "ac6b29b09404131b9164be8ce0cc3c36bac51c3c5aee7e621a5b1f7bfd4331b0"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 25,
+      "success": false,
+      "video": "task09_trial025_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "fc02b46a40817e43c8e87f7141c3d4ea4063c28b3a14ff58ee99235e050141ce"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 26,
+      "success": true,
+      "video": "task09_trial026_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 132,
+      "sha256": "8716785c63c582c483cc5271e69a00c29b89f833118181b4077b203fda442c04"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 27,
+      "success": true,
+      "video": "task09_trial027_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 126,
+      "sha256": "eaf1d89e7786eafd7b3458e3cbf73e9f8ed449bf9dd1056d567357bfbf2bec3a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 28,
+      "success": true,
+      "video": "task09_trial028_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 161,
+      "sha256": "5b7e61701551e37cc36b16f27d0cc883bdde41cd9f89114cab5aaa97d7347183"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 29,
+      "success": true,
+      "video": "task09_trial029_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 146,
+      "sha256": "943159fad7f79757a7e84f65c6893dad7a0f71496bfa3f327ae0dcc8c0f161ac"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 30,
+      "success": true,
+      "video": "task09_trial030_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 117,
+      "sha256": "a13285427457113cb19e3366e9ef6667ed7f4a9e8d0a99592c9194af4b8ba4df"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 31,
+      "success": true,
+      "video": "task09_trial031_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 123,
+      "sha256": "b26af499dc83cc86c7253fe052edaca6083c63f622dba8dc1240a972877d444a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 32,
+      "success": true,
+      "video": "task09_trial032_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 142,
+      "sha256": "006f5e25cbe5ea33d0d6dd6dd1bd6196217693173b19b6d8018290d3eeda47c0"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 33,
+      "success": true,
+      "video": "task09_trial033_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 147,
+      "sha256": "e9c7cbad1282fbb61b8955a725fe3ebd39228111efbf8faef7f5fb5a52841cde"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 34,
+      "success": true,
+      "video": "task09_trial034_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 142,
+      "sha256": "ffec35de8c9aedf9b7e79d5d3d9de33616b04194aaae48b796f09e62f3e964fd"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 35,
+      "success": true,
+      "video": "task09_trial035_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 121,
+      "sha256": "527e109d9e003951d16e956e8c401a925a4a4e16f8278bdae1278aa4b3c031f6"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 36,
+      "success": true,
+      "video": "task09_trial036_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 156,
+      "sha256": "f574e3cf12d8d8d09ac5bf82d934b70a83a85643097d8c401425d4afc299902b"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 37,
+      "success": true,
+      "video": "task09_trial037_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 147,
+      "sha256": "81fcb193bbd2df3a24e57545e4e67710c7266f12450a7d29321ffb61b1401c14"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 38,
+      "success": true,
+      "video": "task09_trial038_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 133,
+      "sha256": "ff1ef8adea94db22c70b3223dd6793a8ccd238c901bf43348641c2f6795f9c05"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 39,
+      "success": true,
+      "video": "task09_trial039_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 147,
+      "sha256": "8188e7c6e0cb315fb5913655dd9500ed6eee2bc887dceb8537a3356f18beac5c"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 40,
+      "success": true,
+      "video": "task09_trial040_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 135,
+      "sha256": "caf3281332fff53e51f4f01965ecbc380f5435b08f5945b898ae8e74a0a7a1c4"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 41,
+      "success": true,
+      "video": "task09_trial041_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 138,
+      "sha256": "1a95885b06b06f1c472b44da5719f75b5d47db9cbb72c94f5ccce96c49a592bb"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 42,
+      "success": true,
+      "video": "task09_trial042_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 147,
+      "sha256": "00fe84c23909db8c1f63af06b6afb3b562718482f762debf9f9b2771767b61e1"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 43,
+      "success": true,
+      "video": "task09_trial043_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 130,
+      "sha256": "90a75cad7f3aa2667e1fb6b129da607764166752b3e0076158ddfbe5805f2cb5"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 44,
+      "success": true,
+      "video": "task09_trial044_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 139,
+      "sha256": "f050ca98ae5dc2081d1fd981ab8acbf5db9f32c8a3353917249452e225918ccc"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 45,
+      "success": true,
+      "video": "task09_trial045_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 137,
+      "sha256": "2e5f2ae83f8856ccb18c1fcf9303368e61805c9346f90b696c562834ebf89eda"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 46,
+      "success": true,
+      "video": "task09_trial046_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 125,
+      "sha256": "32e29ac019d8ec5f4a17f3db29cfa80867ef30f51fb33baafb265c69b7e1671c"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 47,
+      "success": true,
+      "video": "task09_trial047_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 152,
+      "sha256": "8255fc6b138bd9a3ea6a966da6e3a9cfbc3624c5817810b945c716ca2a18f4e3"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 48,
+      "success": false,
+      "video": "task09_trial048_put_the_wine_bottle_on_the_rack_failure.mp4",
+      "frames": 300,
+      "sha256": "f39f88bfd0551209bcd6404362b8608ff45356034d343b199ed56f913dc31e97"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 49,
+      "success": true,
+      "video": "task09_trial049_put_the_wine_bottle_on_the_rack_success.mp4",
+      "frames": 114,
+      "sha256": "88090145b12116ff7ca34c6a6327197cb3565aa171b73d946d556658dab67f4d"
+    }
+  ]
+}

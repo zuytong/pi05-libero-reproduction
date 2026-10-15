@@ -1,0 +1,9 @@
+{
+  "client_seed": 7,
+  "policy_seed": 2,
+  "suite": "libero_object",
+  "trials_per_task": 50,
+  "replan_steps": 5,
+  "server_history": "fresh_server_without_probe",
+  "render_backend": "egl"
+}

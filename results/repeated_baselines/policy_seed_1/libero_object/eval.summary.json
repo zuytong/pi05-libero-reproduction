@@ -1,0 +1,70 @@
+{
+  "suite": "libero_object",
+  "episodes": 500,
+  "successes": 490,
+  "success_rate": 0.98,
+  "elapsed_seconds": 5096.679,
+  "seconds_per_episode": 10.193358,
+  "tasks": [
+    {
+      "task": "pick up the alphabet soup and place it in the basket",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the cream cheese and place it in the basket",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    },
+    {
+      "task": "pick up the salad dressing and place it in the basket",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the bbq sauce and place it in the basket",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "pick up the ketchup and place it in the basket",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "pick up the tomato sauce and place it in the basket",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    },
+    {
+      "task": "pick up the butter and place it in the basket",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    },
+    {
+      "task": "pick up the milk and place it in the basket",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the chocolate pudding and place it in the basket",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the orange juice and place it in the basket",
+      "successes": 48,
+      "episodes": 50,
+      "success_rate": 0.96
+    }
+  ]
+}

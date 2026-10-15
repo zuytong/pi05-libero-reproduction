@@ -1,0 +1,4006 @@
+{
+  "status": "passed",
+  "full_decode": true,
+  "videos": [
+    {
+      "task_id": 0,
+      "trial_id": 0,
+      "success": true,
+      "video": "task00_trial000_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 289,
+      "sha256": "8f05722456d7c67fdd0345b79318b2f322b2e8c92835761a5562cb3778d08f7e"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 1,
+      "success": true,
+      "video": "task00_trial001_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 276,
+      "sha256": "9de34d115048840aa88e655b4d54c6f30b181643ee751cf5fe4ebb423a82351f"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 2,
+      "success": true,
+      "video": "task00_trial002_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 254,
+      "sha256": "18ec8f8028f2657f9839d0f4735b84b630ec048dd6585652ca2b68a214c89d93"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 3,
+      "success": true,
+      "video": "task00_trial003_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 276,
+      "sha256": "bd6bf26b5881dd2c921ddc6ff9df45169cc7f7602a4c62802e8e0268c0a9cd7d"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 4,
+      "success": true,
+      "video": "task00_trial004_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 306,
+      "sha256": "9efdaf09ddd48f835f859f731b916c26e7d5ae2c6929c6d61cbb8538a4d9a51e"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 5,
+      "success": true,
+      "video": "task00_trial005_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 261,
+      "sha256": "3076d6e35a203491fcd1e6504b1ea973ec495b7c80d4b23d7217d62539fd946d"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 6,
+      "success": true,
+      "video": "task00_trial006_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 314,
+      "sha256": "40b65d15dcd65527d60511bc11f263a35b56aa0939186393f2285c50819b0cb9"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 7,
+      "success": true,
+      "video": "task00_trial007_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 251,
+      "sha256": "34e2e6e919b81b5b12b624fcd18d338ed2aaf0500da290a9ea3205ac3ffd1c54"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 8,
+      "success": true,
+      "video": "task00_trial008_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 253,
+      "sha256": "34c6bde8fbfa4e42799d516f1ac842ca6f78360fe794b7f0833d0af29f067676"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 9,
+      "success": true,
+      "video": "task00_trial009_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 238,
+      "sha256": "f4f901387b147c17f2aedc4265410ed40392f201d41aa4a7dc9ee92bb667739e"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 10,
+      "success": true,
+      "video": "task00_trial010_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 278,
+      "sha256": "88c046dc4895d2dd335ab815c9aa0d008912cc01d458118b98820156e491849d"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 11,
+      "success": true,
+      "video": "task00_trial011_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 255,
+      "sha256": "8d1e0a5fe6151b79cfdf4b415c4721d233a6c8e2f2301fe6cd2647d92dd92c26"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 12,
+      "success": true,
+      "video": "task00_trial012_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 283,
+      "sha256": "16d00bc801f353d6fd9342fbed3fc7a496ca7d08368109c0f80ee065884878e2"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 13,
+      "success": true,
+      "video": "task00_trial013_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 277,
+      "sha256": "428f75cc3c890f60d5c5d067f32bf0427d94fa5a290c6a8ca61e25e62c93fe37"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 14,
+      "success": true,
+      "video": "task00_trial014_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 321,
+      "sha256": "56ff4ffeb4ac67d9eb55506b0bf507079e216877179835850d8ab038e65c8b85"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 15,
+      "success": true,
+      "video": "task00_trial015_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 279,
+      "sha256": "e1b169c26a57354e096e3f6d9f3cbba091cf30e809e68c5e5b8d39e94f8c76c8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 16,
+      "success": true,
+      "video": "task00_trial016_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 261,
+      "sha256": "91f0503afdc74f5956b0167cceedbb066adcb359d122c6af140eba8e37adf767"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 17,
+      "success": true,
+      "video": "task00_trial017_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 278,
+      "sha256": "99dd0521ead27bb421c41e5423e50cfdf59e806f7104216cbb8f7eca15001fc3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 18,
+      "success": false,
+      "video": "task00_trial018_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure.mp4",
+      "frames": 520,
+      "sha256": "febdb2864afe2aa76df4cb481e31794e6fbd2e1854064ea6f792322c92eec582"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 19,
+      "success": true,
+      "video": "task00_trial019_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 345,
+      "sha256": "6abb801322538d34d918969000e2d6617bc208cd8a54aa73266ba5cc5b31cee8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 20,
+      "success": true,
+      "video": "task00_trial020_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 285,
+      "sha256": "785cf15feff321c52edae1b03eb05c02705c613350762de2c4d349a1610ffaf8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 21,
+      "success": true,
+      "video": "task00_trial021_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 295,
+      "sha256": "beff34a8fa9a10fd465bd82a5748760d0332ec242c85ec8e59b9ef0936d54976"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 22,
+      "success": true,
+      "video": "task00_trial022_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 335,
+      "sha256": "e42ab72c3b1fd226df8dd2cd730fb9c99fd23c42a4b6c33b2a56ae0c37eb8b0a"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 23,
+      "success": true,
+      "video": "task00_trial023_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 311,
+      "sha256": "84917a3defe1929ae1282db5e782fe451d2d48df29206757f8029aa5e2b7b6b8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 24,
+      "success": true,
+      "video": "task00_trial024_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 251,
+      "sha256": "ec10fc4ad69ca409d0b9caccbbcbe55f0d4cd6958ae06562cbc9d10c224d4bc7"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 25,
+      "success": true,
+      "video": "task00_trial025_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 294,
+      "sha256": "408f82246660a4876cd211b67de68131c518d7b9e8b5722fe521241499b1dbca"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 26,
+      "success": true,
+      "video": "task00_trial026_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 267,
+      "sha256": "83c01685121d2715639e27ef931f507fba77a05d73a970b7a977a52a3fae0a47"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 27,
+      "success": true,
+      "video": "task00_trial027_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 280,
+      "sha256": "2c50a03d353ae7821990615b9d784525b50a8bed3095b2f15091e8933e8bcdee"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 28,
+      "success": true,
+      "video": "task00_trial028_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 253,
+      "sha256": "337ca362073b5bd9266bb817059128b06ffb4d3c36b3941f974d7a6e04aade23"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 29,
+      "success": true,
+      "video": "task00_trial029_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 275,
+      "sha256": "645ca146e3317039157152eb312add475656b423a271219a68e6b48d65b54291"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 30,
+      "success": true,
+      "video": "task00_trial030_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 351,
+      "sha256": "71dd9b3c649fea6bb67859bd413f2edf23dd15b18aba2c7d172e237085adb72e"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 31,
+      "success": true,
+      "video": "task00_trial031_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 285,
+      "sha256": "84d61b52e64d2ecfbac9f5472c0af59d20b5d8d123c1575deb268ec597d6895b"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 32,
+      "success": true,
+      "video": "task00_trial032_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 274,
+      "sha256": "1d4836c62106fb787f42622f06a0a9eaadca8d044d65326ce3a99a1c1943c710"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 33,
+      "success": true,
+      "video": "task00_trial033_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 259,
+      "sha256": "85ccf580208043c7b203757966598d3a57f45fc8f3d0ac82a8c35e366a62cf98"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 34,
+      "success": true,
+      "video": "task00_trial034_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 267,
+      "sha256": "556f849610df69515d6739bf249b03c0d9c628c7803194d9bf6a0a64fa9ae530"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 35,
+      "success": true,
+      "video": "task00_trial035_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 341,
+      "sha256": "862c37793d568f94ee6dd71d7c69c50d11a0fb15788dcd7c25f3b72089cdc5c6"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 36,
+      "success": true,
+      "video": "task00_trial036_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 314,
+      "sha256": "3096a6559c21163bd70b98df59e92a24b5a66c2e03fe47e2ad1597b7e64e0353"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 37,
+      "success": true,
+      "video": "task00_trial037_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 249,
+      "sha256": "c0102ecc374dae00072015ce8f977fa65c67a5e91c3b5cf17a3021d5dfef77c3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 38,
+      "success": true,
+      "video": "task00_trial038_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 304,
+      "sha256": "0a4c369951a0a30638870f16039ad582d2bb946878653a600893ee9c53671e82"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 39,
+      "success": false,
+      "video": "task00_trial039_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure.mp4",
+      "frames": 520,
+      "sha256": "ae64be95bf76fd57d7d4857de5f19e0020aee0fea3935ef49ceeecb82fec9ce8"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 40,
+      "success": true,
+      "video": "task00_trial040_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 282,
+      "sha256": "e11a27f37d899db4cbdd3f15a07d6dd63e2f22abd6c38c4abc90841291fbd7b3"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 41,
+      "success": true,
+      "video": "task00_trial041_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 282,
+      "sha256": "a8c18b9abf259ecd10a22200f471eafd05cbaf5effc2f201926462d6a03a573c"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 42,
+      "success": true,
+      "video": "task00_trial042_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 253,
+      "sha256": "47c90f97cf150d3e4b210bda9bec6e5d0d7afa1331c45df5f65be6df622e949f"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 43,
+      "success": true,
+      "video": "task00_trial043_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 290,
+      "sha256": "b10e9c113ab57eafe317a9140311fe65235d9c47f3bb3c101a25b981a537a447"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 44,
+      "success": true,
+      "video": "task00_trial044_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 283,
+      "sha256": "98128ad6f8de1a7ae997b23398502d232d87d4845a662390aa10721b2a98b662"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 45,
+      "success": true,
+      "video": "task00_trial045_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 312,
+      "sha256": "f02c8493ac489fad3a224a63b9f75e7ec540ca1ac0e695f9269c6dca5382f180"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 46,
+      "success": true,
+      "video": "task00_trial046_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 249,
+      "sha256": "97923b78aa1204642487c9be49fa0bff53b9ab9790196741a3577433709a75ec"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 47,
+      "success": true,
+      "video": "task00_trial047_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 269,
+      "sha256": "4bb43148473efa7c35042b61c0f3f969c23f969eebbcc3b2da88bc06f83cc829"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 48,
+      "success": true,
+      "video": "task00_trial048_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_success.mp4",
+      "frames": 278,
+      "sha256": "95e9a72308deb32a8edf11790d3e7d7d8cde14df293eb57b9e80d17ad7378ace"
+    },
+    {
+      "task_id": 0,
+      "trial_id": 49,
+      "success": false,
+      "video": "task00_trial049_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_failure.mp4",
+      "frames": 520,
+      "sha256": "25fee0c02776bdfc22dcc248de8ae1f0ee8386b427152410cdf98e305ef0e3d8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 0,
+      "success": true,
+      "video": "task01_trial000_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 243,
+      "sha256": "c1175336034a54712cff6380cd19a90ffd8db94a03fff588c9ba50eedb0a4a94"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 1,
+      "success": true,
+      "video": "task01_trial001_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 259,
+      "sha256": "e305e2746c7e803124fe2b9a3d07b8492e2599682935686e66d5479310d71d0e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 2,
+      "success": true,
+      "video": "task01_trial002_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 244,
+      "sha256": "43edb8c50da1e4da65b61a5555ad6ffc72df4f4d47c63ee9ea117b563e2b8ad1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 3,
+      "success": true,
+      "video": "task01_trial003_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 253,
+      "sha256": "34584e1886f8c75f62f2ec68f707e271b1e725a54489fc16eb0d2e9dda8e3590"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 4,
+      "success": true,
+      "video": "task01_trial004_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 245,
+      "sha256": "cb288c8ac71860b20603fea60fda4cc10dfd86dd1ddfe12d1c8767abf9dcc0d1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 5,
+      "success": true,
+      "video": "task01_trial005_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 239,
+      "sha256": "0a3d26264d16cb17aface03184791a1f3c23875bea26e4cfbc46cb371647d79f"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 6,
+      "success": true,
+      "video": "task01_trial006_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 284,
+      "sha256": "dac77050ecfb569cb0455046eafc42fefa377039c6f2d2cb4a5ed5dd9a74d756"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 7,
+      "success": true,
+      "video": "task01_trial007_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 234,
+      "sha256": "87138c60b3cf6484a84dfa89c76c1b9649536b85593880b10ee2b8b5fc3e2a75"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 8,
+      "success": true,
+      "video": "task01_trial008_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 245,
+      "sha256": "5b7896174a95197eb42a41374aee53b5db8a04baac7f004674ad532dafb5818e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 9,
+      "success": true,
+      "video": "task01_trial009_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 259,
+      "sha256": "e1243f7416498d66395fe6e87ec6f1c97f4620672d6f6b7dfcf7e08c677699a6"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 10,
+      "success": true,
+      "video": "task01_trial010_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 256,
+      "sha256": "e98495510ff39f88ea6f0e0a076ddd501111cfa93843fe77ffc60ad2112e5539"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 11,
+      "success": true,
+      "video": "task01_trial011_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 241,
+      "sha256": "496dc10701851ebb4116b029797074a95ab3e819734bc9841165beb1787b7564"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 12,
+      "success": true,
+      "video": "task01_trial012_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 248,
+      "sha256": "78d224275c80ef6f46aa2a05d0854193e3f94db2b032176d67c2784fe684fe7c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 13,
+      "success": true,
+      "video": "task01_trial013_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 222,
+      "sha256": "9ee90e32229b4a7e1ba39becb2cca8d05aa0e670f6984b00ef0d0e9d1c479a74"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 14,
+      "success": true,
+      "video": "task01_trial014_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 270,
+      "sha256": "3a9eabc689cdfce52c481f9dfddbd654f1590a0387647ecdc495dc803ec809d3"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 15,
+      "success": true,
+      "video": "task01_trial015_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 255,
+      "sha256": "57f47378809ae333e7693c18d10a3a3b7399299cc6f67a9ac22c49da87800776"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 16,
+      "success": true,
+      "video": "task01_trial016_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 231,
+      "sha256": "01e30d3905028a1966ce1bfb71bce4698731b7b185ac0cc585e44cd8b30315e1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 17,
+      "success": true,
+      "video": "task01_trial017_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 227,
+      "sha256": "c6e798ba65387592853d2f33c1eb9b1c67a56ceb0fb81d6e6ea0caf1cf4d9b46"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 18,
+      "success": true,
+      "video": "task01_trial018_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 227,
+      "sha256": "23a128b6a07568f0dda6350ab52ccbb177799ef97c916e132188aa81287d2028"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 19,
+      "success": true,
+      "video": "task01_trial019_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 259,
+      "sha256": "fd93b8cc6c09b1e2c3548180b85bb86521b549f24a90db5714bb0f06a8774e9a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 20,
+      "success": true,
+      "video": "task01_trial020_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 255,
+      "sha256": "923b6d280c5a68cc67a6a616555a73125772c1fb3547d9a2a54f98106d8fbd3c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 21,
+      "success": true,
+      "video": "task01_trial021_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 243,
+      "sha256": "05d31e1310146421fdf205cba3d8f6a943d14a62d6a890b57f670aa8d3ca0e46"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 22,
+      "success": true,
+      "video": "task01_trial022_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 245,
+      "sha256": "d4dd32c8e51a938d0f0252420eb42fdf3dfb7dffebf18011a3e3afba81864829"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 23,
+      "success": true,
+      "video": "task01_trial023_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 239,
+      "sha256": "41045c250da0398b199e53d1bbbbdc2e30009e6edff951ab64907d8e5b5666df"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 24,
+      "success": true,
+      "video": "task01_trial024_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 252,
+      "sha256": "8405ea5c4eeb4770cec753577107c226c927253bfd8673cf2b494359dffd33bb"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 25,
+      "success": true,
+      "video": "task01_trial025_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 259,
+      "sha256": "37e0fcb2f76752f110becdfe244e8416ad3d9283e968b624bb9f14c4c666532a"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 26,
+      "success": true,
+      "video": "task01_trial026_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 263,
+      "sha256": "b80cf323b0e5dc9bda67582e71ebac53b0c6e5d67c58eae51f8f5fb2b91cab9e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 27,
+      "success": true,
+      "video": "task01_trial027_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 266,
+      "sha256": "8a876edc7df9b2c9272d1c44c60585c2d53fa1521e75ada30884c242fceffbcb"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 28,
+      "success": true,
+      "video": "task01_trial028_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 245,
+      "sha256": "59411fa919f0be916977f97afde61ef697b8a2e64d090f9c29220867c130f83c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 29,
+      "success": true,
+      "video": "task01_trial029_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 274,
+      "sha256": "106adcceca4dbbc287d4d777cd6997a7e733faf96c2703dbf159d53d7a9c26f8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 30,
+      "success": true,
+      "video": "task01_trial030_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 295,
+      "sha256": "bad212fd9aa5358d319a66a9d2926019f0153925ec2e21736ebc3ad8098415a9"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 31,
+      "success": true,
+      "video": "task01_trial031_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 240,
+      "sha256": "8e05d392a584cd5d68d55212c82cb2b4fdf96212cb8af695e4121353f81080b8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 32,
+      "success": true,
+      "video": "task01_trial032_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 289,
+      "sha256": "e67c1d9d9fbbedfc95f143e3fc1f45526bd4009193d95570494ffdbab45134c1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 33,
+      "success": true,
+      "video": "task01_trial033_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 264,
+      "sha256": "5544e192972925821052b367ac2e7a25de00df1b775aeaeb71437e006f21a3fa"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 34,
+      "success": true,
+      "video": "task01_trial034_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 249,
+      "sha256": "ca3cbe86c873996b3a23217975bf360206ed52864453e5f67168ba21dcb9de83"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 35,
+      "success": true,
+      "video": "task01_trial035_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 260,
+      "sha256": "509a2a2a5a153174cb975e807d66be4b4f9f70bccbb5b1ed405f29667a99048c"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 36,
+      "success": true,
+      "video": "task01_trial036_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 255,
+      "sha256": "af0cbcf7317ec9aa2771ad6a311347747dd7b1dd75519bcf5d468ca248a4d312"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 37,
+      "success": true,
+      "video": "task01_trial037_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 236,
+      "sha256": "1021e5b0d10ddf54839b736fc39c0551aec5934ef43442ddf0ea374d8cccb21e"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 38,
+      "success": true,
+      "video": "task01_trial038_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 235,
+      "sha256": "f9d0a78151694d0ce059e8050d346ef1fba7e579aad2b5f02d10cae366e7de83"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 39,
+      "success": true,
+      "video": "task01_trial039_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 252,
+      "sha256": "b4add3a75ad29dddda7733c7ecfb43e16c4c4049e10d438bef45ab8fbed83cb5"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 40,
+      "success": true,
+      "video": "task01_trial040_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 238,
+      "sha256": "e0aa46674f692165e998c4e2c822e9fb0ee8aa6af112fa611cf735aa943f64dc"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 41,
+      "success": true,
+      "video": "task01_trial041_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 260,
+      "sha256": "757d5dce4677d6283aad1ed17b1f68da874d3e6639c3a854bf80d8a4dd3805e1"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 42,
+      "success": true,
+      "video": "task01_trial042_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 240,
+      "sha256": "094c3c0ad61813d5f4810a1981f285919ac908ccb4dfa7ecf42065a92c1ff67b"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 43,
+      "success": true,
+      "video": "task01_trial043_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 257,
+      "sha256": "002d40caa1dcbccd45fe04b54cb361f78bb257cffa092b81fbde24511714303f"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 44,
+      "success": true,
+      "video": "task01_trial044_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 239,
+      "sha256": "753b12b2841a3eaf15ba2dc12e35792f66e60054315e2f293b4bf08f9fb954d8"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 45,
+      "success": true,
+      "video": "task01_trial045_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 269,
+      "sha256": "0d7484b1af294d8e809619115e05ba901c82040c9837fce20d090b479beae6dc"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 46,
+      "success": true,
+      "video": "task01_trial046_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 252,
+      "sha256": "5c26912f008920787770935276113a8072759e6b0b16bec399b8cfbda80a5ce7"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 47,
+      "success": true,
+      "video": "task01_trial047_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 265,
+      "sha256": "81a6a7d290fc83ad7edb8c9a2e051aebf6fa8d4dfcc4098769a21b26b897bdcf"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 48,
+      "success": true,
+      "video": "task01_trial048_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 264,
+      "sha256": "0e043731403841f3a9752615cb63bc3329b58467c6e0f3e458bcbb5e17c4923d"
+    },
+    {
+      "task_id": 1,
+      "trial_id": 49,
+      "success": true,
+      "video": "task01_trial049_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_success.mp4",
+      "frames": 244,
+      "sha256": "db55157bb4eae58125719216e491abebc3c85251c102ab5f86c21d5cd6f48a33"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 0,
+      "success": true,
+      "video": "task02_trial000_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 211,
+      "sha256": "bbe567334feabf2024fee028b11d1caf5591a4759a2881a79ef34bb9fb054a97"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 1,
+      "success": true,
+      "video": "task02_trial001_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 290,
+      "sha256": "edccb2fd1fba95ebcdaa4f2a4c1a284e1390705f56bc5a1f6804e5d96bf211bd"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 2,
+      "success": true,
+      "video": "task02_trial002_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 264,
+      "sha256": "f60e53bbc89fda9edac15b4f130b5bd5c623c4e42a1c4a5964609190b9c1fe05"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 3,
+      "success": true,
+      "video": "task02_trial003_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 250,
+      "sha256": "2dabcd6aabad8ef07cf4dbe2ecd70d2673611841d0ce7ddde4b9d579fb238614"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 4,
+      "success": true,
+      "video": "task02_trial004_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 245,
+      "sha256": "2e5374f651b36630f2b94c0473fba5d9cd279bfbaa58e4752b6184195f275374"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 5,
+      "success": false,
+      "video": "task02_trial005_turn_on_the_stove_and_put_the_moka_pot_on_it_failure.mp4",
+      "frames": 520,
+      "sha256": "12424e35491e88038038a8ed83191bbf14d1bcb9b5cb6aba806bd64b253a6507"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 6,
+      "success": true,
+      "video": "task02_trial006_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 272,
+      "sha256": "70d2a6f4b8f1d0b3cd4cd389d056f17e174dacdc036b57ac1d8d2887e3b4e51d"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 7,
+      "success": true,
+      "video": "task02_trial007_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 227,
+      "sha256": "13c0d83e534567c4db78128072050e60b17ee2ef319eaa4e6d050904e0a6e6d9"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 8,
+      "success": true,
+      "video": "task02_trial008_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 250,
+      "sha256": "4f223ceebe3aba341ead3b736b3cf785e0677100456c9d8bfda9dd4cf437de5f"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 9,
+      "success": true,
+      "video": "task02_trial009_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 232,
+      "sha256": "730e6602d86970aa2e80ac778fb9ce200ab94f04622762f4f88d04fceb6f46a9"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 10,
+      "success": true,
+      "video": "task02_trial010_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 239,
+      "sha256": "1f011a927414be8c305311248b519d3895437f56a7ead56f34aec08f6dc6e31c"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 11,
+      "success": true,
+      "video": "task02_trial011_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 236,
+      "sha256": "d5bcece59f1cff47c185c77f0e9e73af9732759c707e0d20c2b42bfc35ae00d1"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 12,
+      "success": true,
+      "video": "task02_trial012_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 224,
+      "sha256": "e87cd089a779af9491238924790567b669f3bc6bb88e3e69d479e4a4f51e27f2"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 13,
+      "success": true,
+      "video": "task02_trial013_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 269,
+      "sha256": "08e44a32f5231434b74c7d670132c9ef1f3bac8495090f7e319e6408e46e680e"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 14,
+      "success": true,
+      "video": "task02_trial014_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 230,
+      "sha256": "6ee33e955fa07f01e000c5948aa051656cd266f08a6dd7409a1d93070ac7efee"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 15,
+      "success": true,
+      "video": "task02_trial015_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 223,
+      "sha256": "8ebab736eacf74387a92e05258e0d3282d4714afc66785a686a8425d0d8e1bd0"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 16,
+      "success": true,
+      "video": "task02_trial016_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 227,
+      "sha256": "9496ba7f7cc1cd792bcfeb39a2e27285c046186c7edbad49c0397b0fbdd11e50"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 17,
+      "success": true,
+      "video": "task02_trial017_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 246,
+      "sha256": "a80f52f40f60b0f73848a500bc0658b2b71b9e42a4260668aaba1edb482f1be4"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 18,
+      "success": true,
+      "video": "task02_trial018_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 271,
+      "sha256": "3094652383ff5b89747b4b46cc889fd0855a750afd80c6967dd6fa495b601618"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 19,
+      "success": true,
+      "video": "task02_trial019_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 237,
+      "sha256": "56a2659c7dd65c9d83aa300f7b4ec3c0a29195517a0c5d9f1c4a5912ae21e3fe"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 20,
+      "success": true,
+      "video": "task02_trial020_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 225,
+      "sha256": "b29da9cc67c6963bf489382bd2531a9ca4c52fb41d1eb79a9a53ae3a3d15d98e"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 21,
+      "success": true,
+      "video": "task02_trial021_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 247,
+      "sha256": "62bb4ad245b689b28b6b8f20c5b12cb071dcc21628908bc8398136ab0b6a2e35"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 22,
+      "success": true,
+      "video": "task02_trial022_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 215,
+      "sha256": "62f7b3039924f1f67561fe1e1eed9a2eb6bb6282d04b5f3a0a0e5d51ca3b2e1b"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 23,
+      "success": true,
+      "video": "task02_trial023_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 262,
+      "sha256": "c93b2ef91e0729887025a2ed2a3b1a50fadc2ab1b09622c6ff59ffebca26f640"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 24,
+      "success": true,
+      "video": "task02_trial024_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 252,
+      "sha256": "93833beb5ad0fa8414ff4c17c4853a40e4606a010dc88bcf8f444693730ecd69"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 25,
+      "success": true,
+      "video": "task02_trial025_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 407,
+      "sha256": "cf6940e2083be2891b943e7121492fdbe5cffc9418655b9acb42c5de6649eecd"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 26,
+      "success": true,
+      "video": "task02_trial026_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 313,
+      "sha256": "096d3e8503c0f6744df1983e73eb7d1099889690677da6619e20b98e1f45891b"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 27,
+      "success": true,
+      "video": "task02_trial027_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 228,
+      "sha256": "76549897832475662f73ab1fcbec4b3d38bde2fd478dce60d39e646d775471a6"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 28,
+      "success": true,
+      "video": "task02_trial028_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 237,
+      "sha256": "60d5ab3323df022360881735d65671bd5f5495ba8fee29b7bb5278817ffdd195"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 29,
+      "success": true,
+      "video": "task02_trial029_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 245,
+      "sha256": "45af5a5ffc01970ebc9ee2b6d765e271c93d73e527ac4d4b1a5fd7e01d3d38ea"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 30,
+      "success": true,
+      "video": "task02_trial030_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 255,
+      "sha256": "27bf43e7ec169f6caf291fb9124b842a3d9c48b90be28ecf60f71d4ae7eb30ac"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 31,
+      "success": true,
+      "video": "task02_trial031_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 221,
+      "sha256": "e89275587904bdfff6549a1287c3a6f7e508afe2f91801b5c756b1540d503ee0"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 32,
+      "success": true,
+      "video": "task02_trial032_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 241,
+      "sha256": "8a9e7538cc20a16385122028b47ed6f314b7e7d6c9ee9b27f015dea3cb022925"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 33,
+      "success": true,
+      "video": "task02_trial033_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 360,
+      "sha256": "736744d299555eed720960c70a2ff6788fe8cdfd0713c7bfd3a74dd95d35dabc"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 34,
+      "success": false,
+      "video": "task02_trial034_turn_on_the_stove_and_put_the_moka_pot_on_it_failure.mp4",
+      "frames": 520,
+      "sha256": "2e62caad0a482da4cf6f4105618a6bcb1cefcd9d0fb4647070a759785de6c823"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 35,
+      "success": true,
+      "video": "task02_trial035_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 272,
+      "sha256": "1a10c1edcdd86dac2f27031963f8892bf7670a02f2badc3ba3d7232a5e787144"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 36,
+      "success": true,
+      "video": "task02_trial036_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 215,
+      "sha256": "8416ec9cb8ee5d485dad808dfac38d285727a71dac4de30b65326641b91cf9c5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 37,
+      "success": true,
+      "video": "task02_trial037_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 236,
+      "sha256": "270824bbce076e53fc17022bac57d356adac84312804072a31eee3a61c100781"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 38,
+      "success": true,
+      "video": "task02_trial038_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 237,
+      "sha256": "fb80b306a7acd6f4f65667aa1a5801f85b5779db1047803511859427ea0d2ea5"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 39,
+      "success": true,
+      "video": "task02_trial039_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 230,
+      "sha256": "cb99417f0ef52cb9f9eb3d88e5f35f00a522c7fed12ce987b4bc10ea41fc89f8"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 40,
+      "success": true,
+      "video": "task02_trial040_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 246,
+      "sha256": "d232d5fe116e4ef0d984c691e87cc40f1f9d5a322f65cd8fbcf8c282820381e0"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 41,
+      "success": true,
+      "video": "task02_trial041_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 302,
+      "sha256": "49c76a5f2605f7a5d16b43c5f380cc66112735a3321108ddd321af37047ac863"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 42,
+      "success": true,
+      "video": "task02_trial042_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 255,
+      "sha256": "933c449c83efb881f36405cf8b32e6a2668b229756d5e61c148527673d8a453f"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 43,
+      "success": true,
+      "video": "task02_trial043_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 291,
+      "sha256": "53c984da6cd78730f6e87627e636f9d1eab3aa0882cf5f81940f5fbcf7b48ac8"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 44,
+      "success": true,
+      "video": "task02_trial044_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 245,
+      "sha256": "41e929ec8238590cfcf60b680fe60a76f9d39c726f00213d9c738a90e4d91d61"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 45,
+      "success": true,
+      "video": "task02_trial045_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 225,
+      "sha256": "67097b4f386acb6a03edcdbb4e60c89188b2c9007aa27f91f4ad798e2accc427"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 46,
+      "success": true,
+      "video": "task02_trial046_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 274,
+      "sha256": "464546677e1faa43e57e37e308b62b0e43a18f1a4ed589b11b336a680bcaf4cb"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 47,
+      "success": true,
+      "video": "task02_trial047_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 274,
+      "sha256": "b301dd20f7cc07ce84218ff9e15745930111e352185c153233de163a5256b651"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 48,
+      "success": true,
+      "video": "task02_trial048_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 278,
+      "sha256": "045112432653afe60a76df67c7601457b58210a720acf70b2b3ac872af22160d"
+    },
+    {
+      "task_id": 2,
+      "trial_id": 49,
+      "success": true,
+      "video": "task02_trial049_turn_on_the_stove_and_put_the_moka_pot_on_it_success.mp4",
+      "frames": 326,
+      "sha256": "63a18ca17f0683b7829e9a790ab85d10558c0c2368688732563689c89359e82e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 0,
+      "success": true,
+      "video": "task03_trial000_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 225,
+      "sha256": "8dfa2d8b61af90b8eab5e6aa8596c6bd29cf73af6e849998f63a9867a15539d5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 1,
+      "success": true,
+      "video": "task03_trial001_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 241,
+      "sha256": "1e2fd2a2895d382787c8c5cbc9e7f89ad043e140130c6cd592d36eda19fa83f9"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 2,
+      "success": false,
+      "video": "task03_trial002_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure.mp4",
+      "frames": 520,
+      "sha256": "4d5ed7ff60d8435fe23567168f78aa249e19adafca9ab4aa53523c3fe151b260"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 3,
+      "success": true,
+      "video": "task03_trial003_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 212,
+      "sha256": "e33640f58ee8def71240757a227653cd30b817726b744a5ca8839ef2c8a8439f"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 4,
+      "success": true,
+      "video": "task03_trial004_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 228,
+      "sha256": "719467e96e742268ffb3bdd5f236d5dc44413d8671b109527513af106a0ac28e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 5,
+      "success": true,
+      "video": "task03_trial005_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 218,
+      "sha256": "9f2679544033bbef68340a325d461d54909ac6eb26eb9952459b0277bd8c35c0"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 6,
+      "success": true,
+      "video": "task03_trial006_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 219,
+      "sha256": "d5f0e0d6cd57644fa2a8e731c0bc22872073b1412dfb767432335f5684b1173a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 7,
+      "success": true,
+      "video": "task03_trial007_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 227,
+      "sha256": "6f7605698b9aaa9bcfb669ab9bd47085813b47242ee10e00a493aebcf4bd7c1c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 8,
+      "success": true,
+      "video": "task03_trial008_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 247,
+      "sha256": "77e2d3167402bcd518354e9726406028cd6621b233cce4fcb7a3126b0d0870de"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 9,
+      "success": true,
+      "video": "task03_trial009_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 223,
+      "sha256": "a40a1a77a8f787d460d219e5b00a54d29cfbab5b059ead746d4ca7b9df26861f"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 10,
+      "success": true,
+      "video": "task03_trial010_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 232,
+      "sha256": "7a234409b647efcf2d75d602ec9656a94571757dc73696f94a6243fcda6b6914"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 11,
+      "success": true,
+      "video": "task03_trial011_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 237,
+      "sha256": "9143ca0ab40ff3c79356a874b55a41f25ca38ca541baa01195f5e172f4f85ef2"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 12,
+      "success": true,
+      "video": "task03_trial012_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 236,
+      "sha256": "9d65ee7b0a627dbb73bf3b63ea3f45bbb0679a77551614968a5d1afad2bb40f5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 13,
+      "success": false,
+      "video": "task03_trial013_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_failure.mp4",
+      "frames": 520,
+      "sha256": "00e82c7f6b080c7fd9e8374e2acb0d7a35c3854f69271741ea1f7c642641ef10"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 14,
+      "success": true,
+      "video": "task03_trial014_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 240,
+      "sha256": "c8bb596c1a27c193499be7349c04df06f40912b9af3538a6685e9598851db86c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 15,
+      "success": true,
+      "video": "task03_trial015_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 224,
+      "sha256": "1aed0237c1f64154c77ef684d42ff7f8d03ad5fc6f8b70ce81988ee3f4206265"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 16,
+      "success": true,
+      "video": "task03_trial016_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 231,
+      "sha256": "8ccebf6aee9f3a495821dbefac616a240b79b4844cbb7dfc503350d0127c336f"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 17,
+      "success": true,
+      "video": "task03_trial017_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 258,
+      "sha256": "4f3bbe929bee84c0c986bbd9a7ade9c8fb5a9a9c18429030b4b527d41b54b55a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 18,
+      "success": true,
+      "video": "task03_trial018_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 201,
+      "sha256": "5526ffa26a6cbf7c2dd44aae5e29bcc44f1a7722021e5dc3b1dd4b95da89b77c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 19,
+      "success": true,
+      "video": "task03_trial019_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 223,
+      "sha256": "00fb0e863ea78fedf7a663bbab32db0dd775544a5de390ed5e08cf5e04eb77f8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 20,
+      "success": true,
+      "video": "task03_trial020_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 218,
+      "sha256": "637fe22b9ff735dbcc55b80af575526b3fe499db4c5123a68f164bb8a1be888c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 21,
+      "success": true,
+      "video": "task03_trial021_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 202,
+      "sha256": "3687c4bc9e59050510e2145592bbb14d4bc8379d4daf5f55a2c1e2c1dffa75dd"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 22,
+      "success": true,
+      "video": "task03_trial022_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 218,
+      "sha256": "5333e539b1f6f0567d7a3c426e4fc38e81760b519e66dc212baab050e4e40ea1"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 23,
+      "success": true,
+      "video": "task03_trial023_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 201,
+      "sha256": "4eeb3a20e8c51743d3268bec52cbe3fc5f7016046093a4745273c25e742ae2cd"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 24,
+      "success": true,
+      "video": "task03_trial024_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 216,
+      "sha256": "8079b9ebaf6be94c9f77acebb20ec6e439ee1f7842ae72343b99109350a8bc6e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 25,
+      "success": true,
+      "video": "task03_trial025_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 205,
+      "sha256": "b2c7f7c2c177c954afaa18a9feeb84e6fe9e33f3b3b647392ea65ff6e540ebb6"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 26,
+      "success": true,
+      "video": "task03_trial026_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 363,
+      "sha256": "35b43e1cc1e98317e2d46dadbdb2467150224db23f5dc590a5d50cf1c6e06866"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 27,
+      "success": true,
+      "video": "task03_trial027_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 281,
+      "sha256": "7839def741e26b78d00e25da0e77321403a0863af31267729d141b7b4d753d12"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 28,
+      "success": true,
+      "video": "task03_trial028_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 210,
+      "sha256": "d476360a7487733bdc23624671d1c8ae02eba292882f78d930695d02d6474c60"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 29,
+      "success": true,
+      "video": "task03_trial029_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 226,
+      "sha256": "39290de0fb111fb036fe78883d61dcde540d8b693cb44583a15e51b62128e766"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 30,
+      "success": true,
+      "video": "task03_trial030_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 243,
+      "sha256": "d913a7f25ff56c0f7539f9f29c25c82a0e41fe288b5e0dd8a0219ced14ef1da1"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 31,
+      "success": true,
+      "video": "task03_trial031_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 356,
+      "sha256": "12b590f03cf56aec1b59db4c01c1d304cac03341ae69e4b47d050ad181d1690a"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 32,
+      "success": true,
+      "video": "task03_trial032_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 222,
+      "sha256": "1cf8b9ae251309c66abadb121917a43545de05ad6ea8f8d2b97c889fd17367a8"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 33,
+      "success": true,
+      "video": "task03_trial033_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 222,
+      "sha256": "29f40f309a8a8e069c91b8a79399e7a16e61868061a94a8212671e22f00bb199"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 34,
+      "success": true,
+      "video": "task03_trial034_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 218,
+      "sha256": "cdc0429aa5404d0bc07275e8ad6e7d44d5d529dde254011cd773ed72cad5555b"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 35,
+      "success": true,
+      "video": "task03_trial035_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 217,
+      "sha256": "2f313a54d2a773751c6dace9c0e321d5d053977de047f6f5caf7f2649dd2c339"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 36,
+      "success": true,
+      "video": "task03_trial036_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 219,
+      "sha256": "15be54df617b9cc5d4056c766dc78c53efd7b6bb5a959123513a88433d7501f5"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 37,
+      "success": true,
+      "video": "task03_trial037_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 216,
+      "sha256": "d9966985acb19c2234de1a46accbfa66ae0bd2e03b2412c7a88d3e8eec60a579"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 38,
+      "success": true,
+      "video": "task03_trial038_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 200,
+      "sha256": "ebae942390a73d80966ebc0df7659a0fb226f90be0dc86680cd732dcc74b140e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 39,
+      "success": true,
+      "video": "task03_trial039_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 209,
+      "sha256": "0cf18c0a2fe8b3b6289d7ee3f07a262f7362602bd9cc5475c8bd3fbf70e09fa1"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 40,
+      "success": true,
+      "video": "task03_trial040_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 212,
+      "sha256": "147164f51b1b0a2d86fcaa9396689f38672284dca272623491f337a1720e8048"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 41,
+      "success": true,
+      "video": "task03_trial041_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 214,
+      "sha256": "7805eac63b74d3f4019137958101bc493a33ce27d716e2756833a1854627617f"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 42,
+      "success": true,
+      "video": "task03_trial042_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 230,
+      "sha256": "25a79595b144643777944f72ff6a3387dccf47dd4d01ea95861fa255b7ecd7ce"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 43,
+      "success": true,
+      "video": "task03_trial043_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 230,
+      "sha256": "93b13afd2a428999c69dc598e6d6c18bebfab716ccf7630b403bc601c4e15444"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 44,
+      "success": true,
+      "video": "task03_trial044_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 216,
+      "sha256": "fb6c258cc6509f0ed84d59b2ae9ea497557ed0c5ed1128d8936a9e51173dc10b"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 45,
+      "success": true,
+      "video": "task03_trial045_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 204,
+      "sha256": "26bfe0a4e1a98212bc7f2c153099e14ede340c86acfa057b6f1f4fb72ff4db60"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 46,
+      "success": true,
+      "video": "task03_trial046_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 239,
+      "sha256": "98c701bd4d9142f9df3260e62524f1282fae182fe98223ab093b5fc6c2b2ba87"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 47,
+      "success": true,
+      "video": "task03_trial047_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 251,
+      "sha256": "7577a1f1ce9b34abc87211029cdf33f88b5043ea3fa12fef3ca33541ee3b984e"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 48,
+      "success": true,
+      "video": "task03_trial048_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 210,
+      "sha256": "235ca9efa9babcc1b76f7fb54692aef24fe23200069a8d70b443f98cdd9c079c"
+    },
+    {
+      "task_id": 3,
+      "trial_id": 49,
+      "success": true,
+      "video": "task03_trial049_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_success.mp4",
+      "frames": 214,
+      "sha256": "6ad2ae27e8ca21f8d109b13d9ef03cd946f130eadce72ba37cb315b5aa312cd3"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 0,
+      "success": true,
+      "video": "task04_trial000_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 278,
+      "sha256": "30041738b409fbc469fca148904b83a9ff4a11ddb23d53f115a15625e61054fd"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 1,
+      "success": true,
+      "video": "task04_trial001_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 231,
+      "sha256": "cb076ad2212c0db7a8bb7727172c7c20b35ffa425571dea4608938ba6e32602a"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 2,
+      "success": true,
+      "video": "task04_trial002_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 266,
+      "sha256": "fe732786ff558af0e40af96a7f0a7d95e8c693f583f67c654c63cd8d62ce056a"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 3,
+      "success": true,
+      "video": "task04_trial003_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 219,
+      "sha256": "0304f8f1af2a10d4353ffadc2b49280244130f7953b8c60789f2fe976489fa85"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 4,
+      "success": true,
+      "video": "task04_trial004_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 266,
+      "sha256": "03a66e6850439bc91c2ac11f421105fc3bf85207913cb32c5418175dc1f63554"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 5,
+      "success": true,
+      "video": "task04_trial005_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 227,
+      "sha256": "d7c818f6ccf568ba07aca6c971524765eacc741b4bb2c5e4858322f7a311b602"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 6,
+      "success": true,
+      "video": "task04_trial006_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 294,
+      "sha256": "456355e8c598a8d40fe00131648f09140f63cbd48c819bb7145576294fd80d2c"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 7,
+      "success": true,
+      "video": "task04_trial007_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 238,
+      "sha256": "3cbba72bde3da3741088eddf9ecb1b8779382a0820b27d459e4522a2b16d0ac5"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 8,
+      "success": true,
+      "video": "task04_trial008_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 215,
+      "sha256": "add212b3919b08d5ec7e95cede3858d0c5c90621136da4668b9237d2b6243ddd"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 9,
+      "success": true,
+      "video": "task04_trial009_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 216,
+      "sha256": "5fff78e8cb6824c7a9e5b2f25c29205347c476b4d8ba29b089fb20f0fa8ca2a6"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 10,
+      "success": true,
+      "video": "task04_trial010_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 243,
+      "sha256": "3b09989050e734b9aa513eb896b7de22cca14415c638c4a743bd5c445b9c03d5"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 11,
+      "success": true,
+      "video": "task04_trial011_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 235,
+      "sha256": "fa848715c88f511e7d97aff2600e23c841321c3a4fbe94dee152c199b994feb5"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 12,
+      "success": true,
+      "video": "task04_trial012_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 233,
+      "sha256": "50e9e78b593af00423deeba91688b00e7dadfb6de7f6fe7a88d6b5716673cf60"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 13,
+      "success": true,
+      "video": "task04_trial013_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 231,
+      "sha256": "c951b632dd8d0a51900da1a1c442efe61c1bdd3ec43e173bd438bfe009f23f7b"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 14,
+      "success": true,
+      "video": "task04_trial014_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 240,
+      "sha256": "b545e77e9ad3729cad3b040c8241f03833fe9850c28c6ff6e72613350c6d3c19"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 15,
+      "success": true,
+      "video": "task04_trial015_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 234,
+      "sha256": "ad3b7feec5dfc26b6571d9ca72932d6602e0596fab5c4084791839c82dd043c7"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 16,
+      "success": true,
+      "video": "task04_trial016_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 240,
+      "sha256": "c9f5ab4c0e207c4b4d26e9e33c80289d6f7940ddadcbc592e21784d7bedd3ddc"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 17,
+      "success": true,
+      "video": "task04_trial017_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 235,
+      "sha256": "2809469df6231cd572a0bc879e39fcce89dede80d3d4f26ea8ec42758315daeb"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 18,
+      "success": true,
+      "video": "task04_trial018_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 239,
+      "sha256": "02ccd3062b31f41f0d7d12c4891c6e3404e9760429302b846d1965d44c63f5a3"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 19,
+      "success": true,
+      "video": "task04_trial019_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 255,
+      "sha256": "224e90d731c2c41cfafe5aa0adc20776d9cc102af1ded1996bf5cf22922b6e0a"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 20,
+      "success": true,
+      "video": "task04_trial020_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 224,
+      "sha256": "b61b2a1378006a4e599525e20ab19976631208e34951be9cd4d5affb73f4e58f"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 21,
+      "success": true,
+      "video": "task04_trial021_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 214,
+      "sha256": "3b30f89cf4b13ffbab3ac0abb2e795b918453c4ac6a88e40cc8218e33fce471d"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 22,
+      "success": true,
+      "video": "task04_trial022_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 217,
+      "sha256": "0acf6f0955b13cd10750fc054e3af3179a63148a2ca22872b36575405b8c27f4"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 23,
+      "success": true,
+      "video": "task04_trial023_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 261,
+      "sha256": "7299bfb636cef5342fcfed03777504312b58e04d9cebf554bc29168805033cff"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 24,
+      "success": true,
+      "video": "task04_trial024_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 241,
+      "sha256": "1a108a258759c51ab7970f87384bbb5884d4d0af79f42a83f7205359170091be"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 25,
+      "success": true,
+      "video": "task04_trial025_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 226,
+      "sha256": "2eb0b50c1bf4be6bbd9b025b01346f414d67d159e31c04ae74c4a814a1ec7125"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 26,
+      "success": true,
+      "video": "task04_trial026_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 235,
+      "sha256": "c6e33d0a2eda227d628daad2a22f3b7de02c2f85ca6199439bc649065b51b0bf"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 27,
+      "success": true,
+      "video": "task04_trial027_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 264,
+      "sha256": "3de2168c9fa009132eb96bc3b185b1c0dd876a7237c6aa8402e3bd8a55404a30"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 28,
+      "success": true,
+      "video": "task04_trial028_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 255,
+      "sha256": "2b4fcf6a7b8bb866df89bb103c085a58b33d424e2b8c158bd19eed0d1d0c28f4"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 29,
+      "success": true,
+      "video": "task04_trial029_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 238,
+      "sha256": "7fa5e41cfe3fac86e4eeef31ae92f904492575701079fd93369cbec1d58a6afc"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 30,
+      "success": true,
+      "video": "task04_trial030_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 237,
+      "sha256": "b6c51e8a6a677892cf0a8de3eb8c394c485980020bdb97a7dafdeda117feef75"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 31,
+      "success": true,
+      "video": "task04_trial031_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 238,
+      "sha256": "408949630e59aca7f17a4d8c2a1b5dad39a9e1696b41d3c6222b4cf8514004d7"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 32,
+      "success": true,
+      "video": "task04_trial032_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 225,
+      "sha256": "d91e1e67df5ea2c2a7df2c618a7051c60675a5658e621cbb0859482609aa8412"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 33,
+      "success": true,
+      "video": "task04_trial033_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 235,
+      "sha256": "7a5724c9eb5dafb4c3b9c08bea28aa650aa66c0a829768ca5a260a4369494368"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 34,
+      "success": true,
+      "video": "task04_trial034_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 241,
+      "sha256": "f98ffb9202f6439140689df9a1cc0569b58f5f5323fd3761f5eeb79a8a92d114"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 35,
+      "success": true,
+      "video": "task04_trial035_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 257,
+      "sha256": "f5d6f23f9614976a480643537cce003b84d178bd55aac2a794b27e230c1d3b41"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 36,
+      "success": true,
+      "video": "task04_trial036_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 232,
+      "sha256": "5b847a54d2f250f48314f98d5e889c350a7e29fbb462d472ab306af88c059d56"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 37,
+      "success": true,
+      "video": "task04_trial037_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 243,
+      "sha256": "f854f65c1aec7b2b27893caf6c22c4e587ffdab5342f3feb2941fb4f0e46fd2f"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 38,
+      "success": true,
+      "video": "task04_trial038_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 233,
+      "sha256": "137cf184f2e332437aef6dc08956d36c1e654e6fb835e39047142f34fe274719"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 39,
+      "success": true,
+      "video": "task04_trial039_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 211,
+      "sha256": "f04e2c142c3c171f63906a463e2d76a9d509c0655e1ae2e1a69c5b9c802d0be6"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 40,
+      "success": true,
+      "video": "task04_trial040_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 223,
+      "sha256": "35cef1ddc16481c207010a38c3be8eab63128de1b468e2edeec27c7c8b4188a1"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 41,
+      "success": true,
+      "video": "task04_trial041_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 228,
+      "sha256": "252bbe4a12cb334396994f8a0da60b0cbd2e65b9c9068e71d3fa171e950d6419"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 42,
+      "success": true,
+      "video": "task04_trial042_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 238,
+      "sha256": "2343fc9204124a010a858060c7137adb2040a26fe328c00e151967df15307cfa"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 43,
+      "success": true,
+      "video": "task04_trial043_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 235,
+      "sha256": "e270817ef303f5c1b9eb55a45819266fcf93f7f9fc7efc42ad26384c8dddc29f"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 44,
+      "success": false,
+      "video": "task04_trial044_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "d8e2e8477048be8c411ca16f2c18070ffdc42aa50fdd68dc1067e0f7dd2f56cd"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 45,
+      "success": true,
+      "video": "task04_trial045_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 228,
+      "sha256": "3968f4343f866a36f7fcf1380f089797aa906aef8026bc15858dbd5907872c34"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 46,
+      "success": true,
+      "video": "task04_trial046_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 235,
+      "sha256": "976f3101fa0e6ea33d75b01ee034c698f37cf2f247026563ef5b3635615e73ab"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 47,
+      "success": true,
+      "video": "task04_trial047_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 258,
+      "sha256": "bf9885fbf920840626e4b2cfb91d19bad65c3d0a85407adc1619bb2a3359c850"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 48,
+      "success": true,
+      "video": "task04_trial048_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 225,
+      "sha256": "134a6f6f5fe72638f482caecd5458d9c89fd48c9483e35171a5fdff4d5fac202"
+    },
+    {
+      "task_id": 4,
+      "trial_id": 49,
+      "success": true,
+      "video": "task04_trial049_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_success.mp4",
+      "frames": 233,
+      "sha256": "9a593395916006bea14bff49cef7118bf6c69022227028295240432e3b6b14df"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 0,
+      "success": true,
+      "video": "task05_trial000_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 186,
+      "sha256": "0648e9864f938834ae5ab6f9bbd0f6e0bb20decfd20abff548cb5951bd0cf193"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 1,
+      "success": true,
+      "video": "task05_trial001_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 155,
+      "sha256": "331804ab948fcfc40ff01be74cdeda7d2ec6d3c894a4e3bacaa3634f1da8fdc6"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 2,
+      "success": true,
+      "video": "task05_trial002_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 149,
+      "sha256": "327a67cbec7cd90f25067e579e87bb39832333d984c68ad17770a6d2ed113290"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 3,
+      "success": true,
+      "video": "task05_trial003_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 164,
+      "sha256": "3d4b9c0c7f4dfd0741f971c73620508e25dc0b94866f5eb7c1a0c9e13919630c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 4,
+      "success": true,
+      "video": "task05_trial004_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 168,
+      "sha256": "d8ec3a27a4b1eb5d369a94a236b7d66379c9e35672c0400ad5cd5bebf6ec8608"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 5,
+      "success": true,
+      "video": "task05_trial005_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 166,
+      "sha256": "8ce10372efca2635bac95c14756b497fe604f7ab62919a3606af830f65c0bd4c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 6,
+      "success": true,
+      "video": "task05_trial006_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 177,
+      "sha256": "1d9ae26281da73f925f16de367c6b25991575774328c155290372e3d9d883011"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 7,
+      "success": true,
+      "video": "task05_trial007_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 174,
+      "sha256": "9d160922c403425fa87804973e07278f78025c8c9e15e36a9cadc477b0a9bdb0"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 8,
+      "success": true,
+      "video": "task05_trial008_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 144,
+      "sha256": "758a2fad0e0cc546199df7701d422a4ae93447b30ff26ce4472e0ab69aeb96d7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 9,
+      "success": true,
+      "video": "task05_trial009_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 171,
+      "sha256": "ca52dfaaa6ef6c0fc2de5c31ff07a9c09b92f6f7a347ac676784a39a9eef8b56"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 10,
+      "success": true,
+      "video": "task05_trial010_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 182,
+      "sha256": "99be836e8acda911e522f450807c9046b0b2c01bdc09f2ac636ad3cc90f6cd94"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 11,
+      "success": true,
+      "video": "task05_trial011_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 170,
+      "sha256": "a21201ceb803a3e94dcbebab93900fb52a1462c8a5f9cc9802301c9872eab3d2"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 12,
+      "success": true,
+      "video": "task05_trial012_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 160,
+      "sha256": "2770ddf65790236549416abf9028600debf5c323ebbe046216c4b18403aeffa6"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 13,
+      "success": true,
+      "video": "task05_trial013_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 167,
+      "sha256": "b51f0dfcf87eb0c3b57b6b0ff34a12afa56b361c6315187341257f7d117d71a8"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 14,
+      "success": true,
+      "video": "task05_trial014_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 177,
+      "sha256": "39d82c30e11bc72ebe7c657f2c6aece63b726b1facf9efe7c3bb672f55b0e9b6"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 15,
+      "success": true,
+      "video": "task05_trial015_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 172,
+      "sha256": "b8f6b0f8d7a5b05aa867c4633efe122b28ae2ed7aeb0f509baa6f43ac4d0d8d9"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 16,
+      "success": true,
+      "video": "task05_trial016_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 171,
+      "sha256": "bb5f7e1a636092db254c0c16fff0d6e4ea8aa201e8b3c6f0e5f3b4fe1a017bfd"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 17,
+      "success": true,
+      "video": "task05_trial017_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 192,
+      "sha256": "3ba7bbdf21d1c8ced4a81bd6eae5d873d9b1f21bbdca88b3df746283a5cea063"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 18,
+      "success": true,
+      "video": "task05_trial018_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 173,
+      "sha256": "83fe6f4f938576aedc328af50d9dc6aa8cbfcf390d4b868d4ef91e0a3a8b1fcf"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 19,
+      "success": true,
+      "video": "task05_trial019_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 251,
+      "sha256": "474727758037d879e30decaae6493ff9d7a92966bcef52960ba429cb281c91b7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 20,
+      "success": true,
+      "video": "task05_trial020_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 204,
+      "sha256": "48733098617a24055eef8979fa6bc6dd5127c4e131cf1818eea8f166b0c8e1dc"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 21,
+      "success": true,
+      "video": "task05_trial021_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 168,
+      "sha256": "ab4664056faf7fbf0fa360a386140ef0b06844e9504fc240f1861f06ef67011d"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 22,
+      "success": true,
+      "video": "task05_trial022_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 156,
+      "sha256": "c7621c84a63cd6428ab53d3b4859d0c7bdf9355fa37573bcd2980100511a3ce2"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 23,
+      "success": true,
+      "video": "task05_trial023_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 173,
+      "sha256": "be9a86f636bb67982bd082f61a7e1e2031aa1b937a19432e28d0a86e4bc90075"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 24,
+      "success": true,
+      "video": "task05_trial024_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 168,
+      "sha256": "14e44cc21ddb5d2cf5a01d210e09d6e22eff5c7d2ee586329288d496366d4f24"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 25,
+      "success": true,
+      "video": "task05_trial025_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 352,
+      "sha256": "cff9e169019e977c80282bbf28ac92c87629801cb060172d6daab905012cba5f"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 26,
+      "success": true,
+      "video": "task05_trial026_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 188,
+      "sha256": "6cb74e1e700720301fc8e899b31f9a1e80bbd10ab2fb9a4354cc67abd3286cdc"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 27,
+      "success": true,
+      "video": "task05_trial027_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 254,
+      "sha256": "cf2456283a9b2bd34297f273cec1d80fbd033f1691f55da195e0eb603b4b7895"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 28,
+      "success": true,
+      "video": "task05_trial028_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 199,
+      "sha256": "0a39357607ccd0e1207af594798adce6c44423bd269b2dff6c03bba01ad9e50c"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 29,
+      "success": true,
+      "video": "task05_trial029_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 169,
+      "sha256": "ac3629f91d7306bb9951196d3da432f62a52ab8129f546689cbef829b01889f7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 30,
+      "success": false,
+      "video": "task05_trial030_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "frames": 520,
+      "sha256": "0f433a6af6bf7447aaab88f58f36d569114c2319904f3e0c6e3288c67c74a3c4"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 31,
+      "success": true,
+      "video": "task05_trial031_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 249,
+      "sha256": "7549ddef483247307ed17fb04d4cb560239c64a967171bf444c1be0715e9a9e3"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 32,
+      "success": true,
+      "video": "task05_trial032_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 181,
+      "sha256": "ef756da308966718b8f413955c31a9ca714f8ab06dcc4e4178929788e845b8ab"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 33,
+      "success": true,
+      "video": "task05_trial033_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 154,
+      "sha256": "11113425438f62f2ce54001cd5d0454fcc3e31018723d97e138a94fc47b4ff3e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 34,
+      "success": true,
+      "video": "task05_trial034_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 183,
+      "sha256": "2686a3d74f051b79c3aa772743a9f83d38bd27664dab45755853e9ef4334933e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 35,
+      "success": true,
+      "video": "task05_trial035_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 345,
+      "sha256": "55440647e9625c199edfbb71774de9981a33c9bd84bc295a8075481aec6c3204"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 36,
+      "success": true,
+      "video": "task05_trial036_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 185,
+      "sha256": "623c3b256bfdcc92705b945b1cb45e7c9aacb78304018e53404db6ce235d3874"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 37,
+      "success": true,
+      "video": "task05_trial037_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 175,
+      "sha256": "a679cb1c895e55c1d4c2b367c67f487af2b78846455d440b01860907409df571"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 38,
+      "success": true,
+      "video": "task05_trial038_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 164,
+      "sha256": "431fde3db914166b2c53dd785f6b69b2d5b32aaf4aad6130e91e1214f080bf38"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 39,
+      "success": true,
+      "video": "task05_trial039_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 166,
+      "sha256": "7c56369d09b0b0fbb20091cb63b539d228cbf1dd4088521b5367a4f7efe0364b"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 40,
+      "success": true,
+      "video": "task05_trial040_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 169,
+      "sha256": "aa0f1d9561982a1cab8bb89d85461f5f02a18d141d5b1c1d8cb0b1d43640b344"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 41,
+      "success": true,
+      "video": "task05_trial041_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 179,
+      "sha256": "ecdd8df07b605e7a983bc93aec01dacec98b0bacf22c0a5593db097bf774a9bd"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 42,
+      "success": true,
+      "video": "task05_trial042_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 156,
+      "sha256": "5a555e80b31299cc0a675a7d65208373b7f7b3ce13c6253fa92909e85ce419b7"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 43,
+      "success": true,
+      "video": "task05_trial043_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 166,
+      "sha256": "da0f510160d86826ff4b0bc9b4edb825fca9d03cc8215fd504aefc8f5bbc4073"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 44,
+      "success": true,
+      "video": "task05_trial044_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 193,
+      "sha256": "21f919cab94f8870c197c5489678cc49f1f1e71a57b0da6353b200edf66b822e"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 45,
+      "success": true,
+      "video": "task05_trial045_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 239,
+      "sha256": "82dbc6db0f2697df1e3fd5618ded5079dc0872b024611085a5133920cd61f606"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 46,
+      "success": false,
+      "video": "task05_trial046_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_failure.mp4",
+      "frames": 520,
+      "sha256": "56cbfd3e2c4282c14b28bb193ce0e26638621a9b4a52b0c05f7075e24a68e752"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 47,
+      "success": true,
+      "video": "task05_trial047_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 183,
+      "sha256": "158b6e53bbd25063f064c4b199ee70a45a123eea0ff832f0fe03ca49290ee3f5"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 48,
+      "success": true,
+      "video": "task05_trial048_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 172,
+      "sha256": "27216840f6df12878aa4361f0c114c07765c8d503717fa3eac372d1f5d2174aa"
+    },
+    {
+      "task_id": 5,
+      "trial_id": 49,
+      "success": true,
+      "video": "task05_trial049_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_success.mp4",
+      "frames": 179,
+      "sha256": "c84eb6b6cef7a282a98d1a12b5cd199046a94399a73d1a90acf489030d5aed3a"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 0,
+      "success": true,
+      "video": "task06_trial000_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 211,
+      "sha256": "11c6b2f02f2d84d751991522dcd6e0a942db94ec4cab95dd887fcdee05263811"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 1,
+      "success": true,
+      "video": "task06_trial001_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 227,
+      "sha256": "229f9e244bb286c695adc3c05a61b8edfd4a5aea2ec28810c1d4b9d27001e85a"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 2,
+      "success": true,
+      "video": "task06_trial002_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 228,
+      "sha256": "92f8e7210a9f80de5eff133fee71a69c90b766caf6ff5fe00fc26ea3f8d2a894"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 3,
+      "success": true,
+      "video": "task06_trial003_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 200,
+      "sha256": "34faff9ebf0429f42639bd63b44e31f00111dd320799e48ec928a7040e09bab7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 4,
+      "success": true,
+      "video": "task06_trial004_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 220,
+      "sha256": "ac40f731b7e760244ca2d7ad26c3f3dd372367c26be89cfcdcf8254388c8d61d"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 5,
+      "success": true,
+      "video": "task06_trial005_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 232,
+      "sha256": "f25ffc98e12c0a5602ed1a87bf4d0d2e86928af27e2f52be97c83ba014760395"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 6,
+      "success": true,
+      "video": "task06_trial006_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 226,
+      "sha256": "ba5195be2239a031f08b3aa786c577244cb93042cc2bab7c44f7186ebd1fd615"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 7,
+      "success": true,
+      "video": "task06_trial007_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 202,
+      "sha256": "4da39b4d4f01b8bbb7d1baff1ad169801818f6e9bbf3c914848961195ffd7c02"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 8,
+      "success": true,
+      "video": "task06_trial008_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 208,
+      "sha256": "bf49e99b16c4a7bee5d5b63b73a64c4d20cbe5526224a918b72929273965554b"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 9,
+      "success": true,
+      "video": "task06_trial009_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 232,
+      "sha256": "73a9d432063458b0cd7fef1a4e1b93e995a063d2ba05ed830fdd82b8d442a72d"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 10,
+      "success": true,
+      "video": "task06_trial010_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 222,
+      "sha256": "2a8705096834420f16ed7c6ef986a14725efbf8cf9a6b96ff3ce7a8575dd8419"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 11,
+      "success": true,
+      "video": "task06_trial011_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 206,
+      "sha256": "faf42e8c02227d77b035a1954a5a068e88e6401da356ac06f55d833f6e4783b0"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 12,
+      "success": true,
+      "video": "task06_trial012_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 307,
+      "sha256": "9cae80071d7534cd4c23f384e6aa57fa89d7d2d4508b3581dfc25fe8935c43dc"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 13,
+      "success": true,
+      "video": "task06_trial013_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 209,
+      "sha256": "5cd1e1db181e7e52ceb18986ace01ad5b1dfbc249960cdf80f706dcf680477cb"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 14,
+      "success": true,
+      "video": "task06_trial014_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 221,
+      "sha256": "64c65c0aea06c644c50abed833e4db499b2ff2a8808e19e172ec2982bb649cdd"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 15,
+      "success": true,
+      "video": "task06_trial015_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 214,
+      "sha256": "242aa48464356354cbc885332f7e7c379888c21262a9b9b91af072576ff5de49"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 16,
+      "success": true,
+      "video": "task06_trial016_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 440,
+      "sha256": "e9e256748aa8b6d97892dbb49da8a61c1c5ff2b1cb16f2eeaa3fe969b62f7e59"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 17,
+      "success": true,
+      "video": "task06_trial017_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 219,
+      "sha256": "631461371d3e248fff5742701fc1718feaa8d8e1ff4ffb44183f054675c7af5b"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 18,
+      "success": true,
+      "video": "task06_trial018_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 264,
+      "sha256": "8ab3d9dc052acd738142b6c194fc210f999d010ccfb8993110e4aac089dcd425"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 19,
+      "success": true,
+      "video": "task06_trial019_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 218,
+      "sha256": "471e182907d0b82fb666b9bd51970278432e9f1ed3534dff3a1749e8f6e83a00"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 20,
+      "success": true,
+      "video": "task06_trial020_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 209,
+      "sha256": "39b28eb71064969c90385ca52018c984e40809f2f9e9a155086db1e8c172263e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 21,
+      "success": true,
+      "video": "task06_trial021_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 211,
+      "sha256": "6489bf96b06eeecc991d11ae3c0f3076467280b5096640b83de38448c6729e2e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 22,
+      "success": true,
+      "video": "task06_trial022_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 205,
+      "sha256": "d0868e18fd2d968bbd9d5277f7f5b458e948ea57b9c9d6d81978097e33331172"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 23,
+      "success": false,
+      "video": "task06_trial023_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "00448bc8b3e166e907894b87ef7e91cc2b638403ce2f2eae4d53e31cfe9d695f"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 24,
+      "success": true,
+      "video": "task06_trial024_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 220,
+      "sha256": "8cf52d0cab5e9a4dc6a880dd87c8b7979303b9f7840bdfdc37a9c518630399df"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 25,
+      "success": true,
+      "video": "task06_trial025_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 246,
+      "sha256": "557c362aee49c6417bae8a124a29281015811de21eb6bf7dc850373904ee2eb8"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 26,
+      "success": true,
+      "video": "task06_trial026_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 212,
+      "sha256": "201c2883726bfb873cd37bb3cd07b31b9919bc22f90eefeee53cd48187fcebc0"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 27,
+      "success": false,
+      "video": "task06_trial027_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "cd0e61272417691163398e953e01aa837b7d0f7eee2d850ef3fc8f32a2174d14"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 28,
+      "success": true,
+      "video": "task06_trial028_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 206,
+      "sha256": "8f67daea471aaf841dbd3b1ae913629326037e0c429e49b2841fcbbcfad251c5"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 29,
+      "success": true,
+      "video": "task06_trial029_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 203,
+      "sha256": "79aebaa6cb92471847b413994fb2822081afa3ce1538883336f6cea9a7d46c47"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 30,
+      "success": false,
+      "video": "task06_trial030_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "fa40eb5d386513f3d41cbaa3bf76a1d3eb21b65990e271ea116a6d153796208b"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 31,
+      "success": true,
+      "video": "task06_trial031_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 211,
+      "sha256": "afb9facacc67ef1555d7b7952de151c002410e3add90c99fe61b88217a9ad193"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 32,
+      "success": true,
+      "video": "task06_trial032_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 198,
+      "sha256": "4eadc1b2dac0ccb82eed20427e2d26ddcf57d34bca59aec5258b6fa01a4680c0"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 33,
+      "success": false,
+      "video": "task06_trial033_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "1ccb6c66ca02db3f95efb227a2a6ddc936cfb69dcf8e12cee535d38fc525dbfe"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 34,
+      "success": false,
+      "video": "task06_trial034_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "d50b4da3a0d363d1305f1b15ff49963bf0bddeaf8ac9aa36a0017ce9c06b9135"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 35,
+      "success": true,
+      "video": "task06_trial035_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 249,
+      "sha256": "a322bc63d7ca1eac63f02012e9289f71e8d32a173b918456d06a689bd7322eb6"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 36,
+      "success": false,
+      "video": "task06_trial036_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_failure.mp4",
+      "frames": 520,
+      "sha256": "41d2b1bab6832a97d036caae856ed0897e4f56588cd987d451bc839b00dd3dbd"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 37,
+      "success": true,
+      "video": "task06_trial037_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 220,
+      "sha256": "3b4db2fc3f5cd512ab24d9bf4dfcbaf1f823f9b543c82d27c6fefe577e54285a"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 38,
+      "success": true,
+      "video": "task06_trial038_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 232,
+      "sha256": "514eea031fae2a9822d80d98449ec4b15f97f2f1671bcbbb3e64eabb2e6bf3dc"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 39,
+      "success": true,
+      "video": "task06_trial039_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 216,
+      "sha256": "7e55791c99d2b18a971dd2b5ecf866c19299eff923462856d7b0787ee733f930"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 40,
+      "success": true,
+      "video": "task06_trial040_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 229,
+      "sha256": "0d28b5baecfd548d5b5ce41bbab00caa9bc7dddf15367bd0b408ff24500a2700"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 41,
+      "success": true,
+      "video": "task06_trial041_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 216,
+      "sha256": "053b14b15d4b584ae66b77a374547b88e766eb6c9a6398de47b3cb27de5c22b7"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 42,
+      "success": true,
+      "video": "task06_trial042_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 222,
+      "sha256": "17160e14d5cd7f28fa1ceebdfabff4f89949c9ea39e295328881c58f40df768e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 43,
+      "success": true,
+      "video": "task06_trial043_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 200,
+      "sha256": "772e2007bf60db6c89e89abbcf3024c25a7efe77d490dccc2905e426b99e2e98"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 44,
+      "success": true,
+      "video": "task06_trial044_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 231,
+      "sha256": "f44a6e85dfdb280da50cc9e97859ae45648107ec80a5a9524dffaacf3016f0e4"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 45,
+      "success": true,
+      "video": "task06_trial045_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 232,
+      "sha256": "cf4a29281673d60e2783219ca28c27f7f79d06de2011e61a635fc41a84063c45"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 46,
+      "success": true,
+      "video": "task06_trial046_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 236,
+      "sha256": "6b30569e41b5828a627a91fe8700f67cdd228117861298034551d9f6eda7cd90"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 47,
+      "success": true,
+      "video": "task06_trial047_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 222,
+      "sha256": "724a95f339e0e5e8fa69fa066c655eb43bbf6b2c499e544b9fbdce6ba553e21e"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 48,
+      "success": true,
+      "video": "task06_trial048_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 217,
+      "sha256": "ee4544b6f0853f45b3bde7185ef30f1ca0fcbb11dc872478974b96b8f5267abe"
+    },
+    {
+      "task_id": 6,
+      "trial_id": 49,
+      "success": true,
+      "video": "task06_trial049_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_success.mp4",
+      "frames": 202,
+      "sha256": "a1ce0672a2fb83cba70f20ba92f0e736a259d4ad2e8fd1d50bb3eb15c3b5ae2e"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 0,
+      "success": true,
+      "video": "task07_trial000_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 235,
+      "sha256": "ade86c47d9f223be4ce7defacc287ba7b0a04ca58be762ff8b3f08a029627dfd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 1,
+      "success": true,
+      "video": "task07_trial001_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 258,
+      "sha256": "b7bb3e631ffdad2933cc0d9d42058e7e7cf4fe9e145f605487e5082635e89cdd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 2,
+      "success": true,
+      "video": "task07_trial002_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 260,
+      "sha256": "32e8e3b806e8a022fd0e9fc54d1f1dace70c9aec9339fa604d29f9041c466f96"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 3,
+      "success": true,
+      "video": "task07_trial003_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 263,
+      "sha256": "fc2d840761c1feb67c6d648308ab5a99cbf322961a0b06014ea79e8ba43001a1"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 4,
+      "success": true,
+      "video": "task07_trial004_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 464,
+      "sha256": "1877ea1cbd6d8f746e547b7bfdbe9ce3afdd4ea83de4569574a5bd7b56d6aa1d"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 5,
+      "success": true,
+      "video": "task07_trial005_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 268,
+      "sha256": "743f1417eadfbc6e5e0b1662dd2337e4ee1166a5e5462a789d40a74e95ab890a"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 6,
+      "success": true,
+      "video": "task07_trial006_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 274,
+      "sha256": "99bfea331fc7eaf6253e57bc60ffedddd1365c9f08a6479802d16b7131e7e4c0"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 7,
+      "success": true,
+      "video": "task07_trial007_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 268,
+      "sha256": "128765da521259efa0ca3e5eaf228229479c8ee04a153d85aa7feeacf6792ad6"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 8,
+      "success": true,
+      "video": "task07_trial008_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 279,
+      "sha256": "d528afd71e926e4047488b08fe443edc748a1b5d976816dff7c588bdaa0ad6c5"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 9,
+      "success": true,
+      "video": "task07_trial009_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 238,
+      "sha256": "560a16c832e28d8497e4bc097a62c98d7a8e55fced0e719d9b19c2465700ca5b"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 10,
+      "success": true,
+      "video": "task07_trial010_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 285,
+      "sha256": "9744528cb12b2eb5e5ca8634f4ccea59d3ca65f84ced0f9b80d10c292f744d4b"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 11,
+      "success": true,
+      "video": "task07_trial011_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 259,
+      "sha256": "3c84c30555fab0fb8d7f9e553655752879c60f296163916d91f657d14d134ec8"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 12,
+      "success": true,
+      "video": "task07_trial012_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 288,
+      "sha256": "8abd833fe61e5cda10f4fd31fc609cbef945b7a360f5003be49be24e256bf7fb"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 13,
+      "success": true,
+      "video": "task07_trial013_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 221,
+      "sha256": "94eb6183df25fc286ef26486ff6765946a01ccd793c2e32a45e93b0b30424c31"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 14,
+      "success": true,
+      "video": "task07_trial014_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 260,
+      "sha256": "a8fa6ae5df67054689dd9e5c6f5d07e2c3ef79f8bdef4eff42cca0e490dff664"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 15,
+      "success": true,
+      "video": "task07_trial015_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 242,
+      "sha256": "623022df93ad18d9cd53968fff5892bd8798d7e7838c9c1a6a6a2907e462d520"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 16,
+      "success": true,
+      "video": "task07_trial016_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 289,
+      "sha256": "619cb548114b2c771dd0ae32a3cc1c7716223324743a2a2d9cdf397ac915db3c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 17,
+      "success": true,
+      "video": "task07_trial017_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 248,
+      "sha256": "a8fecbc06556c465b85efed12e564813d77f05dd3054f6ba2e7d22ef3f7f73fc"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 18,
+      "success": true,
+      "video": "task07_trial018_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 229,
+      "sha256": "67309f10ab8108e45f9cc94a6acb39239213e5785b2d35656e5b2ae2ab8e6abf"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 19,
+      "success": true,
+      "video": "task07_trial019_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 262,
+      "sha256": "0b1890247dc732fb4aac6688708da48223075c9cdcde55515b50e6c2d5761a90"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 20,
+      "success": true,
+      "video": "task07_trial020_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 245,
+      "sha256": "8995be84fae19312ca259d634b1c8f01d968ec389a64c3cab8c594e8fcf5e6ce"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 21,
+      "success": true,
+      "video": "task07_trial021_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 265,
+      "sha256": "6acb68e5c31351ba0bb36ca84730cac8849ec483662f8302cfa1ee0b334d675a"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 22,
+      "success": true,
+      "video": "task07_trial022_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 237,
+      "sha256": "5901724a4f05f31f9eddbb9a76b1a50910b173efc271b1096631170317ba5e16"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 23,
+      "success": true,
+      "video": "task07_trial023_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 303,
+      "sha256": "dbd1eda370020d7c33b7e968cddfc292c9ec5c6f4a1cae8fa83c2bbef24d57e7"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 24,
+      "success": true,
+      "video": "task07_trial024_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 271,
+      "sha256": "c9c82ca201fa11087c1349a2db0f6805bf384e51f66ceb29295cd57e01543c4d"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 25,
+      "success": true,
+      "video": "task07_trial025_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 424,
+      "sha256": "f5c7b163bb8d301340c8ff385e15c3c34bd5957be2474659d541d88dd56e5faf"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 26,
+      "success": true,
+      "video": "task07_trial026_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 249,
+      "sha256": "04c6ce4082273c20d731b4b55bfbe797b3353c865b28b4c2f4ae9603513411d0"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 27,
+      "success": true,
+      "video": "task07_trial027_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 281,
+      "sha256": "5bfef60a2b8bfe0d0353a97ee77c376a5d4d4cb247b7f1b26019952dff225b15"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 28,
+      "success": true,
+      "video": "task07_trial028_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 264,
+      "sha256": "a1f240b434688e17963c0256af63dd67493025a7a9e54d3ddce114d8b4b49dfc"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 29,
+      "success": true,
+      "video": "task07_trial029_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 244,
+      "sha256": "69fb7f45e5839a143c4f463d65eda3094b4e8bccbc4f2dabb4fd2cb1f4e096ac"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 30,
+      "success": true,
+      "video": "task07_trial030_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 223,
+      "sha256": "7ad3c0f8c4f4d8c77b51beeddad06b6472bbc11bb9ff34effa8f477da4aff916"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 31,
+      "success": true,
+      "video": "task07_trial031_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 250,
+      "sha256": "802f6636c5427282afc42dce1067f4d1f624784dbd904870b208f1b8a5ee501a"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 32,
+      "success": true,
+      "video": "task07_trial032_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 275,
+      "sha256": "98898b9f4c642a2b2a8faef4804c82728e695b15ff46abb5c627478665a00247"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 33,
+      "success": true,
+      "video": "task07_trial033_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 266,
+      "sha256": "487df0c5d3c84d6c62e70065a50bfc2efa0fdf2bbe6c13d231167a9be29018cb"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 34,
+      "success": true,
+      "video": "task07_trial034_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 248,
+      "sha256": "3adfd13319702347346c755745ab84d0927658e372dfa3a2365a81398969468c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 35,
+      "success": true,
+      "video": "task07_trial035_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 278,
+      "sha256": "83d65add3ad8733c4508027b244c496cf8f96a752e7afa0850560ba747db8239"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 36,
+      "success": true,
+      "video": "task07_trial036_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 267,
+      "sha256": "12b44122fd68f2c7afb3b0e7e567b868b68e7d8ded4fc6741701de0f9bdafc38"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 37,
+      "success": true,
+      "video": "task07_trial037_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 272,
+      "sha256": "0e7d1da64461a052aaa472a488da07f9e31d2862e9b20f44ac2860dfce087796"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 38,
+      "success": true,
+      "video": "task07_trial038_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 264,
+      "sha256": "018780b53240becab1edae68685b4b81b5b6cc2416386fbde20e9ed54f0eee94"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 39,
+      "success": true,
+      "video": "task07_trial039_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 245,
+      "sha256": "054ca6138b26be991a8e7a82eec6e4022e345948a033daa37026596bd1c1d744"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 40,
+      "success": true,
+      "video": "task07_trial040_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 235,
+      "sha256": "76369822a7ce60b5c3f1a4733e0bf53ce0ff58469f16f04f2cbcae96e2dba605"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 41,
+      "success": true,
+      "video": "task07_trial041_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 253,
+      "sha256": "d171b68aca31c12f556b97163a3a70b1705b362b4abf179ef4e77d143aae73df"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 42,
+      "success": true,
+      "video": "task07_trial042_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 321,
+      "sha256": "5dfb009e8e2f549d1f6bb9a1f5e9e00164e3752ee8d235d5aaf2cc51b0ae8822"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 43,
+      "success": true,
+      "video": "task07_trial043_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 244,
+      "sha256": "b40e14e490f6dc03fbba4f2ddd2660d86723c0bccf22bedaaa6bfbc4f1104973"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 44,
+      "success": true,
+      "video": "task07_trial044_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 239,
+      "sha256": "db09e48b7b624abe2b409bc435af2ae12efe7943d774b69d24c3c008d713cbbd"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 45,
+      "success": true,
+      "video": "task07_trial045_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 291,
+      "sha256": "956222a8f9284fe88687bb480ce553c4834e72b2254c8f2441dd0df7725fa04c"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 46,
+      "success": true,
+      "video": "task07_trial046_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 322,
+      "sha256": "6c01b981b89e40a4da823604658a0200c1ca335720b2322ca752918578aeadc8"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 47,
+      "success": true,
+      "video": "task07_trial047_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 260,
+      "sha256": "350b4adc850103b60be41fdaa572e814924467b126ae4b99c10a8f667ade8c7d"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 48,
+      "success": true,
+      "video": "task07_trial048_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 238,
+      "sha256": "9b903164fcd978060c574c28c2788cb2055bd74312430dab3e1eb77563394a27"
+    },
+    {
+      "task_id": 7,
+      "trial_id": 49,
+      "success": true,
+      "video": "task07_trial049_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_success.mp4",
+      "frames": 278,
+      "sha256": "b5081261bab9dff6bc9cb740b359b94a3fb884821d349c8f09afd40540f43a0f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 0,
+      "success": false,
+      "video": "task08_trial000_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "032447a9dec2db36ebfca4f57ad674a9a5a439bb60d31425ed07cf1a2cb5be08"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 1,
+      "success": true,
+      "video": "task08_trial001_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 378,
+      "sha256": "042e80dae02b092445c70266fec2557eb5647cf3ac968f24b8f538fe1d8cabdc"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 2,
+      "success": false,
+      "video": "task08_trial002_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "12d87773efa2f1a128a3fb0fc49bcd33bae27bd6cf75019f23d1edd025a1c472"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 3,
+      "success": true,
+      "video": "task08_trial003_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 380,
+      "sha256": "72fb37db2c27fd8584f7f3bde35af372407fbc1421b40c407c80fbba10071b07"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 4,
+      "success": false,
+      "video": "task08_trial004_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "ceb7b7022b71f775257afc6bc74fcddd8768a63343983ac2a6118c5914aec8f0"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 5,
+      "success": true,
+      "video": "task08_trial005_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 377,
+      "sha256": "648d9d7c2d52a54b6c2f95c606867222260ad97eba91e4e002d030fc5ddd1ad7"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 6,
+      "success": true,
+      "video": "task08_trial006_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 445,
+      "sha256": "a9f3dc05dbff39ca18ca6458d2da57c43e893ac6cb1b20a5812bc1ebd92dc71e"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 7,
+      "success": false,
+      "video": "task08_trial007_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "592f792460bac6efba40fa40ad5b42246b2c91880c1b0cceb460149fa33dcf04"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 8,
+      "success": true,
+      "video": "task08_trial008_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 422,
+      "sha256": "8e9d798fcec0794ce76790fd4e70a66e7f3f692281963317e8f7c62b3bb47757"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 9,
+      "success": false,
+      "video": "task08_trial009_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "ad5a7b8895a4658313dedee24af9a5c0796dd07d59e42384e4974ec679fc6b42"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 10,
+      "success": true,
+      "video": "task08_trial010_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 388,
+      "sha256": "734f53c1ab43fc74cee67dc6017100dcd29ba31772bfd055700819a01c6a55af"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 11,
+      "success": true,
+      "video": "task08_trial011_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 401,
+      "sha256": "43be1751f99d995e3fd2ea7c62eb7b94e1c8c32e526ab2229700476ea32831f7"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 12,
+      "success": false,
+      "video": "task08_trial012_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "6fe91f1b30a1d101b1a2c9072bf9a579e70b4b8fbe336b66243bc11a3bae124a"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 13,
+      "success": false,
+      "video": "task08_trial013_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "953c30f12e35a8ba651e03136a117116d616ffdd89f0ed16aed564aaa6c139fa"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 14,
+      "success": false,
+      "video": "task08_trial014_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "2bb13f51f7ad3a052279afd423889284359ceabe166cee072ff422edfa45d021"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 15,
+      "success": true,
+      "video": "task08_trial015_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 369,
+      "sha256": "a2b42a90bed954d7204cb37059c1d01de7578ab815d0342ccbd39d75f700fa1d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 16,
+      "success": false,
+      "video": "task08_trial016_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "ba19437e11db71c6a1c0fc16b460bacd53cd4f2e44c4d0ed8aaaed99dd21da6c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 17,
+      "success": true,
+      "video": "task08_trial017_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 401,
+      "sha256": "d38c14698f4540606b1ad64375198dcc93dac784dc933c22438d8c84be7b1dc2"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 18,
+      "success": true,
+      "video": "task08_trial018_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 446,
+      "sha256": "2571448eac4c8b959daf41d5974d9f39791bf2e083ec55f48e5b336409328197"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 19,
+      "success": true,
+      "video": "task08_trial019_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 432,
+      "sha256": "d5924368992e3765b55267d7f7a7734684b6729b0a6d490cfe1043f88f576f2e"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 20,
+      "success": true,
+      "video": "task08_trial020_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 404,
+      "sha256": "a91a7741553373266ee098392cfb3de0f5b8afb76dd1e57146f4869d60303023"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 21,
+      "success": false,
+      "video": "task08_trial021_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "31dc3aa2166a69fefc763ee7134ffc11c557c2e1953a770f9c37e7105bb250a5"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 22,
+      "success": true,
+      "video": "task08_trial022_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 489,
+      "sha256": "c594408eb8a10311792b1c55070d6b1b91c8c6a5efd7471f7051e61e792718a8"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 23,
+      "success": false,
+      "video": "task08_trial023_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "644009d4089f4ce675c10b1c5c0f79b09b6380aebca6e67a8b6b6ee326721a97"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 24,
+      "success": false,
+      "video": "task08_trial024_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "cd71ef55e9523db943224a0c731d3ccc0b9df49fe3fc49360d1fa759d1104147"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 25,
+      "success": true,
+      "video": "task08_trial025_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 422,
+      "sha256": "ebd2356dbd38751b07d29bbf92074d5700d72a7e64683a98c0ea731417bfeeaa"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 26,
+      "success": false,
+      "video": "task08_trial026_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "7465eb0b28a744103dc60f7a9c9b165b77d9d1af9d2ff48939a2ad67bd3c528d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 27,
+      "success": true,
+      "video": "task08_trial027_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 388,
+      "sha256": "135a751f28f81d2468e479dd58f6fe1e927aa739f4ab4f2f6f2f00d467f1e8a3"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 28,
+      "success": true,
+      "video": "task08_trial028_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 411,
+      "sha256": "0159ece6de499c8af003da15c79e650df26c02ad6f1a042ee9c7d4af27f4d764"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 29,
+      "success": true,
+      "video": "task08_trial029_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 403,
+      "sha256": "64dfbc969a5529489e50436d191ec8f9d2004db2c100189eb9cefe381fa8639c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 30,
+      "success": false,
+      "video": "task08_trial030_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "f235ae258782ab54faa09a66084927906043232f67d525898a74d085e28835fe"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 31,
+      "success": true,
+      "video": "task08_trial031_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 363,
+      "sha256": "ce8636ca7421b33d1eae3c51e08a34fdf4f692bdb54dc9d594199bbaaeff626f"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 32,
+      "success": true,
+      "video": "task08_trial032_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 487,
+      "sha256": "0c591de1f2a74e6f7f8a6043f0bbaccd20676e1bcbb2b9450f643af7748a911d"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 33,
+      "success": true,
+      "video": "task08_trial033_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 453,
+      "sha256": "e8daee7555a351d2b8805c40fc5b488aa3804f95fe87a4c35bf95214fde99bd1"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 34,
+      "success": false,
+      "video": "task08_trial034_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "c05c763a9a551f912cf3a085772d31bdbcfe4329cc82c82bed9e98354b75b547"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 35,
+      "success": true,
+      "video": "task08_trial035_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 416,
+      "sha256": "c9f547a93ea93575f13a32012f69c2ac252c6b1ab5decd541d3aa825899c5628"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 36,
+      "success": true,
+      "video": "task08_trial036_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 412,
+      "sha256": "d05ff5daa3160219a118c477f5c7c1433616dc1c6cebac1dd462206b099f183e"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 37,
+      "success": false,
+      "video": "task08_trial037_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "36bad7a46f00b6f2b24aed74d114c513397f2813ece210966c29636055dc6f35"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 38,
+      "success": false,
+      "video": "task08_trial038_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "7716230dfaf45ab6137664d0562a29787c0d19fde84c1ec6145080daff4fea09"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 39,
+      "success": false,
+      "video": "task08_trial039_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "ba7e4e671188556cac589b5ea38215fecc859b6885326894169c367a0408082c"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 40,
+      "success": false,
+      "video": "task08_trial040_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "ce8bb477b410b67a2d22501406a6ffe945200e8a634f7b2f30e44f7ffe4018e7"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 41,
+      "success": false,
+      "video": "task08_trial041_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "645da275e3a13757418158d696048489707ecb9d43bfb0c8910f479a84fb942b"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 42,
+      "success": true,
+      "video": "task08_trial042_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 409,
+      "sha256": "491ab2cb4a3fffd25de60940314e9b2e67916412bf516acfe2db4284a79019e1"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 43,
+      "success": true,
+      "video": "task08_trial043_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 446,
+      "sha256": "672120f071037a1cd18b41192650e5a5ba1d4eee9d9185f57fad2a5d7413fbe7"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 44,
+      "success": true,
+      "video": "task08_trial044_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 381,
+      "sha256": "945c50e30f55649eeda3e912bad84057b86c64c62d1deb1edd3f182b9ed50a1b"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 45,
+      "success": true,
+      "video": "task08_trial045_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 371,
+      "sha256": "e123417c1b9d4353e93c228e7ff2f1dde6ef1d135443e71b00832fb9361b4ed9"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 46,
+      "success": true,
+      "video": "task08_trial046_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 356,
+      "sha256": "75b8d554fae39f7f93c9581b08930837ec83806cac6eefdbf44730b06ff6b3f7"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 47,
+      "success": false,
+      "video": "task08_trial047_put_both_moka_pots_on_the_stove_failure.mp4",
+      "frames": 520,
+      "sha256": "f63438a4a964709b0f30dd27734c3e016d4759bee6340162aa1813eceac121e5"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 48,
+      "success": true,
+      "video": "task08_trial048_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 479,
+      "sha256": "e4705dba83710771f83b5895765c6ce4323754ade15c2cad166090608fa7f96b"
+    },
+    {
+      "task_id": 8,
+      "trial_id": 49,
+      "success": true,
+      "video": "task08_trial049_put_both_moka_pots_on_the_stove_success.mp4",
+      "frames": 452,
+      "sha256": "a9e3986ae4cf6f3a7b4293653ff251a0327c9a688537e118ed1f7ce86932ec5b"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 0,
+      "success": true,
+      "video": "task09_trial000_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 263,
+      "sha256": "812c22e26b79554a83a8c2639f7371ca48898aa3245c5896047c3260488745df"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 1,
+      "success": true,
+      "video": "task09_trial001_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 272,
+      "sha256": "9c0e32092042a9c103052b6f45c64c1cebbf817d19faa1b6b43bcb00ca15d173"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 2,
+      "success": true,
+      "video": "task09_trial002_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 264,
+      "sha256": "201a74566c6bc2b28db352d216f5f2137ea623090015c9978207a21ce0c7773a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 3,
+      "success": true,
+      "video": "task09_trial003_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 308,
+      "sha256": "bccb8f9a75999bdfd80ddc5451f2c4ad7e5775f1b0679e2f556486d38d827910"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 4,
+      "success": true,
+      "video": "task09_trial004_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 372,
+      "sha256": "33dedebabb6c67d348a43a1490f461a979a1f3c32ce05d83c9dd702293c77292"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 5,
+      "success": true,
+      "video": "task09_trial005_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 256,
+      "sha256": "187ce57efaa87a13c2cc85ef6481e69469daeefbd9850d289721772f91f59b55"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 6,
+      "success": true,
+      "video": "task09_trial006_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 225,
+      "sha256": "97ed3bbb803ed555a97e75fe1655df0bf381f78ac2220449864dac34a136e028"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 7,
+      "success": true,
+      "video": "task09_trial007_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 250,
+      "sha256": "ffe58177239b004251ebf0cdcbbac4d0210f5122587cb305e891241792a997ca"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 8,
+      "success": true,
+      "video": "task09_trial008_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 270,
+      "sha256": "f9f05e6b99e99e85dc804007bf664c3d5d4996b81940f0b31d007ec0fdb49013"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 9,
+      "success": true,
+      "video": "task09_trial009_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 260,
+      "sha256": "1bf1403bdccdeb66f7ef0fcbb48e7fec69cfb2d233fe7dda57efa4bcd719ad37"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 10,
+      "success": true,
+      "video": "task09_trial010_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 256,
+      "sha256": "26b52a48d7122e64b9a55c8b9d0b46dd4661de826e565d17c4473ecb94b69eda"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 11,
+      "success": true,
+      "video": "task09_trial011_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 265,
+      "sha256": "41c90f73b50f90be48dd44747194a61bc6287a5c08cf87f98836b65940f34e66"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 12,
+      "success": true,
+      "video": "task09_trial012_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 237,
+      "sha256": "c99314573b9fe10b817d809a214c1075183af6a0ab41e96ff8d479e22c7c0844"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 13,
+      "success": true,
+      "video": "task09_trial013_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 288,
+      "sha256": "e8df5962efed7c14f7f8702a93dcf2cad4f4c08556f9f3dd71c4dd8606c732c8"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 14,
+      "success": true,
+      "video": "task09_trial014_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 281,
+      "sha256": "2c128544e3c980303515cee5dac788618079396a326ef7dfb164aa3cdef5dbb8"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 15,
+      "success": true,
+      "video": "task09_trial015_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 263,
+      "sha256": "b1cb4186b10d4afe711ef6ca2ca9c2d8ba68016ebbcbd8f2d50ec0e37ba21f64"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 16,
+      "success": true,
+      "video": "task09_trial016_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 233,
+      "sha256": "ade72abbfa0495209af3f1a99fb51289d4649e91358236cc0d801c72350f943e"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 17,
+      "success": true,
+      "video": "task09_trial017_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 243,
+      "sha256": "f19e7ea6caf15056ffca7ae1c01f029f7ec0d1b3376b23bfd62ebd8b88488c4e"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 18,
+      "success": false,
+      "video": "task09_trial018_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_failure.mp4",
+      "frames": 520,
+      "sha256": "2fcdbb1e3b7d30b6db63f92e1f6045ee36ae0297899b2d38044b25754eb27a6d"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 19,
+      "success": true,
+      "video": "task09_trial019_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 285,
+      "sha256": "b7882be605cacd9d40629c5e46e243177656b3dd3427134b78394a384b880bac"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 20,
+      "success": true,
+      "video": "task09_trial020_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 272,
+      "sha256": "904fa4011b81d83a979f2762d554f2421295356a8e361fb262104e9504eaab2a"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 21,
+      "success": true,
+      "video": "task09_trial021_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 228,
+      "sha256": "2b5183a9c8821f8f2e36b785b4887535f27130679e11d69531a36bc0e0e36ddd"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 22,
+      "success": true,
+      "video": "task09_trial022_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 243,
+      "sha256": "cc8f9222f7e6cfb5afff9f9716197c50287dd6be19f4aafd5b12d905438e45cc"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 23,
+      "success": true,
+      "video": "task09_trial023_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 253,
+      "sha256": "b3e3c0e64b4f3811e15c283c47d048347d1eb410d4ceff5a49ab0f1a7b2050bf"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 24,
+      "success": true,
+      "video": "task09_trial024_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 241,
+      "sha256": "589c00452b9a3e589a003bcdc5ec5cff3a72a1b9271af17042d35e7d7c8514aa"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 25,
+      "success": true,
+      "video": "task09_trial025_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 280,
+      "sha256": "407fcbae65605b10bfd8c01b79afcba69abb855f12df34e3155c079c1d47c211"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 26,
+      "success": true,
+      "video": "task09_trial026_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 258,
+      "sha256": "78baab59597b1e262fe26c7d48ed41117b0d91ac3ac5d20e79cd2e808cbf1893"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 27,
+      "success": false,
+      "video": "task09_trial027_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_failure.mp4",
+      "frames": 520,
+      "sha256": "8c499fff9f5445f9c04ff2c2139b71c1655b335825cf0f35bfe7b60fc36b59f5"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 28,
+      "success": true,
+      "video": "task09_trial028_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 243,
+      "sha256": "1778bebcb8347dd137bf9ba35a10cd854cb405f234d81ec1f9c5fcfbd87e5adb"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 29,
+      "success": true,
+      "video": "task09_trial029_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 256,
+      "sha256": "ce2a48561f49328c8358147177c08d1649531d230b534097333f664d9090e7df"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 30,
+      "success": false,
+      "video": "task09_trial030_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_failure.mp4",
+      "frames": 520,
+      "sha256": "cde00a39d4f21e1a1dc378f75cf9d94b7010a6f9ea708afcc07dc40665388b38"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 31,
+      "success": true,
+      "video": "task09_trial031_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 234,
+      "sha256": "80933d10f1f23269fd6148899a97fb899bdc6606079fe574e1e21bbac62623d1"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 32,
+      "success": true,
+      "video": "task09_trial032_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 291,
+      "sha256": "970eab045cc59005f72c69a864d29b4edf6fc3e4c72762c9b587c7144db1e057"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 33,
+      "success": true,
+      "video": "task09_trial033_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 288,
+      "sha256": "c95774c757a6fb58ac4bd1968b3058f92065cb99580db449d7f2f693e000647c"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 34,
+      "success": true,
+      "video": "task09_trial034_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 272,
+      "sha256": "5b5dc13a83f0f0fb0187a5a0b8c6d74333d353b20bf6751f841b0f343cf2b20f"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 35,
+      "success": true,
+      "video": "task09_trial035_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 295,
+      "sha256": "f113eed3e0db3acdab7fac48b37d3a7a265229237eb520257e86d13e4c769ca8"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 36,
+      "success": true,
+      "video": "task09_trial036_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 253,
+      "sha256": "e0640090b7d09b0e02eb1b78d434c640d662844388d155170eaf62ff88185c01"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 37,
+      "success": true,
+      "video": "task09_trial037_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 402,
+      "sha256": "ba2069541641a30b1f9f233d0d033d562fee4764b1bca37cd752fa06407e1394"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 38,
+      "success": true,
+      "video": "task09_trial038_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 284,
+      "sha256": "8e7dc491beffab9eb878fd8a9390654eb7f017ba03656a262d867ed2e8898abc"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 39,
+      "success": true,
+      "video": "task09_trial039_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 247,
+      "sha256": "df3c5829d3216df4c585d8744fc3a7777710203961be37e0d8f63364e25985c5"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 40,
+      "success": true,
+      "video": "task09_trial040_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 287,
+      "sha256": "b2cd0c45ba3328276f0a1e9c9b34cfd540924369644822e89242553b01bca44f"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 41,
+      "success": true,
+      "video": "task09_trial041_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 257,
+      "sha256": "68050377dc58ef8b1dff99705096a67fa1261e0034cf0ac04115996febd3769b"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 42,
+      "success": true,
+      "video": "task09_trial042_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 315,
+      "sha256": "61918627d46148304382baf54a021aec582fa2abc70e8c965fdea80142b90243"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 43,
+      "success": true,
+      "video": "task09_trial043_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 259,
+      "sha256": "9aac67f7498ba4e34216694e486a4000e06c475f0bcb2f7be30c66cfaa738b63"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 44,
+      "success": true,
+      "video": "task09_trial044_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 339,
+      "sha256": "ce59431934f805cece5eb7d936e177548123531b5130e02fef08c190036eef47"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 45,
+      "success": true,
+      "video": "task09_trial045_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 322,
+      "sha256": "fbe45fc77f97213b2293a5b52f3cea6817d5f3ffd5977f5e4aa7387b260cbd17"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 46,
+      "success": true,
+      "video": "task09_trial046_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 255,
+      "sha256": "14557660f59cb59660316a2d561be58ae883116ab3884c403defb70779acd527"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 47,
+      "success": true,
+      "video": "task09_trial047_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 248,
+      "sha256": "5bed9c8158b567f4f2320b47f55acabb66caeaf98a7ec1701ccd64d925f6b48e"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 48,
+      "success": true,
+      "video": "task09_trial048_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 389,
+      "sha256": "4727297175c5b125992566fec8636549b25c7302ac52f5eaf7faeb1518a39175"
+    },
+    {
+      "task_id": 9,
+      "trial_id": 49,
+      "success": true,
+      "video": "task09_trial049_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_success.mp4",
+      "frames": 238,
+      "sha256": "6e2ed9e8c6a6fce24f51d99d8680aa240e29d865e63f7a08b2cf8030dacf4627"
+    }
+  ]
+}

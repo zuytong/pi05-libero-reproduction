@@ -1,0 +1,15 @@
+{
+  "policy_seed": 2,
+  "default_key_data_before": [
+    0,
+    0
+  ],
+  "key_data_after": [
+    0,
+    2
+  ],
+  "inference_calls_before_seed": 0,
+  "pid": 307748,
+  "seeded_utc": "2026-10-14T13:00:35.869352+00:00",
+  "listening_host": "127.0.0.1"
+}

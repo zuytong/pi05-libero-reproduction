@@ -1,0 +1,20 @@
+INFO:root:Loading model...
+INFO:2026-10-14 21:00:26,234:jax._src.xla_bridge:925: Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:jax._src.xla_bridge:Unable to initialize backend 'rocm': module 'jaxlib.xla_extension' has no attribute 'GpuAllocatorConfig'
+INFO:2026-10-14 21:00:26,236:jax._src.xla_bridge:925: Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:jax._src.xla_bridge:Unable to initialize backend 'tpu': INTERNAL: Failed to open libtpu.so: libtpu.so: cannot open shared object file: No such file or directory
+INFO:absl:orbax-checkpoint version: 0.11.13
+INFO:absl:Created BasePyTreeCheckpointHandler: use_ocdbt=True, use_zarr3=False, pytree_metadata_options=PyTreeMetadataOptions(support_rich_types=False), array_metadata_store=<orbax.checkpoint._src.metadata.array_metadata_store.Store object at 0x7f277e6fbb90>
+INFO:absl:Restoring checkpoint from /data/pi_libero/models/openpi-assets/checkpoints/pi05_libero/params.
+INFO:absl:[thread=MainThread] Failed to get flag value for EXPERIMENTAL_ORBAX_USE_DISTRIBUTED_PROCESS_ID.
+INFO:absl:[process=0] /jax/checkpoint/read/bytes_per_sec: 830.1 MiB/s (total bytes: 6.2 GiB) (time elapsed: 7 seconds) (per-host)
+INFO:absl:Finished restoring checkpoint in 7.71 seconds from /data/pi_libero/models/openpi-assets/checkpoints/pi05_libero/params.
+INFO:root:Norm stats not found in /data/pi_libero/openpi/assets/pi05_libero/physical-intelligence/libero, skipping.
+INFO:root:Loaded norm stats from /data/pi_libero/models/openpi-assets/checkpoints/pi05_libero/assets/physical-intelligence/libero
+INFO:root:Policy seeded before first inference: {'policy_seed': 2, 'default_key_data_before': [0, 0], 'key_data_after': [0, 2], 'inference_calls_before_seed': 0, 'pid': 307748, 'seeded_utc': '2026-10-14T13:00:35.869352+00:00', 'listening_host': '127.0.0.1'}
+INFO:server:Host identity omitted from the repository copy.
+INFO:websockets.server:server listening on 127.0.0.1:8002
+INFO:websockets.server:connection rejected (200 OK)
+INFO:websockets.server:connection open
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46460) opened
+INFO:openpi.serving.websocket_policy_server:Connection from ('127.0.0.1', 46460) closed

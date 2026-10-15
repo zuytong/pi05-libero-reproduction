@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "baseline_episodes": 2000,
+  "baseline": [
+    {
+      "suite": "libero_10",
+      "episodes": 500,
+      "successes": 469
+    },
+    {
+      "suite": "libero_goal",
+      "episodes": 500,
+      "successes": 487
+    },
+    {
+      "suite": "libero_object",
+      "episodes": 500,
+      "successes": 491
+    },
+    {
+      "suite": "libero_spatial",
+      "episodes": 500,
+      "successes": 497
+    }
+  ],
+  "comparison_episodes": 150,
+  "paired_initial_states": 50,
+  "repeated_baseline_episodes": 6000,
+  "repeated_baseline_successes": 5791,
+  "repeated_baseline_metadata_files": 76,
+  "packaged_sha256_files": 179,
+  "html_pages": 7,
+  "local_references": 64,
+  "python_sources_parsed": 15,
+  "privacy_findings": [],
+  "validation_scope": "Offline evidence validation; no GPU rerun or fresh video decoding"
+}

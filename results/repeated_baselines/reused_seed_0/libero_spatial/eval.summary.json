@@ -1,0 +1,70 @@
+{
+  "suite": "libero_spatial",
+  "episodes": 500,
+  "successes": 497,
+  "success_rate": 0.994,
+  "elapsed_seconds": 4313.429,
+  "seconds_per_episode": 8.626858,
+  "tasks": [
+    {
+      "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl next to the ramekin and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl from table center and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl on the cookie box and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    },
+    {
+      "task": "pick up the black bowl on the ramekin and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl next to the cookie box and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl on the stove and place it on the plate",
+      "successes": 50,
+      "episodes": 50,
+      "success_rate": 1.0
+    },
+    {
+      "task": "pick up the black bowl next to the plate and place it on the plate",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    },
+    {
+      "task": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "successes": 49,
+      "episodes": 50,
+      "success_rate": 0.98
+    }
+  ]
+}

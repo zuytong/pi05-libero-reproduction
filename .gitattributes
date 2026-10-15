@@ -12,3 +12,4 @@
 *.mp4 binary
 learning/comparison_results/** -text
 learning/comparison_results/export-manifest.json text eol=lf
+results/repeated_baselines/** -text

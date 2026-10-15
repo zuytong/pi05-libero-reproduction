@@ -1,0 +1,131 @@
+{
+  "batch_status": "complete",
+  "updated_utc": "2026-10-14T16:49:31.841505+00:00",
+  "client_seed": 7,
+  "policy_seeds": [
+    0,
+    1,
+    2
+  ],
+  "historical_seed_0_reused": true,
+  "suites": [
+    {
+      "suite": "libero_spatial",
+      "completed_groups": 3,
+      "planned_groups": 3,
+      "mean_percent": 98.73333333333333,
+      "sample_std_percentage_points": 0.6110100926607811,
+      "official_reference_percent": 98.8,
+      "difference_percentage_points": -0.06666666666666288,
+      "groups": [
+        {
+          "policy_seed": 0,
+          "successes": 497,
+          "episodes": 500,
+          "source": "/data/pi_libero/results/libero_spatial_n50_seed7_20261010_105031"
+        },
+        {
+          "policy_seed": 1,
+          "successes": 493,
+          "episodes": 500,
+          "source": "new_run"
+        },
+        {
+          "policy_seed": 2,
+          "successes": 491,
+          "episodes": 500,
+          "source": "new_run"
+        }
+      ]
+    },
+    {
+      "suite": "libero_object",
+      "completed_groups": 3,
+      "planned_groups": 3,
+      "mean_percent": 98.2,
+      "sample_std_percentage_points": 0.20000000000000284,
+      "official_reference_percent": 98.2,
+      "difference_percentage_points": 0.0,
+      "groups": [
+        {
+          "policy_seed": 0,
+          "successes": 491,
+          "episodes": 500,
+          "source": "/data/pi_libero/results/libero_object_n50_seed7_20261012_100029"
+        },
+        {
+          "policy_seed": 1,
+          "successes": 490,
+          "episodes": 500,
+          "source": "new_run"
+        },
+        {
+          "policy_seed": 2,
+          "successes": 492,
+          "episodes": 500,
+          "source": "new_run"
+        }
+      ]
+    },
+    {
+      "suite": "libero_goal",
+      "completed_groups": 3,
+      "planned_groups": 3,
+      "mean_percent": 96.8,
+      "sample_std_percentage_points": 0.5291502622129176,
+      "official_reference_percent": 98.0,
+      "difference_percentage_points": -1.2000000000000028,
+      "groups": [
+        {
+          "policy_seed": 0,
+          "successes": 487,
+          "episodes": 500,
+          "source": "/data/pi_libero/results/libero_goal_n50_seed7_20261012_113116"
+        },
+        {
+          "policy_seed": 1,
+          "successes": 482,
+          "episodes": 500,
+          "source": "new_run"
+        },
+        {
+          "policy_seed": 2,
+          "successes": 483,
+          "episodes": 500,
+          "source": "new_run"
+        }
+      ]
+    },
+    {
+      "suite": "libero_10",
+      "completed_groups": 3,
+      "planned_groups": 3,
+      "mean_percent": 92.33333333333333,
+      "sample_std_percentage_points": 1.3316656236958757,
+      "official_reference_percent": 92.4,
+      "difference_percentage_points": -0.06666666666667709,
+      "groups": [
+        {
+          "policy_seed": 0,
+          "successes": 469,
+          "episodes": 500,
+          "source": "/data/pi_libero/results/libero_10_n50_seed7_20261012_124027"
+        },
+        {
+          "policy_seed": 1,
+          "successes": 460,
+          "episodes": 500,
+          "source": "new_run"
+        },
+        {
+          "policy_seed": 2,
+          "successes": 456,
+          "episodes": 500,
+          "source": "new_run"
+        }
+      ]
+    }
+  ],
+  "new_episodes_complete": 4000,
+  "statistical_unit": "Policy-seed repetition on the same fixed 50 initial states per task"
+}
