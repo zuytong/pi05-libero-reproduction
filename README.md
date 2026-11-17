@@ -1,8 +1,8 @@
 # π0.5 + LIBERO 仿真评测复现
 
-基于 Physical Intelligence 发布的 `pi05_libero` 检查点，完成 LIBERO 四个任务套件的推理评测，并分析失败案例与动作重规划长度。包含可复用脚本、实验记录、逐句代码讲解和交互学习页面。
+基于 Physical Intelligence 发布的 `pi05_libero` 检查点，完成 LIBERO 四个任务套件的推理评测，并分析失败案例与动作重规划长度。后续在 Goal 和 Long 上比较了动作 LoRA 微调与加入冻结 VGGT 特征监督的效果。
 
-**这是发布权重的仿真评测与分析项目。** 没有训练或微调权重，没有真实机器人实验；不把上游模型和算法作为本项目的原创成果。
+基线基于上游发布权重。VGGT 部分使用公开 LIBERO 示范做 LoRA 微调，评测在 MuJoCo 中进行。
 
 ![一次控制循环](learning/Control_Loop.png)
 
@@ -10,7 +10,11 @@
 
 固定 OpenPI 提交：`215abfb217dbac7d5f1273282331b9b1866c0479`。硬件：RTX 5090 32 GB，Ubuntu 22.04.5，约 117 GiB 内存。模型服务 Python 3.11.9，仿真 Python 3.8.20，JAX 0.5.3，EGL 离屏渲染。
 
-### 三组基线：6000 回合（最新）
+### VGGT 特征监督对照
+
+Goal 首轮，动作 LoRA 为 494/500，加入 VGGT 后为 492/500。Long 在策略种子 0 下为 470/500 对 480/500，种子 1 下为 468/500 对 467/500。Long 汇总差值为 **+0.9 个百分点**，按初态配对重采样的 95% 区间为 **[−0.8，+2.6]**。[运行说明、逐回合结果与录像](pi_vggt_experiment/README.md)
+
+### 三组基线：6000 回合
 
 模拟端 seed=7，模型动作采样 seed=0/1/2，每组四套件各 500 回合，`replan_steps=5`。seed 0 复用历史基线，本次新增 seed 1 / 2 共 4000 回合。三组复用同一批初始状态。
 
@@ -90,6 +94,7 @@ results/       Four-suite logs and summaries, historical validation
 learning/      Offline pages, code reading, comparison data and figures
 media/         Six selected baseline videos and previews
 licenses/      Upstream license texts
+pi_vggt_experiment/  LoRA training, paired rollouts, and VGGT experiment results
 ```
 
 仓库保留六个历史基线示例视频和全部 150 个重规划对比视频，4000 个新增重复评测视频放在私有 Release 附件中。历史首组完整视频保留在本地备份。模型权重、环境缓存和登录信息不随项目发布；服务日志主机身份行在发布副本中脱敏，清单保留原哈希与新哈希。

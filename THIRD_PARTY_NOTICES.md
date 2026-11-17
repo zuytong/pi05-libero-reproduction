@@ -1,6 +1,6 @@
 # Third-party sources and attribution
 
-This repository reports inference evaluation with a released model. It does not claim authorship of OpenPI, LIBERO, their algorithms, model weights, simulator assets, or upstream code.
+This repository reports simulation evaluations of a released OpenPI model and LoRA experiments with VGGT feature supervision. OpenPI, LIBERO, VGGT, and Spatial Forcing are credited to their respective authors.
 
 ## OpenPI
 
@@ -23,3 +23,9 @@ This repository reports inference evaluation with a released model. It does not 
 Copyright (c) 2026 zuytong. Reproduction utilities, analysis, project documentation, and generated evaluation figures are provided under Apache-2.0, subject to retained upstream attribution and license terms for quoted or derived material. See `LICENSE`.
 
 No paper PDFs, translated full papers, full upstream checkout, model weights, SSH credentials, or server backups are included in this repository.
+
+## VGGT experiments
+
+- VGGT is obtained from [Meta's upstream repository](https://github.com/facebookresearch/vggt) at revision `a288dd0`. The [VGGT-1B weights](https://huggingface.co/facebook/VGGT-1B) are downloaded from their original distribution.
+- The auxiliary feature supervision design follows [Spatial Forcing](https://arxiv.org/abs/2510.12276). The JAX integration here patches the pinned OpenPI source locally and uses OpenPI's evaluator utilities.
+- The LoRA experiments use selected trajectories from the [Physical Intelligence LIBERO conversion](https://huggingface.co/datasets/physical-intelligence/libero). The repository stores manifests, evaluation records, and selected simulation videos.
